@@ -39,16 +39,27 @@ const mockProgram: EnrichedProgram = {
         },
       ],
       cast: ["Yura Borisov", "Alison Oliver"],
+      castMembers: [
+        { name: "Yura Borisov", imageUrl: "https://example.com/yura.jpg", knownFor: "Anora" },
+        { name: "Alison Oliver", knownFor: "Saltburn" },
+      ],
       additionalCast: [],
+      keyCrew: [
+        { role: "Exec. Producers", names: ["Rian Johnson", "Ram Bergman"], highlight: true },
+        { role: "Music", names: ["George Vjestica"] },
+      ],
       shortDescription: "An English girl falls for a poet in 1990s Moscow.",
       fullDescription: "An English girl falls for a poet in 1990s Moscow.",
       stillImage: "https://example.com/dennis.png",
+      stillImages: ["https://example.com/dennis.png"],
       trailer: {
         url: "https://www.youtube.com/watch?v=abc123def45",
         embedUrl: "https://www.youtube-nocookie.com/embed/abc123def45?rel=0",
         provider: "youtube",
         source: "youtube",
       },
+      directorVibeTrailer: null,
+      meetTheArtist: null,
       priorityScore: 72,
       priorityRank: 1,
       priorityBreakdown: { section: 45, pedigree: 11, buzz: 6, readiness: 10 },
@@ -69,13 +80,33 @@ const mockProgram: EnrichedProgram = {
       year: "2027",
       availableOnline: true,
       creatorRole: "Director",
-      directors: [{ name: "Indie Auteur", previousWorks: [] }],
+      directors: [{ name: "Indie Auteur", previousWorks: [{ title: "Past Gem", year: "2022" }] }],
       cast: ["Lead Star"],
+      castMembers: [{ name: "Lead Star" }],
       additionalCast: [],
+      keyCrew: [],
       shortDescription: "TOP SECRET SECOND FILM SYNOPSIS",
       fullDescription: "TOP SECRET SECOND FILM SYNOPSIS",
       stillImage: "https://example.com/second.jpg",
+      stillImages: ["https://example.com/second.jpg", "https://example.com/second-2.jpg"],
       trailer: null,
+      directorVibeTrailer: {
+        workTitle: "Past Gem",
+        workYear: "2022",
+        directorName: "Indie Auteur",
+        trailer: {
+          url: "https://www.youtube.com/watch?v=vibe1234567",
+          embedUrl: "https://www.youtube-nocookie.com/embed/vibe1234567?rel=0",
+          provider: "youtube",
+          source: "youtube",
+        },
+      },
+      meetTheArtist: {
+        url: "https://www.youtube.com/watch?v=mta12345678",
+        embedUrl: "https://www.youtube-nocookie.com/embed/mta12345678?rel=0",
+        title: "Meet the Artist 2027: Indie Auteur on “Second Feature”",
+        duration: "1:45",
+      },
       priorityScore: 60,
       priorityRank: 2,
       priorityBreakdown: { section: 40, pedigree: 11, buzz: 6, readiness: 3 },
@@ -99,12 +130,28 @@ describe("Sungaze App integration", () => {
     expect(screen.getByRole("heading", { name: "Dennis" })).toBeInTheDocument();
     expect(screen.getByText(/The Pursuit of Love/)).toBeInTheDocument();
     expect(screen.getByRole("button", { name: /Watch Trailer/i })).toBeInTheDocument();
+    // Cast portrait strip & Behind the Camera credits render
+    expect(screen.getByAltText("Yura Borisov")).toBeInTheDocument();
+    expect(screen.getByText("Anora")).toBeInTheDocument();
+    expect(screen.getByText(/Rian Johnson, Ram Bergman/)).toBeInTheDocument();
 
-    // Press "1" -> Must See on Dennis and advance to Second Feature (which has no trailer)
+    // Press "1" -> Must See on Dennis and advance to Second Feature (no official trailer, but has Vibe + Meet the Artist + 2 stills)
     fireEvent.keyDown(window, { key: "1" });
     expect(screen.getByRole("heading", { name: "Second Feature" })).toBeInTheDocument();
     expect(screen.queryByRole("button", { name: /Watch Trailer/i })).not.toBeInTheDocument();
     expect(screen.queryByText(/Search Trailer on YouTube/i)).not.toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /Director’s Vibe/i })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /Meet the Artist/i })).toBeInTheDocument();
+    expect(screen.getByText("1/2")).toBeInTheDocument();
+
+    // Clicking Director's Vibe opens inline embed with clear previous-work warning banner
+    fireEvent.click(screen.getByRole("button", { name: /Director’s Vibe/i }));
+    expect(screen.getByText(/DIRECTOR’S PREVIOUS WORK/i)).toBeInTheDocument();
+    fireEvent.click(screen.getByRole("button", { name: /Back to Still/i }));
+
+    // Multi-still switcher cycles from still 1/2 to 2/2
+    fireEvent.click(screen.getByRole("button", { name: "Next still" }));
+    expect(screen.getByText("2/2")).toBeInTheDocument();
 
     const saved = JSON.parse(window.localStorage.getItem(STORAGE_KEY) || "{}");
     expect(saved.reviews["film-dennis"].status).toBe("must_see");

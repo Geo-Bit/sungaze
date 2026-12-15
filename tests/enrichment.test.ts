@@ -5,9 +5,14 @@ import path from "node:path";
 import type { NormalizedFilm } from "../scripts/lib/types.ts";
 import {
   isDescriptionCorroborated,
+  matchMeetTheArtistCandidate,
   parseYoutubeInitialData,
   scoreYoutubeCandidate,
 } from "../scripts/lib/youtube.ts";
+import {
+  fetchWikipediaCastProfiles,
+  looksLikePerformer,
+} from "../scripts/lib/cast.ts";
 import {
   fetchTmdbDirectorWorks,
   fetchTmdbFilmEnrichment,
@@ -34,9 +39,11 @@ const sampleFilm: NormalizedFilm = {
   creatorNames: ["Emily Mortimer"],
   cast: ["Yura Borisov", "Alison Oliver"],
   additionalCast: [],
+  keyCrew: [],
   shortDescription: "An English girl falls for a poet in 1990s Moscow.",
   fullDescription: "An English girl falls for a poet in 1990s Moscow.",
   stillImage: "https://example.com/dennis.png",
+  stillImages: ["https://example.com/dennis.png"],
   rawTrailerUrl: "",
 };
 
@@ -188,6 +195,105 @@ describe("YouTube trailer scoring & parsing", () => {
         publishedTime: "3 days ago",
       },
     ]);
+  });
+
+  it("matches official Sundance Institute Meet the Artist 2027 videos strictly by film title", () => {
+    const kateFilm = { ...sampleFilm, name: "Kate Might Die" };
+    const matched = matchMeetTheArtistCandidate(
+      {
+        videoId: "MA-HNpxUw0Q",
+        title: "Meet the Artist 2027: Mercedes Bryce Morgan on “Kate Might Die”",
+        channel: "Sundance Institute",
+        duration: "2:12",
+      },
+      kateFilm,
+    );
+    expect(matched).toEqual({
+      url: "https://www.youtube.com/watch?v=MA-HNpxUw0Q",
+      embedUrl: "https://www.youtube-nocookie.com/embed/MA-HNpxUw0Q?rel=0",
+      title: "Meet the Artist 2027: Mercedes Bryce Morgan on “Kate Might Die”",
+      duration: "2:12",
+    });
+
+    // Rejects wrong film even on Sundance Institute channel
+    expect(
+      matchMeetTheArtistCandidate(
+        {
+          videoId: "Huyl3qD7dcA",
+          title: "Meet the Artist 2027: Jared Lank on “Forerunner”",
+          channel: "Sundance Institute",
+        },
+        kateFilm,
+      ),
+    ).toBeNull();
+
+    // Rejects non-Sundance channel
+    expect(
+      matchMeetTheArtistCandidate(
+        {
+          videoId: "MA-HNpxUw0Q",
+          title: "Meet the Artist 2027: Mercedes Bryce Morgan on “Kate Might Die”",
+          channel: "Random Reposter",
+        },
+        kateFilm,
+      ),
+    ).toBeNull();
+  });
+
+  it("fetches cast portraits and Known For credits from Wikipedia/Wikidata while skipping non-performers", async () => {
+    expect(looksLikePerformer("American actress (born 1970)")).toBe(true);
+    expect(looksLikePerformer("City in Ohio, United States")).toBe(false);
+
+    const mockFetch: typeof fetch = async (input) => {
+      const url = String(input);
+      if (url.includes("en.wikipedia.org")) {
+        return new Response(
+          JSON.stringify({
+            query: {
+              pages: {
+                "1": {
+                  title: "Melissa McCarthy",
+                  description: "American actress (born 1970)",
+                  thumbnail: { source: "https://example.com/melissa.jpg" },
+                  pageprops: { wikibase_item: "Q229048" },
+                },
+                "2": {
+                  title: "Random Town",
+                  description: "Town in Colorado",
+                  thumbnail: { source: "https://example.com/town.jpg" },
+                  pageprops: { wikibase_item: "Q99999" },
+                },
+              },
+            },
+          }),
+        );
+      }
+      if (url.includes("query.wikidata.org")) {
+        return new Response(
+          JSON.stringify({
+            results: {
+              bindings: [
+                {
+                  actor: { value: "http://www.wikidata.org/entity/Q229048" },
+                  workLabel: { value: "Bridesmaids" },
+                },
+              ],
+            },
+          }),
+        );
+      }
+      return new Response("{}", { status: 404 });
+    };
+
+    const profiles = await fetchWikipediaCastProfiles(
+      ["Melissa McCarthy", "Random Town"],
+      mockFetch,
+    );
+    expect(profiles["melissa mccarthy"]).toEqual({
+      imageUrl: "https://example.com/melissa.jpg",
+      knownFor: "Bridesmaids",
+    });
+    expect(profiles["random town"]).toBeUndefined();
   });
 });
 

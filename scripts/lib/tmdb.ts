@@ -111,22 +111,118 @@ export async function fetchTmdbDirectorWorks(
   };
 }
 
+export async function fetchTmdbCastProfile(
+  name: string,
+  apiKey: string,
+  fetchImpl: typeof fetch = fetch,
+): Promise<{ popularity: number; imageUrl?: string; knownFor?: string }> {
+  const searchData = await tmdbGet<{
+    results?: Array<{
+      name: string;
+      popularity?: number;
+      profile_path?: string | null;
+      known_for?: Array<{ title?: string; name?: string }>;
+    }>;
+  }>("/search/person", { query: name }, apiKey, fetchImpl);
+  const top = searchData?.results?.[0];
+  if (!top) return { popularity: 0 };
+
+  const imageUrl = top.profile_path
+    ? `https://image.tmdb.org/t/p/w185${top.profile_path}`
+    : undefined;
+  const knownFor =
+    top.known_for?.[0]?.title?.trim() ??
+    top.known_for?.[0]?.name?.trim() ??
+    undefined;
+
+  return {
+    popularity: Number(top.popularity ?? 0),
+    ...(imageUrl ? { imageUrl } : {}),
+    ...(knownFor ? { knownFor } : {}),
+  };
+}
+
 export async function fetchTmdbCastPopularity(
   name: string,
   apiKey: string,
   fetchImpl: typeof fetch = fetch,
 ): Promise<number> {
+  const profile = await fetchTmdbCastProfile(name, apiKey, fetchImpl);
+  return profile.popularity;
+}
+
+export async function fetchTmdbWorkTrailer(
+  work: DirectorWork,
+  directorName: string,
+  apiKey: string,
+  fetchImpl: typeof fetch = fetch,
+): Promise<TrailerInfo | null> {
   const searchData = await tmdbGet<{
-    results?: Array<{ name: string; popularity?: number }>;
-  }>("/search/person", { query: name }, apiKey, fetchImpl);
-  return Number(searchData?.results?.[0]?.popularity ?? 0);
+    results?: Array<{
+      id: number;
+      media_type?: string;
+      title?: string;
+      name?: string;
+      release_date?: string;
+      first_air_date?: string;
+    }>;
+  }>("/search/multi", { query: work.title }, apiKey, fetchImpl);
+
+  const target = normalizeTitleKey(work.title);
+  const surname = directorName.split(/\s+/).at(-1)?.toLowerCase() ?? "";
+
+  const candidates = (searchData?.results ?? [])
+    .filter((r) => r.media_type === "movie" || r.media_type === "tv")
+    .filter((r) => normalizeTitleKey(r.title ?? r.name ?? "") === target)
+    .slice(0, 3);
+
+  for (const cand of candidates) {
+    const year = (cand.release_date ?? cand.first_air_date ?? "").slice(0, 4);
+    if (work.year && year && Math.abs(Number(year) - Number(work.year)) > 1) {
+      continue;
+    }
+    const prefix = cand.media_type === "tv" ? "/tv" : "/movie";
+    const detail = await tmdbGet<{
+      credits?: { crew?: Array<{ name?: string }> };
+      videos?: {
+        results?: Array<{
+          site?: string;
+          type?: string;
+          key?: string;
+          name?: string;
+          official?: boolean;
+        }>;
+      };
+    }>(`${prefix}/${cand.id}`, { append_to_response: "videos,credits" }, apiKey, fetchImpl);
+
+    if (!detail) continue;
+    const crew = (detail.credits?.crew ?? []).map((c) => (c.name ?? "").toLowerCase());
+    if (surname.length >= 4 && crew.length > 0 && !crew.some((n) => n.includes(surname))) {
+      continue;
+    }
+
+    const yt = (detail.videos?.results ?? [])
+      .filter((v) => v.site === "YouTube" && v.key && /trailer|teaser/i.test(v.type ?? ""))
+      .sort((a, b) => Number(b.official ?? false) - Number(a.official ?? false))[0];
+
+    if (yt?.key) {
+      return {
+        url: `https://www.youtube.com/watch?v=${yt.key}`,
+        embedUrl: `https://www.youtube-nocookie.com/embed/${yt.key}?rel=0`,
+        provider: "youtube",
+        title: yt.name,
+        source: "tmdb",
+      };
+    }
+  }
+  return null;
 }
 
 export async function fetchTmdbFilmEnrichment(
   film: NormalizedFilm,
   apiKey: string,
   fetchImpl: typeof fetch = fetch,
-): Promise<{ trailer: TrailerInfo | null; popularity: number }> {
+): Promise<{ trailer: TrailerInfo | null; popularity: number; extraStills: string[] }> {
   const isSeries = film.category === "episodic";
   const searchEndpoint = isSeries ? "/search/tv" : "/search/movie";
   const detailPrefix = isSeries ? "/tv" : "/movie";
@@ -156,13 +252,16 @@ export async function fetchTmdbFilmEnrichment(
   });
 
   if (!candidate) {
-    return { trailer: null, popularity: 0 };
+    return { trailer: null, popularity: 0, extraStills: [] };
   }
 
   const detail = await tmdbGet<{
     popularity?: number;
     credits?: {
       crew?: Array<{ job?: string; name?: string }>;
+    };
+    images?: {
+      backdrops?: Array<{ file_path?: string; width?: number }>;
     };
     videos?: {
       results?: Array<{
@@ -175,13 +274,17 @@ export async function fetchTmdbFilmEnrichment(
     };
   }>(
     `${detailPrefix}/${candidate.id}`,
-    { append_to_response: "videos,credits" },
+    { append_to_response: "videos,credits,images" },
     apiKey,
     fetchImpl,
   );
 
   if (!detail) {
-    return { trailer: null, popularity: Number(candidate.popularity ?? 0) };
+    return {
+      trailer: null,
+      popularity: Number(candidate.popularity ?? 0),
+      extraStills: [],
+    };
   }
 
   // If TMDB lists directors and our film has directors, verify at least one surname overlaps when possible
@@ -197,9 +300,14 @@ export async function fetchTmdbFilmEnrichment(
       (candidate.release_date ?? candidate.first_air_date ?? "").slice(0, 4),
     );
     if (!hasMatch && year && year < 2026) {
-      return { trailer: null, popularity: 0 };
+      return { trailer: null, popularity: 0, extraStills: [] };
     }
   }
+
+  const extraStills = (detail.images?.backdrops ?? [])
+    .filter((b) => Boolean(b.file_path) && (b.width ?? 1280) >= 800)
+    .slice(0, 3)
+    .map((b) => `https://image.tmdb.org/t/p/w1280${b.file_path}`);
 
   const videos = (detail.videos?.results ?? []).filter((v) => {
     const type = (v.type ?? "").toLowerCase();
@@ -243,5 +351,6 @@ export async function fetchTmdbFilmEnrichment(
   return {
     trailer,
     popularity: Number(detail.popularity ?? candidate.popularity ?? 0),
+    extraStills,
   };
 }

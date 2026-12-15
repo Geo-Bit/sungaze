@@ -1,12 +1,12 @@
 import React, { useEffect, useState } from "react";
-import type { EnrichedFilm, FilmReview } from "../types/film.ts";
-import { MediaPlayer } from "./MediaPlayer.tsx";
+import type { CastMember, EnrichedFilm, FilmReview } from "../types/film.ts";
+import { MediaPlayer, type ActiveVideoMode } from "./MediaPlayer.tsx";
 
 interface ScreeningStageProps {
   film: EnrichedFilm;
   review?: FilmReview;
-  showTrailer: boolean;
-  onToggleTrailer: () => void;
+  activeVideo: ActiveVideoMode;
+  onSelectVideo: (mode: ActiveVideoMode) => void;
 }
 
 const STATUS_LABELS: Record<FilmReview["status"], string> = {
@@ -16,11 +16,48 @@ const STATUS_LABELS: Record<FilmReview["status"], string> = {
   roulette: "🎲 Blind Roulette Pick",
 };
 
+function getInitials(name: string): string {
+  const parts = name.trim().split(/\s+/).filter(Boolean);
+  if (parts.length === 0) return "?";
+  if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
+  return `${parts[0][0]}${parts[parts.length - 1][0]}`.toUpperCase();
+}
+
+const CastPortraitChip: React.FC<{ member: CastMember }> = ({ member }) => {
+  const [imgFailed, setImgFailed] = useState(false);
+
+  useEffect(() => {
+    setImgFailed(false);
+  }, [member.imageUrl]);
+
+  const showImg = Boolean(member.imageUrl) && !imgFailed;
+
+  return (
+    <div className="cast-chip">
+      {showImg ? (
+        <img
+          className="cast-avatar"
+          src={member.imageUrl}
+          alt={member.name}
+          loading="lazy"
+          onError={() => setImgFailed(true)}
+        />
+      ) : (
+        <div className="cast-avatar cast-avatar-fallback" aria-hidden="true">
+          {getInitials(member.name)}
+        </div>
+      )}
+      <div className="cast-name">{member.name}</div>
+      {member.knownFor && <div className="cast-known">{member.knownFor}</div>}
+    </div>
+  );
+};
+
 export const ScreeningStage: React.FC<ScreeningStageProps> = ({
   film,
   review,
-  showTrailer,
-  onToggleTrailer,
+  activeVideo,
+  onSelectVideo,
 }) => {
   const [expandedSynopsis, setExpandedSynopsis] = useState(false);
   const [revealedBlind, setRevealedBlind] = useState(false);
@@ -76,12 +113,20 @@ export const ScreeningStage: React.FC<ScreeningStageProps> = ({
 
   const scoreTooltip = `Priority ${film.priorityScore}/100 — Section ${film.priorityBreakdown.section}, Pedigree ${film.priorityBreakdown.pedigree}, Buzz ${film.priorityBreakdown.buzz}, Media ${film.priorityBreakdown.readiness}`;
 
+  const castMembers = film.castMembers ?? [];
+  const hasRichCast = castMembers.some(
+    (c) => Boolean(c.imageUrl) || Boolean(c.knownFor),
+  );
+  const keyCrew = film.keyCrew ?? [];
+  const hasCreditsBlock =
+    film.directors.length > 0 || film.cast.length > 0 || keyCrew.length > 0;
+
   return (
     <article className="screening-stage" key={film.id}>
       <MediaPlayer
         film={film}
-        showTrailer={showTrailer}
-        onToggleTrailer={onToggleTrailer}
+        activeVideo={activeVideo}
+        onSelectVideo={onSelectVideo}
       />
 
       <div className="dossier">
@@ -129,44 +174,76 @@ export const ScreeningStage: React.FC<ScreeningStageProps> = ({
           )}
         </div>
 
-        <div className="credits-card">
-          {film.directors.length > 0 && (
-            <div className="credit-row">
-              <div>
-                <span className="credit-label">
-                  {film.creatorRole === "Director"
-                    ? "Directed by"
-                    : film.creatorRole === "Creator"
-                      ? "Created by"
-                      : "Lead Artist"}
-                </span>
-                {film.directors.map((d) => d.name).join(", ")}
-              </div>
-              {film.directors.some((d) => d.previousWorks.length > 0) && (
-                <div className="prev-works">
-                  Previously:{" "}
-                  {film.directors
-                    .flatMap((d) => d.previousWorks)
-                    .slice(0, 4)
-                    .map((w, idx) => (
-                      <React.Fragment key={`${w.title}-${idx}`}>
-                        {idx > 0 ? ", " : ""}
-                        <em>{w.title}</em>
-                        {w.year ? ` (${w.year})` : ""}
-                      </React.Fragment>
-                    ))}
+        {hasCreditsBlock && (
+          <div className="credits-card">
+            {film.directors.length > 0 && (
+              <div className="credit-row">
+                <div>
+                  <span className="credit-label">
+                    {film.creatorRole === "Director"
+                      ? "Directed by"
+                      : film.creatorRole === "Creator"
+                        ? "Created by"
+                        : "Lead Artist"}
+                  </span>
+                  {film.directors.map((d) => d.name).join(", ")}
                 </div>
-              )}
-            </div>
-          )}
+                {film.directors.some((d) => d.previousWorks.length > 0) && (
+                  <div className="prev-works">
+                    Previously:{" "}
+                    {film.directors
+                      .flatMap((d) => d.previousWorks)
+                      .slice(0, 4)
+                      .map((w, idx) => (
+                        <React.Fragment key={`${w.title}-${idx}`}>
+                          {idx > 0 ? ", " : ""}
+                          <em>{w.title}</em>
+                          {w.year ? ` (${w.year})` : ""}
+                        </React.Fragment>
+                      ))}
+                  </div>
+                )}
+              </div>
+            )}
 
-          {film.cast.length > 0 && (
-            <div className="credit-row">
-              <span className="credit-label">Starring</span>
-              {film.cast.slice(0, 6).join(", ")}
-            </div>
-          )}
-        </div>
+            {hasRichCast ? (
+              <div>
+                <div className="cast-section-label">Starring</div>
+                <div className="cast-strip">
+                  {castMembers.slice(0, 5).map((member) => (
+                    <CastPortraitChip key={member.name} member={member} />
+                  ))}
+                </div>
+              </div>
+            ) : (
+              film.cast.length > 0 && (
+                <div className="credit-row">
+                  <span className="credit-label">Starring</span>
+                  {film.cast.slice(0, 6).join(", ")}
+                </div>
+              )
+            )}
+
+            {keyCrew.length > 0 && (
+              <div className="crew-divider">
+                <div className="cast-section-label" style={{ marginBottom: 2 }}>
+                  Behind the Camera
+                </div>
+                <div className="crew-chips">
+                  {keyCrew.map((item) => (
+                    <span
+                      key={item.role}
+                      className={`crew-chip${item.highlight ? " crew-highlight" : ""}`}
+                    >
+                      <span className="crew-role">{item.role}</span>{" "}
+                      {item.names.join(", ")}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            )}
+          </div>
+        )}
 
         <div className="dossier-footer">
           <span>

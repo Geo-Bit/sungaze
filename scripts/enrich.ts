@@ -2,23 +2,33 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import type {
+  CastMember,
   DirectorProfile,
+  DirectorVibeTrailer,
   EnrichedProgram,
+  MeetTheArtistVideo,
   TrailerInfo,
 } from "../src/types/film.ts";
+import { fetchWikipediaCastProfiles } from "./lib/cast.ts";
 import { normalizeProgram } from "./lib/normalize.ts";
 import { rankFilms, type RankingSignals, type UnrankedFilm } from "./lib/ranker.ts";
 import { fetchSundanceProgram, parseTrailerUrl } from "./lib/sundance.ts";
 import {
-  fetchTmdbCastPopularity,
+  fetchTmdbCastProfile,
   fetchTmdbDirectorWorks,
   fetchTmdbFilmEnrichment,
+  fetchTmdbWorkTrailer,
 } from "./lib/tmdb.ts";
 import type { EnrichmentCache, NormalizedFilm } from "./lib/types.ts";
 import { fetchWikidataDirectorWorks } from "./lib/wikidata.ts";
-import { searchYoutubeTrailer } from "./lib/youtube.ts";
+import {
+  searchDirectorWorkTrailer,
+  searchMeetTheArtist,
+  searchYoutubeTrailer,
+} from "./lib/youtube.ts";
 
 const PERSON_CACHE_TTL_MS = 7 * 24 * 60 * 60 * 1000;
+const WORK_TRAILER_CACHE_TTL_MS = 14 * 24 * 60 * 60 * 1000;
 const TRAILER_RECHECK_MS = 20 * 60 * 60 * 1000;
 
 export interface EnrichOptions {
@@ -43,13 +53,14 @@ function loadCache(cachePath: string): EnrichmentCache {
           people: parsed.people ?? {},
           cast: parsed.cast ?? {},
           films: parsed.films ?? {},
+          workTrailers: parsed.workTrailers ?? {},
         };
       }
     }
   } catch {
     // Fall back to fresh cache if corrupted
   }
-  return { version: 1, people: {}, cast: {}, films: {} };
+  return { version: 1, people: {}, cast: {}, films: {}, workTrailers: {} };
 }
 
 function isFresh(isoDate: string | undefined, ttlMs: number): boolean {
@@ -136,25 +147,71 @@ export async function enrichProgram(
     });
   }
 
-  // 2. Resolve top-billed cast prominence when TMDB is enabled
-  if (!skipNetwork && tmdbApiKey) {
+  // 2. Resolve top-billed cast portraits + "Known For" credits (TMDB primary, batched Wikipedia/Wikidata fallback)
+  if (!skipNetwork) {
     const uniqueCast = Array.from(
-      new Set(normalizedFilms.flatMap((f) => f.cast.slice(0, 3))),
+      new Set(normalizedFilms.flatMap((f) => f.cast.slice(0, 5))),
     );
-    await runPool(uniqueCast, concurrency, async (actorName) => {
-      const key = actorName.toLowerCase();
-      const cached = cache.cast[key];
-      if (cached && isFresh(cached.checkedAt, PERSON_CACHE_TTL_MS)) return;
-      const popularity = await fetchTmdbCastPopularity(
-        actorName,
-        tmdbApiKey,
-        fetchImpl,
-      );
-      cache.cast[key] = { popularity, checkedAt: nowIso };
+
+    if (tmdbApiKey) {
+      await runPool(uniqueCast, concurrency, async (actorName) => {
+        const key = actorName.toLowerCase();
+        const cached = cache.cast[key];
+        const needsUpgrade = cached?.source !== "tmdb";
+        if (cached && isFresh(cached.checkedAt, PERSON_CACHE_TTL_MS) && !needsUpgrade) {
+          return;
+        }
+        const profile = await fetchTmdbCastProfile(actorName, tmdbApiKey, fetchImpl);
+        cache.cast[key] = {
+          popularity: profile.popularity,
+          ...(profile.imageUrl ? { imageUrl: profile.imageUrl } : {}),
+          ...(profile.knownFor ? { knownFor: profile.knownFor } : {}),
+          source: profile.imageUrl || profile.knownFor ? "tmdb" : "none",
+          checkedAt: nowIso,
+        };
+      });
+    }
+
+    const needWikiCast = uniqueCast.filter((name) => {
+      const cached = cache.cast[name.toLowerCase()];
+      if (!cached) return true;
+      if (cached.imageUrl || cached.knownFor) {
+        return !isFresh(cached.checkedAt, PERSON_CACHE_TTL_MS);
+      }
+      return !isFresh(cached.checkedAt, PERSON_CACHE_TTL_MS);
     });
+
+    if (needWikiCast.length > 0) {
+      const wikiProfiles = await fetchWikipediaCastProfiles(needWikiCast, fetchImpl);
+      for (const actorName of needWikiCast) {
+        const key = actorName.toLowerCase();
+        const existing = cache.cast[key];
+        const wiki = wikiProfiles[key];
+        cache.cast[key] = {
+          popularity: existing?.popularity ?? 0,
+          ...(wiki?.imageUrl
+            ? { imageUrl: wiki.imageUrl }
+            : existing?.imageUrl
+              ? { imageUrl: existing.imageUrl }
+              : {}),
+          ...(wiki?.knownFor
+            ? { knownFor: wiki.knownFor }
+            : existing?.knownFor
+              ? { knownFor: existing.knownFor }
+              : {}),
+          source:
+            wiki?.imageUrl || wiki?.knownFor
+              ? "wikipedia"
+              : existing?.source ?? "none",
+          checkedAt: nowIso,
+        };
+      }
+    }
   }
 
-  // 3. Resolve trailers & film buzz per film
+  // 3. Resolve trailers, Meet the Artist 2027 videos, Director's Vibe trailers & extra stills
+  const workTrailersCache = cache.workTrailers ?? (cache.workTrailers = {});
+
   const resolveFilm = async (
     film: NormalizedFilm,
   ): Promise<{ film: UnrankedFilm; signals: RankingSignals }> => {
@@ -163,6 +220,9 @@ export async function enrichProgram(
       parseTrailerUrl(film.rawTrailerUrl, "sundance") ??
       cachedFilm?.trailer ??
       null;
+    let meetTheArtist: MeetTheArtistVideo | null =
+      cachedFilm?.meetTheArtist ?? null;
+    let extraStills: string[] = cachedFilm?.extraStills ?? [];
     let tmdbPopularity = cachedFilm?.tmdbPopularity ?? 0;
 
     if (!skipNetwork) {
@@ -179,6 +239,9 @@ export async function enrichProgram(
         if (tmdbFilm.trailer && (!trailer || trailer.source === "youtube")) {
           trailer = tmdbFilm.trailer;
         }
+        if (tmdbFilm.extraStills.length > 0) {
+          extraStills = tmdbFilm.extraStills;
+        }
       }
 
       const shouldSearchYoutube =
@@ -193,11 +256,31 @@ export async function enrichProgram(
         }
       }
 
+      const shouldSearchMeetArtist =
+        !meetTheArtist &&
+        !film.sections.some((s) => s.toLowerCase() === "legacy") &&
+        (!cachedFilm?.meetTheArtistCheckedAt ||
+          !isFresh(cachedFilm.meetTheArtistCheckedAt, TRAILER_RECHECK_MS));
+
+      if (shouldSearchMeetArtist) {
+        const mta = await searchMeetTheArtist(film, fetchImpl);
+        if (mta) {
+          meetTheArtist = mta;
+        }
+      }
+
       cache.films[film.id] = {
         trailer,
+        meetTheArtist,
+        ...(extraStills.length > 0 ? { extraStills } : {}),
         tmdbPopularity,
         trailerCheckedAt: nowIso,
-        ...(tmdbApiKey ? { tmdbCheckedAt: nowIso } : cachedFilm?.tmdbCheckedAt ? { tmdbCheckedAt: cachedFilm.tmdbCheckedAt } : {}),
+        meetTheArtistCheckedAt: nowIso,
+        ...(tmdbApiKey
+          ? { tmdbCheckedAt: nowIso }
+          : cachedFilm?.tmdbCheckedAt
+            ? { tmdbCheckedAt: cachedFilm.tmdbCheckedAt }
+            : {}),
       };
     }
 
@@ -214,10 +297,58 @@ export async function enrichProgram(
       };
     });
 
+    // Resolve Director's Vibe trailer from the director's top prior work when no 2027 trailer exists yet
+    let directorVibeTrailer: DirectorVibeTrailer | null = null;
+    if (!trailer) {
+      for (const dir of directors) {
+        for (const work of dir.previousWorks.slice(0, 2)) {
+          const workKey = `${dir.name.toLowerCase()}::${work.title.toLowerCase()}`;
+          let cachedWork = workTrailersCache[workKey];
+          if (
+            !skipNetwork &&
+            (!cachedWork || !isFresh(cachedWork.checkedAt, WORK_TRAILER_CACHE_TTL_MS))
+          ) {
+            let found: TrailerInfo | null = null;
+            if (tmdbApiKey) {
+              found = await fetchTmdbWorkTrailer(work, dir.name, tmdbApiKey, fetchImpl);
+            }
+            if (!found) {
+              found = await searchDirectorWorkTrailer(work, dir.name, fetchImpl);
+            }
+            cachedWork = { trailer: found, checkedAt: nowIso };
+            workTrailersCache[workKey] = cachedWork;
+          }
+          if (cachedWork?.trailer) {
+            directorVibeTrailer = {
+              workTitle: work.title,
+              ...(work.year ? { workYear: work.year } : {}),
+              directorName: dir.name,
+              trailer: cachedWork.trailer,
+            };
+            break;
+          }
+        }
+        if (directorVibeTrailer) break;
+      }
+    }
+
+    const castMembers: CastMember[] = film.cast.slice(0, 5).map((actor) => {
+      const entry = cache.cast[actor.toLowerCase()];
+      return {
+        name: actor,
+        ...(entry?.imageUrl ? { imageUrl: entry.imageUrl } : {}),
+        ...(entry?.knownFor ? { knownFor: entry.knownFor } : {}),
+      };
+    });
+
     const castProminence = film.cast.slice(0, 3).reduce((max, actor) => {
       const pop = cache.cast[actor.toLowerCase()]?.popularity ?? 0;
       return Math.max(max, pop);
     }, 0);
+
+    const stillImages = Array.from(
+      new Set([...film.stillImages, ...extraStills].filter(Boolean)),
+    );
 
     const unranked: UnrankedFilm = {
       id: film.id,
@@ -239,11 +370,16 @@ export async function enrichProgram(
       creatorRole: film.creatorRole,
       directors,
       cast: film.cast,
+      castMembers,
       additionalCast: film.additionalCast,
+      keyCrew: film.keyCrew,
       shortDescription: film.shortDescription,
       fullDescription: film.fullDescription,
       stillImage: film.stillImage,
+      stillImages,
       trailer,
+      directorVibeTrailer,
+      meetTheArtist,
     };
 
     return {
@@ -262,6 +398,15 @@ export async function enrichProgram(
 
   const rankedFilms = rankFilms(resolved);
   const withTrailer = rankedFilms.filter((f) => Boolean(f.trailer)).length;
+  const withDirectorVibe = rankedFilms.filter((f) =>
+    Boolean(f.directorVibeTrailer),
+  ).length;
+  const withMeetTheArtist = rankedFilms.filter((f) =>
+    Boolean(f.meetTheArtist),
+  ).length;
+  const withCastPortraits = rankedFilms.filter((f) =>
+    f.castMembers.some((c) => Boolean(c.imageUrl)),
+  ).length;
   const withDirectorHistory = rankedFilms.filter((f) =>
     f.directors.some((d) => d.previousWorks.length > 0),
   ).length;
@@ -273,6 +418,9 @@ export async function enrichProgram(
       rawCount: rawFilms.length,
       filteredCount: rankedFilms.length,
       withTrailer,
+      withDirectorVibe,
+      withMeetTheArtist,
+      withCastPortraits,
       withDirectorHistory,
       tmdbEnabled: Boolean(tmdbApiKey),
     },
@@ -287,7 +435,7 @@ export async function enrichProgram(
 
   if (!skipNetwork) {
     console.log(
-      `[sungaze:enrich] ${rankedFilms.length} films ranked (${withTrailer} trailers, ${withDirectorHistory} with director credits, liveSundance=${refreshedLive}, tmdb=${Boolean(tmdbApiKey)})`,
+      `[sungaze:enrich] ${rankedFilms.length} films ranked (${withTrailer} trailers, ${withDirectorVibe} director vibe clips, ${withMeetTheArtist} Meet the Artist, ${withCastPortraits} w/ cast portraits, ${withDirectorHistory} w/ director credits, liveSundance=${refreshedLive}, tmdb=${Boolean(tmdbApiKey)})`,
     );
   }
 

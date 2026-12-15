@@ -17,6 +17,7 @@ import { decodeShareHash } from "./lib/shareLink.ts";
 import { loadLocalSession, saveLocalSession } from "./lib/storage.ts";
 import { TopBar, type ReviewCounts } from "./components/TopBar.tsx";
 import { ScreeningStage } from "./components/ScreeningStage.tsx";
+import type { ActiveVideoMode } from "./components/MediaPlayer.tsx";
 import { TriageBar } from "./components/TriageBar.tsx";
 import { QueueDrawer } from "./components/QueueDrawer.tsx";
 import { RouletteModal } from "./components/RouletteModal.tsx";
@@ -52,7 +53,7 @@ export const App: React.FC<AppProps> = ({ initialProgram }) => {
   const [draftNotes, setDraftNotes] = useState<Record<string, string>>({});
   const [currentFilmId, setCurrentFilmId] = useState<string | null>(null);
   const [filters, setFilters] = useState<FilterState>(DEFAULT_FILTERS);
-  const [showTrailer, setShowTrailer] = useState(false);
+  const [activeVideo, setActiveVideo] = useState<ActiveVideoMode>("none");
 
   const [queueOpen, setQueueOpen] = useState(false);
   const [rouletteOpen, setRouletteOpen] = useState(false);
@@ -140,7 +141,7 @@ export const App: React.FC<AppProps> = ({ initialProgram }) => {
     currentIndex >= 0 ? queueFilms[currentIndex] : null;
 
   useEffect(() => {
-    setShowTrailer(false);
+    setActiveVideo("none");
   }, [currentFilm?.id]);
 
   const counts = useMemo<ReviewCounts>(() => {
@@ -317,7 +318,7 @@ export const App: React.FC<AppProps> = ({ initialProgram }) => {
         if (queueOpen) setQueueOpen(false);
         else if (rouletteOpen) setRouletteOpen(false);
         else if (sessionOpen) setSessionOpen(false);
-        else if (showTrailer) setShowTrailer(false);
+        else if (activeVideo !== "none") setActiveVideo("none");
         else if (document.activeElement instanceof HTMLElement) {
           document.activeElement.blur();
         }
@@ -344,9 +345,16 @@ export const App: React.FC<AppProps> = ({ initialProgram }) => {
         e.preventDefault();
         goNext();
       } else if (e.key === " ") {
-        if (currentFilm?.trailer) {
+        const defaultMode: ActiveVideoMode = currentFilm?.trailer
+          ? "trailer"
+          : currentFilm?.meetTheArtist
+            ? "artist"
+            : currentFilm?.directorVibeTrailer
+              ? "vibe"
+              : "none";
+        if (defaultMode !== "none") {
           e.preventDefault();
-          setShowTrailer((v) => !v);
+          setActiveVideo((v) => (v === "none" ? defaultMode : "none"));
         }
       } else if (key === "n") {
         e.preventDefault();
@@ -372,7 +380,7 @@ export const App: React.FC<AppProps> = ({ initialProgram }) => {
     queueOpen,
     rouletteOpen,
     sessionOpen,
-    showTrailer,
+    activeVideo,
     currentFilm,
     handleVote,
     goPrev,
@@ -486,8 +494,8 @@ export const App: React.FC<AppProps> = ({ initialProgram }) => {
           <ScreeningStage
             film={currentFilm}
             review={savedReview}
-            showTrailer={showTrailer}
-            onToggleTrailer={() => setShowTrailer((v) => !v)}
+            activeVideo={activeVideo}
+            onSelectVideo={setActiveVideo}
           />
         ) : (
           <div className="empty-stage">

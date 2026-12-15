@@ -25,11 +25,16 @@ function makeBaseFilm(
     creatorRole: "Director",
     directors: [{ name: "Jane Director", previousWorks: [] }],
     cast: [],
+    castMembers: [],
     additionalCast: [],
+    keyCrew: [],
     shortDescription: "A compelling festival story.",
     fullDescription: "A compelling festival story.",
     stillImage: "https://example.com/still.jpg",
+    stillImages: ["https://example.com/still.jpg"],
     trailer: null,
+    directorVibeTrailer: null,
+    meetTheArtist: null,
     ...overrides,
   };
 }

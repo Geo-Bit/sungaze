@@ -21,6 +21,32 @@ export interface TrailerInfo {
   source: "sundance" | "tmdb" | "youtube";
 }
 
+export interface DirectorVibeTrailer {
+  workTitle: string;
+  workYear?: string;
+  directorName: string;
+  trailer: TrailerInfo;
+}
+
+export interface MeetTheArtistVideo {
+  url: string;
+  embedUrl: string;
+  title: string;
+  duration?: string;
+}
+
+export interface CastMember {
+  name: string;
+  imageUrl?: string;
+  knownFor?: string;
+}
+
+export interface KeyCrewCredit {
+  role: string;
+  names: string[];
+  highlight?: boolean;
+}
+
 export interface PriorityBreakdown {
   section: number;
   pedigree: number;
@@ -48,11 +74,16 @@ export interface EnrichedFilm {
   creatorRole: CreatorRole;
   directors: DirectorProfile[];
   cast: string[];
+  castMembers: CastMember[];
   additionalCast: string[];
+  keyCrew: KeyCrewCredit[];
   shortDescription: string;
   fullDescription: string;
   stillImage: string;
+  stillImages: string[];
   trailer: TrailerInfo | null;
+  directorVibeTrailer: DirectorVibeTrailer | null;
+  meetTheArtist: MeetTheArtistVideo | null;
   priorityScore: number;
   priorityRank: number;
   priorityBreakdown: PriorityBreakdown;
@@ -65,6 +96,9 @@ export interface EnrichedProgram {
     rawCount: number;
     filteredCount: number;
     withTrailer: number;
+    withDirectorVibe?: number;
+    withMeetTheArtist?: number;
+    withCastPortraits?: number;
     withDirectorHistory: number;
     tmdbEnabled: boolean;
   };

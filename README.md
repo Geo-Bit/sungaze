@@ -4,8 +4,13 @@ An **Alpine Dusk Cinema** static web app for exploring, watching trailers, and t
 
 ## Features
 
-- **TV-Friendly Screening Room**: One film on stage at a time with widescreen stills, inline YouTube/Vimeo trailer playback (`youtube-nocookie.com`), concise synopsis snippets, director previous works, cast, and official Sundance links.
-- **Smart Festival Priority Ranking**: Surfaces Premieres and major Competitions first, boosted by director/cast pedigree, buzz, and trailer readiness — while keeping Episodic, Shorts, and New Frontier filterable below.
+- **TV-Friendly Screening Room**: One film on stage at a time with clean, unobstructed widescreen stills, inline YouTube/Vimeo playback (`youtube-nocookie.com`) tucked into a media strip below the still, concise synopsis snippets, director previous works, and official Sundance links.
+- **Rich Pre-Trailer Media & Context**:
+  - **Director's Vibe Check**: When a 2027 world premiere doesn't have an official trailer yet, plays a clearly badged trailer from the director's notable previous work to preview their tone and visual style.
+  - **Sundance "Meet the Artist 2027"**: Automatically detects and embeds official Sundance Institute filmmaker intro videos.
+  - **Cast Portrait Strip + "Known For"**: Circular actor headshots with a recognizable credit (via TMDB when configured, or batched Wikipedia/Wikidata zero-key fallback).
+  - **Multi-Still Switcher & Behind the Camera**: Cycles through multiple stills when available and highlights Studios, Executive Producers, Cinematographers, Composers, and Writers from the festival credits.
+- **Smart Festival Priority Ranking**: Surfaces Premieres and major Competitions first, boosted by director/cast pedigree, buzz, and media readiness — while keeping Episodic, Shorts, and New Frontier filterable below.
 - **Couch-Ready Keyboard Flow**:
   - `1` / `2` / `3` — Flag **★ Must See**, **✓ Interested**, or **✕ Pass** and advance
   - `←` / `→` (or `K` / `J`) — Browse previous / next film

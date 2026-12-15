@@ -2,6 +2,8 @@ import type {
   CreatorRole,
   DirectorWork,
   FilmCategory,
+  KeyCrewCredit,
+  MeetTheArtistVideo,
   TrailerInfo,
 } from "../../src/types/film.ts";
 
@@ -25,6 +27,7 @@ export interface RawFilm {
   shortDescription: string;
   description: string;
   stillImage: string;
+  stillImages?: string[];
   trailerUrl: string;
   hasMatinee?: boolean;
   screenings?: string[];
@@ -56,9 +59,11 @@ export interface NormalizedFilm {
   creatorNames: string[];
   cast: string[];
   additionalCast: string[];
+  keyCrew: KeyCrewCredit[];
   shortDescription: string;
   fullDescription: string;
   stillImage: string;
+  stillImages: string[];
   rawTrailerUrl: string;
 }
 
@@ -71,13 +76,24 @@ export interface PersonCacheEntry {
 
 export interface CastCacheEntry {
   popularity: number;
+  imageUrl?: string;
+  knownFor?: string;
+  source?: "tmdb" | "wikipedia" | "none";
+  checkedAt: string;
+}
+
+export interface WorkTrailerCacheEntry {
+  trailer: TrailerInfo | null;
   checkedAt: string;
 }
 
 export interface FilmCacheEntry {
   trailer: TrailerInfo | null;
+  meetTheArtist?: MeetTheArtistVideo | null;
+  extraStills?: string[];
   tmdbPopularity: number;
   trailerCheckedAt: string;
+  meetTheArtistCheckedAt?: string;
   tmdbCheckedAt?: string;
 }
 
@@ -86,4 +102,5 @@ export interface EnrichmentCache {
   people: Record<string, PersonCacheEntry>;
   cast: Record<string, CastCacheEntry>;
   films: Record<string, FilmCacheEntry>;
+  workTrailers?: Record<string, WorkTrailerCacheEntry>;
 }

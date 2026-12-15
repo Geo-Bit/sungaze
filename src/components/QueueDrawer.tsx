@@ -233,8 +233,13 @@ export const QueueDrawer: React.FC<QueueDrawerProps> = ({
                   </div>
                   <div className="queue-row-badges">
                     {!isBlind && film.trailer && (
-                      <span title="Trailer available" style={{ color: "var(--amber-soft)" }}>
+                      <span title="Official trailer available" style={{ color: "var(--amber-soft)" }}>
                         ▶
+                      </span>
+                    )}
+                    {!isBlind && film.meetTheArtist && (
+                      <span title="Sundance Meet the Artist video" style={{ color: "var(--sky)" }}>
+                        🎬
                       </span>
                     )}
                     {rev && (

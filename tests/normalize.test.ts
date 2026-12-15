@@ -70,6 +70,25 @@ describe("normalizeProgram", () => {
     expect(result.availableOnline).toBe(true);
     expect(result.shortDescription).toBe("A documentary journey.");
     expect(result.fullDescription).not.toContain("Available online for public");
+    expect(result.stillImages).toEqual(["https://example.com/still.jpg"]);
+  });
+
+  it("extracts highlighted Behind-the-Camera credits without repeating the director as writer", () => {
+    const rawPath = path.resolve(process.cwd(), "data/program.json");
+    const raw = JSON.parse(fs.readFileSync(rawPath, "utf8")) as RawProgramFile;
+    const turpentineRaw = raw.films.find((f) => f.name === "Turpentine")!;
+    const turpentine = normalizeFilm(turpentineRaw);
+
+    const roles = turpentine.keyCrew.map((c) => c.role);
+    expect(roles).toContain("Exec. Producers");
+    expect(roles).toContain("Cinematography");
+    expect(roles).toContain("Music");
+    expect(roles).toContain("Writer");
+
+    const ep = turpentine.keyCrew.find((c) => c.role === "Exec. Producers");
+    expect(ep?.highlight).toBe(true);
+    expect(ep?.names).toContain("Rian Johnson");
+    expect(ep?.names).toContain("Ram Bergman");
   });
 
   it("detects QA test placeholder entries cleanly", () => {

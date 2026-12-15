@@ -90,7 +90,11 @@ export function scoreFilm(
   );
   const buzz = clamp(featureBonus + popPts, 0, 15);
 
-  const trailerPts = film.trailer ? 7 : 0;
+  const trailerPts = film.trailer
+    ? 7
+    : film.meetTheArtist || film.directorVibeTrailer
+      ? 3
+      : 0;
   const stillPts = film.stillImage ? 3 : 0;
   const readiness = clamp(trailerPts + stillPts, 0, 10);
 

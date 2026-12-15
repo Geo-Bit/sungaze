@@ -1,4 +1,8 @@
-import type { CreatorRole, FilmCategory } from "../../src/types/film.ts";
+import type {
+  CreatorRole,
+  FilmCategory,
+  KeyCrewCredit,
+} from "../../src/types/film.ts";
 import type { NormalizedFilm, RawFilm } from "./types.ts";
 
 const PLACEHOLDER_TITLE_RE = /\bfake\b|\btest[a-z]{2,}\b/i;
@@ -121,6 +125,87 @@ function cleanStringList(items: string[] | undefined): string[] {
   return out;
 }
 
+function extractKeyCrew(
+  credits: Record<string, string> | undefined,
+  creatorNames: string[],
+): KeyCrewCredit[] {
+  if (!credits) return [];
+  const entries = Object.entries(credits);
+  const creatorSet = new Set(creatorNames.map((n) => n.toLowerCase()));
+
+  const findNames = (patterns: RegExp[], limit: number, excludeCreators = false): string[] => {
+    const out: string[] = [];
+    const seen = new Set<string>();
+    for (const [key, val] of entries) {
+      if (!patterns.some((p) => p.test(key.trim()))) continue;
+      for (const name of splitNames(val)) {
+        const lower = name.toLowerCase();
+        if (excludeCreators && creatorSet.has(lower)) continue;
+        if (!seen.has(lower)) {
+          seen.add(lower);
+          out.push(name);
+          if (out.length >= limit) return out;
+        }
+      }
+    }
+    return out;
+  };
+
+  const crew: KeyCrewCredit[] = [];
+
+  const companies = findNames(
+    [/^companies$/i, /^production\s+compan(y|ies)$/i, /^studio$/i],
+    3,
+  );
+  if (companies.length > 0) {
+    crew.push({ role: "Studio", names: companies, highlight: true });
+  }
+
+  const execProducers = findNames([/^executive\s+producers?$/i], 3, true);
+  if (execProducers.length > 0) {
+    crew.push({
+      role: execProducers.length === 1 ? "Exec. Producer" : "Exec. Producers",
+      names: execProducers,
+      highlight: true,
+    });
+  } else {
+    const producers = findNames([/^producers?$/i, /^produced\s+by$/i], 3, true);
+    if (producers.length > 0) {
+      crew.push({
+        role: producers.length === 1 ? "Producer" : "Producers",
+        names: producers,
+        highlight: companies.length === 0,
+      });
+    }
+  }
+
+  const dop = findNames(
+    [/^director\s+of\s+photography$/i, /^cinematograph(er|y)$/i],
+    2,
+  );
+  if (dop.length > 0) {
+    crew.push({ role: "Cinematography", names: dop });
+  }
+
+  const music = findNames(
+    [/^composers?$/i, /^(original\s+)?music(\s+by)?$/i],
+    2,
+  );
+  if (music.length > 0) {
+    crew.push({ role: "Music", names: music });
+  }
+
+  const writers = findNames([/^screenwriters?$/i, /^writers?$/i], 2, true);
+  if (writers.length > 0) {
+    crew.push({
+      role: writers.length === 1 ? "Writer" : "Writers",
+      names: writers,
+    });
+  }
+
+  return crew.slice(0, 4);
+}
+
 export function normalizeFilm(raw: RawFilm): NormalizedFilm {
   const rawSections = cleanStringList(raw.sections);
   const formats = cleanStringList(raw.formats);
@@ -137,6 +222,11 @@ export function normalizeFilm(raw: RawFilm): NormalizedFilm {
       : shortSource;
 
   const { creatorRole, creatorNames } = resolveCreators(raw);
+  const primaryStill = cleanText(raw.stillImage);
+  const stillImages = cleanStringList([
+    primaryStill,
+    ...(raw.stillImages ?? []),
+  ]);
 
   return {
     id: cleanText(raw.id),
@@ -159,9 +249,11 @@ export function normalizeFilm(raw: RawFilm): NormalizedFilm {
     creatorNames,
     cast: splitNames(raw.cast),
     additionalCast: splitNames(raw.additionalCast),
+    keyCrew: extractKeyCrew(raw.credits, creatorNames),
     shortDescription,
     fullDescription: fullDescription || shortDescription,
-    stillImage: cleanText(raw.stillImage),
+    stillImage: primaryStill,
+    stillImages,
     rawTrailerUrl: cleanText(raw.trailerUrl),
   };
 }

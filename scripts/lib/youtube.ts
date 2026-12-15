@@ -1,4 +1,8 @@
-import type { TrailerInfo } from "../../src/types/film.ts";
+import type {
+  DirectorWork,
+  MeetTheArtistVideo,
+  TrailerInfo,
+} from "../../src/types/film.ts";
 import type { NormalizedFilm } from "./types.ts";
 
 export interface YoutubeCandidate {
@@ -6,6 +10,7 @@ export interface YoutubeCandidate {
   title: string;
   channel?: string;
   publishedTime?: string;
+  duration?: string;
   snippet?: string;
 }
 
@@ -348,6 +353,8 @@ function collectVideoRenderers(
     const channel = ownerObj?.runs?.map((r) => r.text ?? "").join("") ?? "";
     const pubObj = vr.publishedTimeText as { simpleText?: string } | undefined;
     const publishedTime = pubObj?.simpleText ?? "";
+    const lenObj = vr.lengthText as { simpleText?: string } | undefined;
+    const duration = lenObj?.simpleText ?? "";
     const snippetsArr = vr.detailedMetadataSnippets as
       | Array<{ snippetText?: { runs?: Array<{ text?: string }> } }>
       | undefined;
@@ -360,6 +367,7 @@ function collectVideoRenderers(
         title,
         channel,
         ...(publishedTime ? { publishedTime } : {}),
+        ...(duration ? { duration } : {}),
         ...(snippet ? { snippet } : {}),
       });
     }
@@ -555,6 +563,142 @@ export async function searchYoutubeTrailer(
         candidate.title,
         candidate.channel ?? "",
         film,
+      )
+    ) {
+      return {
+        url: `https://www.youtube.com/watch?v=${candidate.videoId}`,
+        embedUrl: `https://www.youtube-nocookie.com/embed/${candidate.videoId}?rel=0`,
+        provider: "youtube",
+        title: candidate.title,
+        source: "youtube",
+      };
+    }
+  }
+
+  return null;
+}
+
+/**
+ * Matches an official Sundance Institute "Meet the Artist 2027" clip for a specific film.
+ * Strictly requires channel "Sundance Institute" and an exact normalized quoted title match.
+ */
+export function matchMeetTheArtistCandidate(
+  candidate: YoutubeCandidate,
+  film: NormalizedFilm,
+): MeetTheArtistVideo | null {
+  if (!/^[A-Za-z0-9_-]{11}$/.test(candidate.videoId)) return null;
+  const chNorm = normalizeWords(candidate.channel ?? "");
+  if (chNorm !== "sundance institute" && chNorm !== "sundance film festival") {
+    return null;
+  }
+
+  const rawTitle = candidate.title.trim();
+  if (!/meet\s+the\s+artist\s+2027/i.test(rawTitle)) return null;
+
+  const filmNorm = normalizeWords(film.name);
+  if (!filmNorm) return null;
+
+  // Sundance titles follow: `Meet the Artist 2027: <Name> on “<Film Title>”`
+  const quotedMatch = rawTitle.match(/on\s+[“"']([^”"']+)[”"']/i);
+  const extracted = quotedMatch ? normalizeWords(quotedMatch[1]) : "";
+  const matched =
+    extracted === filmNorm ||
+    (extracted.length >= 6 &&
+      filmNorm.length >= 6 &&
+      (extracted.startsWith(filmNorm) || filmNorm.startsWith(extracted)));
+
+  if (!matched) return null;
+
+  return {
+    url: `https://www.youtube.com/watch?v=${candidate.videoId}`,
+    embedUrl: `https://www.youtube-nocookie.com/embed/${candidate.videoId}?rel=0`,
+    title: rawTitle,
+    ...(candidate.duration ? { duration: candidate.duration } : {}),
+  };
+}
+
+export async function searchMeetTheArtist(
+  film: NormalizedFilm,
+  fetchImpl: typeof fetch = fetch,
+): Promise<MeetTheArtistVideo | null> {
+  const candidates = await queryYoutubeCandidates(
+    `"Meet the Artist 2027" "${film.name}"`,
+    fetchImpl,
+  );
+  for (const candidate of candidates) {
+    const match = matchMeetTheArtistCandidate(candidate, film);
+    if (match) return match;
+  }
+  return null;
+}
+
+/**
+ * Finds an official trailer for a director's previous film ("Director's Vibe Check")
+ * using trusted studio/aggregator channels + title boundary + director/year verification.
+ */
+export async function searchDirectorWorkTrailer(
+  work: DirectorWork,
+  directorName: string,
+  fetchImpl: typeof fetch = fetch,
+): Promise<TrailerInfo | null> {
+  const query = `"${work.title}" ${work.year ?? ""} ${directorName} official trailer`.trim();
+  const candidates = await queryYoutubeCandidates(query, fetchImpl);
+  if (candidates.length === 0) return null;
+
+  // Treat the prior work as a Legacy-style film (older upload dates allowed, year checked if present)
+  const syntheticFilm: NormalizedFilm = {
+    id: "vibe",
+    name: work.title,
+    url: "",
+    sections: ["Legacy"],
+    category: "feature",
+    formats: ["Film", "Feature"],
+    genres: [],
+    interests: [],
+    accessibility: [],
+    runtime: 100,
+    country: "",
+    language: "",
+    year: work.year ?? "",
+    availableOnline: false,
+    creatorRole: "Director",
+    creatorNames: [directorName],
+    cast: [],
+    additionalCast: [],
+    keyCrew: [],
+    shortDescription: "",
+    fullDescription: "",
+    stillImage: "",
+    stillImages: [],
+    rawTrailerUrl: "",
+  };
+
+  const scored = candidates
+    .map((candidate) => ({
+      candidate,
+      score: scoreYoutubeCandidate(candidate, syntheticFilm),
+    }))
+    .filter((entry) => entry.score >= 70)
+    .sort((a, b) => b.score - a.score);
+
+  for (const { candidate } of scored.slice(0, 2)) {
+    const snippetOk = isDescriptionCorroborated(
+      candidate.snippet ?? "",
+      candidate.title,
+      candidate.channel ?? "",
+      syntheticFilm,
+    );
+    const fullDesc = snippetOk
+      ? ""
+      : await fetchYoutubeVideoDescription(candidate.videoId, fetchImpl);
+
+    if (
+      snippetOk ||
+      isDescriptionCorroborated(
+        fullDesc,
+        candidate.title,
+        candidate.channel ?? "",
+        syntheticFilm,
       )
     ) {
       return {
