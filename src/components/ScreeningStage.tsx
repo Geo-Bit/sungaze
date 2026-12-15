@@ -1,0 +1,191 @@
+import React, { useEffect, useState } from "react";
+import type { EnrichedFilm, FilmReview } from "../types/film.ts";
+import { MediaPlayer } from "./MediaPlayer.tsx";
+
+interface ScreeningStageProps {
+  film: EnrichedFilm;
+  review?: FilmReview;
+  showTrailer: boolean;
+  onToggleTrailer: () => void;
+}
+
+const STATUS_LABELS: Record<FilmReview["status"], string> = {
+  must_see: "★ Must See",
+  interested: "✓ Interested",
+  pass: "✕ Passed",
+  roulette: "🎲 Blind Roulette Pick",
+};
+
+export const ScreeningStage: React.FC<ScreeningStageProps> = ({
+  film,
+  review,
+  showTrailer,
+  onToggleTrailer,
+}) => {
+  const [expandedSynopsis, setExpandedSynopsis] = useState(false);
+  const [revealedBlind, setRevealedBlind] = useState(false);
+
+  useEffect(() => {
+    setExpandedSynopsis(false);
+    setRevealedBlind(false);
+  }, [film.id]);
+
+  // Keep locked Blind Roulette films spoiler-free on stage unless explicitly revealed
+  if (review?.status === "roulette" && !revealedBlind) {
+    return (
+      <section className="roulette-veil-card" aria-label="Blind Roulette pick">
+        <span className="pill pill-status-roulette">🎲 Blind Roulette Pick</span>
+        <h1 className="film-title">{film.name}</h1>
+        <div className="film-submeta">
+          <span>{film.sections.join(" · ")}</span>
+          {film.runtime > 0 && <span>· {film.runtime} min</span>}
+          {film.country && <span>· {film.country}</span>}
+          {film.language && <span>· {film.language}</span>}
+        </div>
+        <div className="roulette-veil-note">
+          🙈 Synopsis, still image, director credits, cast, and trailer are hidden so
+          you can walk into this screening completely blind.
+        </div>
+        {review.note && (
+          <div className="prev-works">
+            Note: <em>{review.note}</em>
+          </div>
+        )}
+        <button
+          type="button"
+          className="nav-btn"
+          onClick={() => setRevealedBlind(true)}
+        >
+          Peek at Details (Spoils Blind Pick)
+        </button>
+      </section>
+    );
+  }
+
+  const hasLongerSynopsis =
+    film.fullDescription.length > film.shortDescription.length + 10;
+  const displayedSynopsis = expandedSynopsis
+    ? film.fullDescription
+    : film.shortDescription;
+
+  const metaParts: string[] = [];
+  if (film.runtime > 0) metaParts.push(`${film.runtime} min`);
+  if (film.country) metaParts.push(film.country);
+  if (film.language) metaParts.push(film.language);
+  if (film.year) metaParts.push(film.year);
+
+  const scoreTooltip = `Priority ${film.priorityScore}/100 — Section ${film.priorityBreakdown.section}, Pedigree ${film.priorityBreakdown.pedigree}, Buzz ${film.priorityBreakdown.buzz}, Media ${film.priorityBreakdown.readiness}`;
+
+  return (
+    <article className="screening-stage" key={film.id}>
+      <MediaPlayer
+        film={film}
+        showTrailer={showTrailer}
+        onToggleTrailer={onToggleTrailer}
+      />
+
+      <div className="dossier">
+        <div className="badge-row">
+          <span className="pill pill-rank" title={scoreTooltip}>
+            #{film.priorityRank}
+          </span>
+          {film.sections.map((section) => (
+            <span key={section} className="pill pill-section">
+              {section}
+            </span>
+          ))}
+          {film.genres.slice(0, 3).map((genre) => (
+            <span key={genre} className="pill pill-meta">
+              {genre}
+            </span>
+          ))}
+          {film.hasMatinee && <span className="pill pill-online">Matinee</span>}
+          {film.availableOnline && (
+            <span className="pill pill-online">Online</span>
+          )}
+          {review && (
+            <span className={`pill pill-status-${review.status}`}>
+              {STATUS_LABELS[review.status]}
+            </span>
+          )}
+        </div>
+
+        <h1 className="film-title">{film.name}</h1>
+
+        {metaParts.length > 0 && (
+          <div className="film-submeta">{metaParts.join(" · ")}</div>
+        )}
+
+        <div>
+          <p className="film-synopsis">{displayedSynopsis}</p>
+          {hasLongerSynopsis && (
+            <button
+              type="button"
+              className="synopsis-toggle"
+              onClick={() => setExpandedSynopsis((v) => !v)}
+            >
+              {expandedSynopsis ? "Show shorter snippet" : "Read full synopsis"}
+            </button>
+          )}
+        </div>
+
+        <div className="credits-card">
+          {film.directors.length > 0 && (
+            <div className="credit-row">
+              <div>
+                <span className="credit-label">
+                  {film.creatorRole === "Director"
+                    ? "Directed by"
+                    : film.creatorRole === "Creator"
+                      ? "Created by"
+                      : "Lead Artist"}
+                </span>
+                {film.directors.map((d) => d.name).join(", ")}
+              </div>
+              {film.directors.some((d) => d.previousWorks.length > 0) && (
+                <div className="prev-works">
+                  Previously:{" "}
+                  {film.directors
+                    .flatMap((d) => d.previousWorks)
+                    .slice(0, 4)
+                    .map((w, idx) => (
+                      <React.Fragment key={`${w.title}-${idx}`}>
+                        {idx > 0 ? ", " : ""}
+                        <em>{w.title}</em>
+                        {w.year ? ` (${w.year})` : ""}
+                      </React.Fragment>
+                    ))}
+                </div>
+              )}
+            </div>
+          )}
+
+          {film.cast.length > 0 && (
+            <div className="credit-row">
+              <span className="credit-label">Starring</span>
+              {film.cast.slice(0, 6).join(", ")}
+            </div>
+          )}
+        </div>
+
+        <div className="dossier-footer">
+          <span>
+            {film.interests.length > 0
+              ? film.interests.slice(0, 3).join(" · ")
+              : film.formats.join(" · ")}
+          </span>
+          {film.url && (
+            <a
+              className="sundance-link"
+              href={film.url}
+              target="_blank"
+              rel="noreferrer"
+            >
+              Official Sundance Page ↗
+            </a>
+          )}
+        </div>
+      </div>
+    </article>
+  );
+};
