@@ -98,10 +98,13 @@ describe("Sungaze App integration", () => {
 
     expect(screen.getByRole("heading", { name: "Dennis" })).toBeInTheDocument();
     expect(screen.getByText(/The Pursuit of Love/)).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /Watch Trailer/i })).toBeInTheDocument();
 
-    // Press "1" -> Must See on Dennis and advance to Second Feature
+    // Press "1" -> Must See on Dennis and advance to Second Feature (which has no trailer)
     fireEvent.keyDown(window, { key: "1" });
     expect(screen.getByRole("heading", { name: "Second Feature" })).toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: /Watch Trailer/i })).not.toBeInTheDocument();
+    expect(screen.queryByText(/Search Trailer on YouTube/i)).not.toBeInTheDocument();
 
     const saved = JSON.parse(window.localStorage.getItem(STORAGE_KEY) || "{}");
     expect(saved.reviews["film-dennis"].status).toBe("must_see");

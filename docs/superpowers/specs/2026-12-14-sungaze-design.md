@@ -41,7 +41,7 @@
 1. **Minimal Top Bar:**
    - Brand mark (`✦ SUNGAZE · BOULDER ’27`), current queue position (`3 / 136`), live triage counters (`★ Must See · ✓ Interested · 🎲 Roulette`), and compact action buttons: **Queue & Filters (`Q`)**, **🎲 Blind Roulette (`R`)**, **Save / Load / Share (`S`)**.
 2. **Main Screening Stage (Two-Column Widescreen Split):**
-   - **Left Media Stage (~55%):** 16:9 high-res film still with subtle gradient scrim. When an embeddable trailer exists, a prominent **`▶ Watch Trailer (Space)`** button swaps in a `youtube-nocookie.com` (or Vimeo) embed player inline (with `Esc` or toggle to return to still). When no trailer has been found yet, displays the still cleanly with a quiet `"Search Trailer on YouTube ↗"` fallback link. If a film has no still image, renders an Alpine Dusk typographic poster fallback.
+   - **Left Media Stage (~55%):** 16:9 high-res film still. When a confirmed embeddable trailer exists, a subtle gradient scrim and prominent **`▶ Watch Trailer (Space)`** button swap in a `youtube-nocookie.com` (or Vimeo) embed player inline (with `Esc` or toggle to return to still). When no confirmed trailer video exists, displays the clean film still unobstructed (no external YouTube search link). If a film has no still image, renders an Alpine Dusk typographic poster fallback.
    - **Right Editorial Dossier (~45%):**
      - Priority rank badge (`#1`), Sundance section badge(s), genre chips, runtime, country/language, and subtle `Online` / `Matinee` chips when present.
      - Editorial serif film title.
