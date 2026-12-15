@@ -1,0 +1,66 @@
+name: Nightly Sundance 2027 Enrichment
+
+on:
+  schedule:
+    # 2:00 AM Mountain Standard Time (09:00 UTC) every night
+    - cron: "0 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "nightly-enrich"
+  cancel-in-progress: false
+
+jobs:
+  enrich:
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Refresh Sundance 2027 trailers & metadata
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: npm run enrich
+
+      - name: Verify tests pass with updated catalog
+        run: npm test
+
+      - name: Commit updated catalog if changed
+        id: commit
+        run: |
+          if git diff --quiet public/data/films.json data/enrichment-cache.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No catalog changes detected."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add public/data/films.json data/enrichment-cache.json
+            git commit -m "chore(data): nightly Sundance 2027 metadata & trailer refresh"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+  redeploy:
+    needs: enrich
+    if: needs.enrich.outputs.changed == 'true'
+    uses: ./.github/workflows/deploy-pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
