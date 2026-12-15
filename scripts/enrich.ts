@@ -255,7 +255,8 @@ export async function enrichProgram(
   const resolved: Array<{ film: UnrankedFilm; signals: RankingSignals }> = new Array(
     normalizedFilms.length,
   );
-  await runPool(normalizedFilms, concurrency, async (film, idx) => {
+  // Keep YouTube/TMDB film lookup concurrency modest to prevent rate-limiting
+  await runPool(normalizedFilms, Math.min(concurrency, 2), async (film, idx) => {
     resolved[idx] = await resolveFilm(film);
   });
 

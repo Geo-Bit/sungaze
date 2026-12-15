@@ -5,17 +5,132 @@ export interface YoutubeCandidate {
   videoId: string;
   title: string;
   channel?: string;
+  publishedTime?: string;
+  snippet?: string;
 }
 
 const BANNED_TITLE_RE =
-  /\b(reaction|review|explained|breakdown|full movie|soundtrack|ost|podcast|interview|red carpet|press conference|recap|parody|gameplay|lyrics|karaoke|audition|unboxing|release\s+date|cast\s*and\s*crew|cast\s*&\s*crew|castandcrew|concept\s+trailer|fan\s+trailer|fan\s+made|everything\s+we\s+know)\b/i;
+  /\b(reaction|review|explained|breakdown|full movie|soundtrack|ost|podcast|interview|red carpet|press conference|recap|parody|gameplay|lyrics|karaoke|audition|unboxing|release\s+date|cast\s*and\s*crew|cast\s*&\s*crew|castandcrew|concept\s+trailer|fan\s+trailer|fan\s+made|everything\s+we\s+know|ending\s+explained|trailer\s+drops)\b/i;
 
-const TRAILER_KEYWORD_RE = /\b(official\s+trailer|official\s+teaser|trailer|teaser|first\s+look|official\s+clip)\b/i;
+const TRAILER_KEYWORD_RE =
+  /\b(official\s+trailer|official\s+teaser|teaser\s+trailer|trailer|teaser|first\s+look|official\s+clip)\b/i;
 
 const OLD_YEAR_RE = /\b(19\d{2}|200\d|201\d|202[0-4])\b/;
+const OLD_UPLOAD_RE = /\b([2-9]|\d{2,})\s*(?:years?|y)\s+ago\b/i;
+
+// Official studios, distributors, streamers, and festivals
+const TIER1_CHANNELS = [
+  "a24",
+  "neon",
+  "sundance institute",
+  "sundance film festival",
+  "searchlight pictures",
+  "fox searchlight",
+  "mubi",
+  "focus features",
+  "sony pictures classics",
+  "sony pictures entertainment",
+  "sony pics at home",
+  "sony pictures",
+  "ifc films",
+  "ifc midnight",
+  "shudder",
+  "magnolia pictures",
+  "bleecker street",
+  "janus films",
+  "the criterion collection",
+  "criterion collection",
+  "netflix",
+  "hbo",
+  "max",
+  "apple tv",
+  "prime video",
+  "amazon mgm studios",
+  "hulu",
+  "fx networks",
+  "showtime",
+  "peacock",
+  "paramount pictures",
+  "universal pictures",
+  "warner bros pictures",
+  "lionsgate movies",
+  "lionsgate",
+  "miramax",
+  "studiocanal",
+  "curzon",
+  "picturehouse",
+  "altitude film",
+  "vertical",
+  "oscilloscope laboratories",
+  "greenwich entertainment",
+  "roadside attractions",
+  "utopia",
+  "music box films",
+  "kino lorber",
+  "strand releasing",
+  "dogwoof",
+  "national geographic",
+  "pbs",
+  "bbc film",
+  "film4",
+  "bfi",
+  "metrograph",
+  "rlje films",
+  "well go usa",
+  "20th century studios",
+  "walt disney studios",
+  "columbia pictures",
+  "mgm",
+  "annapurna pictures",
+  "blumhouse",
+  "topic studios",
+  "xyz films",
+  "magnet releasing",
+  "samuel goldwyn films",
+  "gravitas ventures",
+  "tiff",
+  "tribeca",
+  "sxsw",
+  "festival de cannes",
+  "berlinale",
+];
+
+// Established official trailer aggregators & major entertainment outlets
+const TIER2_CHANNELS = [
+  "rotten tomatoes trailers",
+  "rotten tomatoes tv",
+  "rotten tomatoes indie",
+  "rotten tomatoes classic trailers",
+  "kinocheck",
+  "kinocheckcom",
+  "kinocheck international",
+  "ign",
+  "ign movie trailers",
+  "joblo movie trailers",
+  "joblo horror",
+  "joblo horror 4k",
+  "joblo streaming",
+  "joblo animated videos",
+  "one media",
+  "boxoffice trailers",
+  "filmselect",
+  "filmselect trailer",
+  "indiewire",
+  "the hollywood reporter",
+  "variety",
+  "deadline hollywood",
+  "vanity fair",
+  "letterboxd",
+  "firstshowing",
+  "comingsoon",
+];
+
+function stripAccents(value: string): string {
+  return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+}
 
 function normalizeWords(value: string): string {
-  return value
+  return stripAccents(value)
     .toLowerCase()
     .replace(/[’']/g, "")
     .replace(/[^a-z0-9]+/g, " ")
@@ -26,23 +141,96 @@ function escapeRegExp(value: string): string {
   return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 }
 
-function hasTitleMatch(videoTitleNorm: string, filmTitleNorm: string): boolean {
-  if (!filmTitleNorm) return false;
-  // Require word-boundary match of full normalized film title
-  const re = new RegExp(`(^|\\s)${escapeRegExp(filmTitleNorm)}($|\\s)`);
-  if (!re.test(videoTitleNorm)) return false;
-
-  // For single-word titles (e.g. "Dennis", "bags"), reject well-known multi-word titles like "Dennis the Menace"
-  const filmWords = filmTitleNorm.split(" ").filter(Boolean);
-  if (filmWords.length === 1) {
-    const trailingPhrase = new RegExp(
-      `(^|\\s)${escapeRegExp(filmTitleNorm)}\\s+(the|of|in|and|to|a|an)\\s+[a-z0-9]+`,
-    );
-    if (trailingPhrase.test(videoTitleNorm)) {
-      return false;
-    }
+export function getTrustedChannelTier(channel: string | undefined): 0 | 1 | 2 {
+  const norm = normalizeWords(channel ?? "");
+  if (!norm) return 0;
+  if (TIER1_CHANNELS.some((c) => norm === c || norm.startsWith(`${c} `))) {
+    return 1;
   }
+  if (TIER2_CHANNELS.some((c) => norm === c || norm.startsWith(`${c} `))) {
+    return 2;
+  }
+  return 0;
+}
+
+function hasExactFilmTitleBoundary(rawVideoTitle: string, filmName: string): boolean {
+  const filmNorm = normalizeWords(filmName);
+  const videoAscii = stripAccents(rawVideoTitle);
+  const videoNorm = normalizeWords(videoAscii);
+  if (!filmNorm || !videoNorm) return false;
+
+  const boundaryRe = new RegExp(`(^|\\s)${escapeRegExp(filmNorm)}($|\\s)`);
+  if (!boundaryRe.test(videoNorm)) return false;
+
+  // Inspect what immediately follows the film title in the raw title (preserving delimiters)
+  const filmWords = filmNorm.split(" ").filter(Boolean);
+  const loosePattern = filmWords.map((w) => escapeRegExp(w)).join("[^a-z0-9]+");
+  const rawMatch = videoAscii.match(
+    new RegExp(`(^|[^a-z0-9])(${loosePattern})($|[^a-z0-9].*)`, "i"),
+  );
+  if (!rawMatch) return false;
+
+  // Ensure short 1-2 word titles aren't matched inside a prefixed title (e.g. "Good Daughter" inside "The Good Daughter")
+  const leading = videoAscii.slice(0, rawMatch.index ?? 0).trim();
+  if (filmWords.length <= 2 && leading.length > 0 && !/[|–—:(\[\-/]$/.test(leading)) {
+    return false;
+  }
+
+  const trailing = (rawMatch[3] ?? "").trim();
+  if (!trailing) return true;
+
+  if (/^[|–—:(\[\-/]/.test(trailing)) return true;
+  if (
+    /^(official|teaser|trailer|first\s+look|clip|hd|4k|202[567]|19\d{2}|20[01]\d|us\b|uk\b|new\b|final\b|red\s+band|main\b|sundance\b|movie\b|film\b|series\b|season\b)/i.test(
+      trailing,
+    )
+  ) {
+    return true;
+  }
+
+  // For short titles (1–2 words), reject continuations like "Animal Kingdom" or "Dennis the Menace"
+  if (filmWords.length <= 2) {
+    return false;
+  }
+
   return true;
+}
+
+export function isDescriptionCorroborated(
+  descriptionText: string,
+  title: string,
+  channel: string,
+  film: NormalizedFilm,
+): boolean {
+  const combined = normalizeWords(`${title} ${channel} ${descriptionText}`);
+  if (!combined) return false;
+
+  if (/\bsundance\b/.test(combined)) return true;
+
+  const isLegacy = film.sections.some((s) => s.toLowerCase() === "legacy");
+  if (isLegacy && film.year && /^\d{4}$/.test(film.year) && combined.includes(film.year)) {
+    return true;
+  }
+
+  const nameTokens = [
+    ...film.creatorNames,
+    ...film.cast.slice(0, 5),
+  ]
+    .flatMap((name) => {
+      const parts = normalizeWords(name).split(" ").filter((p) => p.length >= 4);
+      // Use surname (and penultimate part for multi-part surnames like "Kouemo Yanghu")
+      return parts.slice(-2);
+    })
+    .filter((token) => token.length >= 4);
+
+  if (nameTokens.length === 0) {
+    // Film has neither director nor cast listed (rare New Frontier entry): accept trusted channel + title
+    return true;
+  }
+
+  return nameTokens.some((token) =>
+    new RegExp(`(^|\\s)${escapeRegExp(token)}($|\\s)`).test(combined),
+  );
 }
 
 export function scoreYoutubeCandidate(
@@ -52,61 +240,78 @@ export function scoreYoutubeCandidate(
   const rawTitle = candidate.title.trim();
   if (!rawTitle || !/^[A-Za-z0-9_-]{11}$/.test(candidate.videoId)) return 0;
   if (BANNED_TITLE_RE.test(rawTitle)) return 0;
+  if (!TRAILER_KEYWORD_RE.test(rawTitle)) return 0;
+
+  const channelTier = getTrustedChannelTier(candidate.channel);
+  if (channelTier === 0) return 0;
+
+  if (!hasExactFilmTitleBoundary(rawTitle, film.name)) return 0;
+
+  const isLegacy = film.sections.some((s) => s.toLowerCase() === "legacy");
+
+  if (!isLegacy) {
+    if (OLD_YEAR_RE.test(rawTitle)) return 0;
+    if (candidate.publishedTime && OLD_UPLOAD_RE.test(candidate.publishedTime)) {
+      return 0;
+    }
+  } else if (film.year && /^\d{4}$/.test(film.year)) {
+    const yearMatches = rawTitle.match(/\b(19\d{2}|20\d{2})\b/g);
+    if (
+      yearMatches &&
+      !yearMatches.includes(film.year) &&
+      !yearMatches.includes("2026") &&
+      !yearMatches.includes("2027")
+    ) {
+      return 0;
+    }
+  }
 
   const titleNorm = normalizeWords(rawTitle);
   const channelNorm = normalizeWords(candidate.channel ?? "");
-  const filmTitleNorm = normalizeWords(film.name);
-
-  if (!hasTitleMatch(titleNorm, filmTitleNorm)) return 0;
-  if (OLD_YEAR_RE.test(rawTitle)) return 0;
-
-  let score = 35;
-
-  if (TRAILER_KEYWORD_RE.test(rawTitle)) {
-    score += 25;
-  } else {
-    return 0;
-  }
-
-  let corroborated = false;
   const combined = `${titleNorm} ${channelNorm}`;
 
+  const filmWordCount = normalizeWords(film.name).split(" ").filter(Boolean).length;
+
+  let score = 40;
+  score += channelTier === 1 ? 35 : 25;
+
+  if (/\bofficial\s+(trailer|teaser)\b/i.test(rawTitle)) {
+    score += 8;
+  }
+
+  let extraCorroboration = false;
+  if (isLegacy && film.year && /^\d{4}$/.test(film.year) && rawTitle.includes(film.year)) {
+    score += 10;
+    extraCorroboration = true;
+  }
   if (/\bsundance\b/.test(combined)) {
-    score += 25;
-    corroborated = true;
+    score += 10;
+    extraCorroboration = true;
   }
   if (/\b202[67]\b/.test(rawTitle)) {
-    score += 15;
-    corroborated = true;
+    score += 5;
   }
 
   const creatorSurnames = film.creatorNames
     .map((n) => normalizeWords(n).split(" ").at(-1) ?? "")
     .filter((s) => s.length >= 4);
   if (creatorSurnames.some((s) => combined.includes(s))) {
-    score += 20;
-    corroborated = true;
+    score += 12;
+    extraCorroboration = true;
   }
 
   const castSurnames = film.cast
-    .slice(0, 3)
+    .slice(0, 4)
     .map((n) => normalizeWords(n).split(" ").at(-1) ?? "")
     .filter((s) => s.length >= 4);
   if (castSurnames.some((s) => combined.includes(s))) {
-    score += 15;
-    corroborated = true;
+    score += 12;
+    extraCorroboration = true;
   }
 
-  if (
-    /\b(sundance|a24|neon|searchlight|mubi|ifc|sony pictures classics|netflix|hbo|focus features|magnolia|rottentomatoes)\b/.test(
-      channelNorm,
-    )
-  ) {
-    score += 10;
+  if (filmWordCount <= 2 && channelTier === 2 && !extraCorroboration) {
+    return 60;
   }
-
-  // Must have at least one corroborating signal beyond title + "trailer"
-  if (!corroborated) return Math.min(score, 60);
 
   return Math.min(100, score);
 }
@@ -116,7 +321,7 @@ function collectVideoRenderers(
   out: YoutubeCandidate[],
   depth = 0,
 ): void {
-  if (!node || typeof node !== "object" || depth > 20 || out.length >= 15) {
+  if (!node || typeof node !== "object" || depth > 20 || out.length >= 18) {
     return;
   }
   if (Array.isArray(node)) {
@@ -130,15 +335,33 @@ function collectVideoRenderers(
   if (record.videoRenderer && typeof record.videoRenderer === "object") {
     const vr = record.videoRenderer as Record<string, unknown>;
     const videoId = typeof vr.videoId === "string" ? vr.videoId : "";
-    const titleObj = vr.title as { runs?: Array<{ text?: string }>; simpleText?: string } | undefined;
+    const titleObj = vr.title as
+      | { runs?: Array<{ text?: string }>; simpleText?: string }
+      | undefined;
     const title =
       titleObj?.runs?.map((r) => r.text ?? "").join("") ??
       titleObj?.simpleText ??
       "";
-    const ownerObj = vr.ownerText as { runs?: Array<{ text?: string }> } | undefined;
+    const ownerObj = vr.ownerText as
+      | { runs?: Array<{ text?: string }> }
+      | undefined;
     const channel = ownerObj?.runs?.map((r) => r.text ?? "").join("") ?? "";
+    const pubObj = vr.publishedTimeText as { simpleText?: string } | undefined;
+    const publishedTime = pubObj?.simpleText ?? "";
+    const snippetsArr = vr.detailedMetadataSnippets as
+      | Array<{ snippetText?: { runs?: Array<{ text?: string }> } }>
+      | undefined;
+    const snippet =
+      snippetsArr?.[0]?.snippetText?.runs?.map((r) => r.text ?? "").join("") ?? "";
+
     if (videoId && title) {
-      out.push({ videoId, title, channel });
+      out.push({
+        videoId,
+        title,
+        channel,
+        ...(publishedTime ? { publishedTime } : {}),
+        ...(snippet ? { snippet } : {}),
+      });
     }
     return;
   }
@@ -210,45 +433,139 @@ export function parseYoutubeInitialData(html: string): YoutubeCandidate[] {
   }
 }
 
-export async function searchYoutubeTrailer(
-  film: NormalizedFilm,
-  fetchImpl: typeof fetch = fetch,
-): Promise<TrailerInfo | null> {
-  const directorHint = film.creatorNames[0] ?? "";
-  const query = `"${film.name}" ${directorHint} Sundance trailer`.trim();
-  const url = `https://www.youtube.com/results?search_query=${encodeURIComponent(query)}`;
-
+async function queryYoutubeCandidates(
+  query: string,
+  fetchImpl: typeof fetch,
+): Promise<YoutubeCandidate[]> {
+  const url = "https://www.youtube.com/youtubei/v1/search?prettyPrint=false";
   try {
     const res = await fetchImpl(url, {
+      method: "POST",
       headers: {
+        "Content-Type": "application/json",
         "User-Agent":
           "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
         "Accept-Language": "en-US,en;q=0.9",
       },
+      body: JSON.stringify({
+        context: {
+          client: {
+            clientName: "WEB",
+            clientVersion: "2.20250101.00.00",
+            hl: "en",
+            gl: "US",
+          },
+        },
+        query,
+      }),
       signal: AbortSignal.timeout(10000),
     });
-    if (!res.ok) return null;
-
-    const html = await res.text();
-    const candidates = parseYoutubeInitialData(html);
-
-    let best: { candidate: YoutubeCandidate; score: number } | null = null;
-    for (const candidate of candidates) {
-      const score = scoreYoutubeCandidate(candidate, film);
-      if (score >= 70 && (!best || score > best.score)) {
-        best = { candidate, score };
-      }
-    }
-
-    if (!best) return null;
-    return {
-      url: `https://www.youtube.com/watch?v=${best.candidate.videoId}`,
-      embedUrl: `https://www.youtube-nocookie.com/embed/${best.candidate.videoId}?rel=0`,
-      provider: "youtube",
-      title: best.candidate.title,
-      source: "youtube",
-    };
+    if (!res.ok) return [];
+    const data = (await res.json()) as unknown;
+    const results: YoutubeCandidate[] = [];
+    collectVideoRenderers(data, results);
+    return results;
   } catch {
-    return null;
+    return [];
   }
+}
+
+async function fetchYoutubeVideoDescription(
+  videoId: string,
+  fetchImpl: typeof fetch,
+): Promise<string> {
+  try {
+    const res = await fetchImpl(
+      "https://www.youtube.com/youtubei/v1/player?prettyPrint=false",
+      {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          "User-Agent":
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        },
+        body: JSON.stringify({
+          context: {
+            client: {
+              clientName: "WEB",
+              clientVersion: "2.20250101.00.00",
+              hl: "en",
+              gl: "US",
+            },
+          },
+          videoId,
+        }),
+        signal: AbortSignal.timeout(8000),
+      },
+    );
+    if (!res.ok) return "";
+    const data = (await res.json()) as {
+      videoDetails?: { shortDescription?: string };
+    };
+    return data.videoDetails?.shortDescription ?? "";
+  } catch {
+    return "";
+  }
+}
+
+export async function searchYoutubeTrailer(
+  film: NormalizedFilm,
+  fetchImpl: typeof fetch = fetch,
+): Promise<TrailerInfo | null> {
+  const isLegacy = film.sections.some((s) => s.toLowerCase() === "legacy");
+  const directorHint = film.creatorNames[0] ?? "";
+  const primaryQuery = isLegacy && film.year
+    ? `"${film.name}" ${film.year} official trailer`
+    : `"${film.name}" ${directorHint} official trailer OR teaser`.trim();
+
+  let candidates = await queryYoutubeCandidates(primaryQuery, fetchImpl);
+
+  // If including director name returned no videos, fall back to a clean title-only trailer query
+  if (candidates.length === 0 && directorHint && !isLegacy) {
+    candidates = await queryYoutubeCandidates(
+      `"${film.name}" official trailer OR teaser`,
+      fetchImpl,
+    );
+  }
+
+  const scored = candidates
+    .map((candidate) => ({
+      candidate,
+      score: scoreYoutubeCandidate(candidate, film),
+    }))
+    .filter((entry) => entry.score >= 70)
+    .sort((a, b) => b.score - a.score);
+
+  // Verify top scoring candidate(s) against snippet or full YouTube video description
+  for (const { candidate } of scored.slice(0, 3)) {
+    const snippetOk = isDescriptionCorroborated(
+      candidate.snippet ?? "",
+      candidate.title,
+      candidate.channel ?? "",
+      film,
+    );
+    const fullDesc = snippetOk
+      ? ""
+      : await fetchYoutubeVideoDescription(candidate.videoId, fetchImpl);
+
+    if (
+      snippetOk ||
+      isDescriptionCorroborated(
+        fullDesc,
+        candidate.title,
+        candidate.channel ?? "",
+        film,
+      )
+    ) {
+      return {
+        url: `https://www.youtube.com/watch?v=${candidate.videoId}`,
+        embedUrl: `https://www.youtube-nocookie.com/embed/${candidate.videoId}?rel=0`,
+        provider: "youtube",
+        title: candidate.title,
+        source: "youtube",
+      };
+    }
+  }
+
+  return null;
 }

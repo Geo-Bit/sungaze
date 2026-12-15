@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-15T00:50:17.347Z",
+  "generatedAt": "2026-12-15T02:21:48.890Z",
   "festival": "Sundance 2027",
   "sourceStats": {
     "rawCount": 142,
     "filteredCount": 136,
-    "withTrailer": 6,
+    "withTrailer": 7,
     "withDirectorHistory": 47,
     "tmdbEnabled": false
   },
@@ -1239,11 +1239,11 @@
       "priorityRank": 18
     },
     {
-      "id": "6b12d92f978a12d03ab3435a",
-      "name": "Daughter of Eden",
-      "url": "https://festival.sundance.org/program/film/6b12d92f978a12d03ab3435a",
+      "id": "6b12d931148079586a187aa2",
+      "name": "Everytime",
+      "url": "https://festival.sundance.org/program/film/6b12d931148079586a187aa2",
       "sections": [
-        "World Cinema Dramatic Competition"
+        "Spotlight"
       ],
       "category": "feature",
       "formats": [
@@ -1252,51 +1252,60 @@
       ],
       "genres": [
         "Drama",
-        "Thriller",
         "Fiction"
       ],
       "interests": [
         "Women-Centered Stories",
+        "Non-English Language",
         "International"
       ],
       "accessibility": [
-        "Closed Caption",
+        "English Subtitles",
         "Photosensitivity",
-        "Open Caption"
+        "English SDH Subtitles"
       ],
-      "runtime": 104,
-      "country": "United Kingdom/Ireland",
-      "language": "English",
+      "runtime": 124,
+      "country": "Germany",
+      "language": "German",
       "year": "2026",
-      "availableOnline": true,
+      "availableOnline": false,
       "creatorRole": "Director",
       "directors": [
         {
-          "name": "Fateme Ahmadi",
-          "previousWorks": []
+          "name": "Sandra Wollner",
+          "previousWorks": [
+            {
+              "title": "The Trouble with Being Born",
+              "year": "2020"
+            },
+            {
+              "title": "The Impossible Picture",
+              "year": "2016"
+            }
+          ]
         }
       ],
       "cast": [
-        "Yasmin Al-Khudhairi",
-        "Hiam Abbass",
-        "Amir El-Masry",
-        "Lindsay Duncan"
+        "Birgit Minichmayr",
+        "Lotte Shirin Keiling",
+        "Tristán López",
+        "Carla Hüttermann"
       ],
       "additionalCast": [],
-      "shortDescription": "As Saddam Hussein’s trial draws to a close in 2006, a British Iraqi nurse in London becomes the carer for a woman she suspects sent her parents to their deaths in Iraq. As they grow closer, she struggles to separate what she knows from what she wants to…",
-      "fullDescription": "As Saddam Hussein’s trial draws to a close in 2006, a British Iraqi nurse in London becomes the carer for a woman she suspects sent her parents to their deaths in Iraq. As they grow closer, she struggles to separate what she knows from what she wants to believe.\n\nActor Yasmin Al-Khudhairi remarkably embodies the tug of war between Nessa’s ruthless quest for revenge and her need to understand a life she can barely remember. Hiam Abbass is a formidable match as Nessa’s fiery patient and prey, and the two steely women size each other up until an unexpected, thorny respect takes root.\n\nWriter-director Fateme Ahmadi, in her feature debut, explores the tangled political histories carried by Iraqis who have resettled in Britain through a psychological thriller about how that legacy haunts two morally complicated women living in the heart of empire. Elegantly provocative, Daughter of Eden immerses viewers in Nessa’s single-minded, at times self-destructive pursuit of vengeance as a refuge from the pain of the past, creating an indelible portrait of how tragedy shapes a life. — HZ\n\nThis film contains strobe effects.",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/b5uts8ujiSFF27-Venue-Placeholder-16x9.png",
+      "shortDescription": "One year after a sudden tragedy, a mother, daughter, and teenage boy embark on a trip to Tenerife, hoping to re-create a family holiday that never happened. Under an unfamiliar sun, the lines between past and present begin to blur.",
+      "fullDescription": "One year after a sudden tragedy, a mother, daughter, and teenage boy embark on a trip to Tenerife, hoping to re-create a family holiday that never happened. Under an unfamiliar sun, the lines between past and present begin to blur.\n\nSandra Wollner’s remarkable film won the Un Certain Regard Prize following its premiere at the 2026 Cannes Film Festival and is Germany’s official entry for Best International Feature Film at the 2027 Academy Awards.\n\nWith extraordinary grace, Wollner creates a singular cinematic language for exploring grief in all its forms, drawing us into a film that feels less like an onscreen narrative and more like an embodied, often spiritual experience. Through dazzling visual flourishes, textures, and a surreal unearthing of time, she traces the very real impression someone can leave long after they have disappeared. Gregory Oke’s astonishing cinematography takes us deep into a liminal place where memory comes alive in unexpected whispers. Ultimately, Everytime cracks open new ways of seeing and cements Wollner’s place among the most distinctive filmmakers working today. — AS\n\nThis film contains strobe effects.",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/aakwtgv73Everytime_still_3.jpg",
       "trailer": {
-        "url": "https://www.youtube.com/watch?v=-SJQypW7kTE",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/-SJQypW7kTE?rel=0",
+        "url": "https://www.youtube.com/watch?v=BQcRNRVQCko",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/BQcRNRVQCko?rel=0",
         "provider": "youtube",
-        "title": "Daughter of Eden Trailer 2027 | Fateme Ahmadi | Sundance Film Festival | Jan 21-31",
+        "title": "Everytime (2026) | Official UK Trailer | In cinemas 26 February | BFI",
         "source": "youtube"
       },
       "priorityScore": 62,
       "priorityBreakdown": {
-        "section": 40,
-        "pedigree": 6,
+        "section": 34,
+        "pedigree": 12,
         "buzz": 6,
         "readiness": 10
       },
@@ -1616,77 +1625,6 @@
       "priorityRank": 24
     },
     {
-      "id": "6b12d930225e837285cf7d8e",
-      "name": "Brides",
-      "url": "https://festival.sundance.org/program/film/6b12d930225e837285cf7d8e",
-      "sections": [
-        "Midnight"
-      ],
-      "category": "feature",
-      "formats": [
-        "Film",
-        "Feature"
-      ],
-      "genres": [
-        "Romance",
-        "Thriller",
-        "Horror",
-        "Fiction"
-      ],
-      "interests": [
-        "Women-Centered Stories",
-        "All Features"
-      ],
-      "accessibility": [
-        "Closed Caption",
-        "Open Caption",
-        "Audio Description"
-      ],
-      "runtime": 115,
-      "country": "United States",
-      "language": "English",
-      "year": "2026",
-      "availableOnline": false,
-      "creatorRole": "Director",
-      "directors": [
-        {
-          "name": "Chloe Okuno",
-          "previousWorks": [
-            {
-              "title": "Watcher",
-              "year": "2022"
-            }
-          ]
-        }
-      ],
-      "cast": [
-        "Olivia Cooke",
-        "Harry Lawtey",
-        "Jodie Turner-Smith",
-        "Viola Prettejohn",
-        "Burn Gorman"
-      ],
-      "additionalCast": [],
-      "shortDescription": "While vacationing in Italy in 1961, Sally Bishop and her husband become stranded at a remote villa run by a mysterious count and a household of beautiful, deathless women. Sally gets entangled in their world of seduction and violence, surrendering to her…",
-      "fullDescription": "While vacationing in Italy in 1961, Sally Bishop and her husband become stranded at a remote villa run by a mysterious count and a household of beautiful, deathless women. Sally gets entangled in their world of seduction and violence, surrendering to her desires as her own dark transformation unfolds. \n\nWriter-director Chloe Okuno returns to the Sundance Film Festival with her highly anticipated follow-up to Watcher (2022), this time choosing to detonate one of horror’s beloved canons by injecting the myth of Dracula with much-needed jolts of electricity and ingenuity. Olivia Cooke gives a captivating and beguiling performance as Sally, her gradual descent into the shadows taking hold as the boundaries of time and identity wither away. Through the eyes of the undying women flanking her, we are lured into the world of a charming and enigmatic force who is more than he appears — and sometimes less. Stylish, bloody, and dripping with languid sensuality, Brides invites us to an eternal party that’s as bewitching as it is perilous, shaping a new Gothic horror for the ages. — AS",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/bmt7brb76Brides-Still_1.jpg",
-      "trailer": {
-        "url": "https://www.youtube.com/watch?v=RF1glRJ3ZmA",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/RF1glRJ3ZmA?rel=0",
-        "provider": "youtube",
-        "title": "Brides Trailer 2027 | Olivia Cooke | Chloe Okuno | Sundance Film Festival | Jan 21-31 ",
-        "source": "youtube"
-      },
-      "priorityScore": 57,
-      "priorityBreakdown": {
-        "section": 32,
-        "pedigree": 9,
-        "buzz": 6,
-        "readiness": 10
-      },
-      "priorityRank": 25
-    },
-    {
       "id": "6b12d90ca6c9ff68f74ac231",
       "name": "20/20",
       "url": "https://festival.sundance.org/program/film/6b12d90ca6c9ff68f74ac231",
@@ -1740,7 +1678,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 26
+      "priorityRank": 25
     },
     {
       "id": "6b12d930d40a0048cd736701",
@@ -1794,6 +1732,64 @@
       "shortDescription": "In a fragile Puerto Rico after Hurricane María, single mother Marisol struggles to find refuge for herself and her two daughters, caught in the delicate balance between rebuilding a life and surviving in a society that continues to unravel.",
       "fullDescription": "In a fragile Puerto Rico after Hurricane Maria, single mother Marisol struggles to find refuge for herself and her two daughters, caught in the delicate balance between rebuilding a life and surviving in a society that continues to unravel. \n\nHow does a family survive a hurricane? \n\nWhen a Category 5 hurricane overtook Puerto Rico, Marisol and her daughters — brimming with willful energy — huddled with neighbors inside a shelter and rode out the storm. But when the winds calmed and the sun came out, a second wave set in: Across the island stood hundreds of thousands of damaged or destroyed homes, many stripped of their roofs. This swell of devastation threatened to tear apart the very fabric holding the family together.\n\nDirector Raisa Bonnet Ocasio brings an intimate and compassionate vision to the story of one family reaching for survival in this radiant debut. She leads a remarkable cast of first-time actors, including Mar Cruz Abril in a standout performance as Marisol. Braided brings long-obscured post-Maria realities to the surface and illuminates the spiritual pathways that hold people together. — SF",
       "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/iuu12mo2jBraided-Still_1.jpg",
+      "trailer": null,
+      "priorityScore": 55,
+      "priorityBreakdown": {
+        "section": 40,
+        "pedigree": 6,
+        "buzz": 6,
+        "readiness": 3
+      },
+      "priorityRank": 26
+    },
+    {
+      "id": "6b12d92f978a12d03ab3435a",
+      "name": "Daughter of Eden",
+      "url": "https://festival.sundance.org/program/film/6b12d92f978a12d03ab3435a",
+      "sections": [
+        "World Cinema Dramatic Competition"
+      ],
+      "category": "feature",
+      "formats": [
+        "Film",
+        "Feature"
+      ],
+      "genres": [
+        "Drama",
+        "Thriller",
+        "Fiction"
+      ],
+      "interests": [
+        "Women-Centered Stories",
+        "International"
+      ],
+      "accessibility": [
+        "Closed Caption",
+        "Photosensitivity",
+        "Open Caption"
+      ],
+      "runtime": 104,
+      "country": "United Kingdom/Ireland",
+      "language": "English",
+      "year": "2026",
+      "availableOnline": true,
+      "creatorRole": "Director",
+      "directors": [
+        {
+          "name": "Fateme Ahmadi",
+          "previousWorks": []
+        }
+      ],
+      "cast": [
+        "Yasmin Al-Khudhairi",
+        "Hiam Abbass",
+        "Amir El-Masry",
+        "Lindsay Duncan"
+      ],
+      "additionalCast": [],
+      "shortDescription": "As Saddam Hussein’s trial draws to a close in 2006, a British Iraqi nurse in London becomes the carer for a woman she suspects sent her parents to their deaths in Iraq. As they grow closer, she struggles to separate what she knows from what she wants to…",
+      "fullDescription": "As Saddam Hussein’s trial draws to a close in 2006, a British Iraqi nurse in London becomes the carer for a woman she suspects sent her parents to their deaths in Iraq. As they grow closer, she struggles to separate what she knows from what she wants to believe.\n\nActor Yasmin Al-Khudhairi remarkably embodies the tug of war between Nessa’s ruthless quest for revenge and her need to understand a life she can barely remember. Hiam Abbass is a formidable match as Nessa’s fiery patient and prey, and the two steely women size each other up until an unexpected, thorny respect takes root.\n\nWriter-director Fateme Ahmadi, in her feature debut, explores the tangled political histories carried by Iraqis who have resettled in Britain through a psychological thriller about how that legacy haunts two morally complicated women living in the heart of empire. Elegantly provocative, Daughter of Eden immerses viewers in Nessa’s single-minded, at times self-destructive pursuit of vengeance as a refuge from the pain of the past, creating an indelible portrait of how tragedy shapes a life. — HZ\n\nThis film contains strobe effects.",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/b5uts8ujiSFF27-Venue-Placeholder-16x9.png",
       "trailer": null,
       "priorityScore": 55,
       "priorityBreakdown": {
@@ -1878,73 +1874,6 @@
       "priorityRank": 28
     },
     {
-      "id": "6b12d931148079586a187aa2",
-      "name": "Everytime",
-      "url": "https://festival.sundance.org/program/film/6b12d931148079586a187aa2",
-      "sections": [
-        "Spotlight"
-      ],
-      "category": "feature",
-      "formats": [
-        "Film",
-        "Feature"
-      ],
-      "genres": [
-        "Drama",
-        "Fiction"
-      ],
-      "interests": [
-        "Women-Centered Stories",
-        "Non-English Language",
-        "International"
-      ],
-      "accessibility": [
-        "English Subtitles",
-        "Photosensitivity",
-        "English SDH Subtitles"
-      ],
-      "runtime": 124,
-      "country": "Germany",
-      "language": "German",
-      "year": "2026",
-      "availableOnline": false,
-      "creatorRole": "Director",
-      "directors": [
-        {
-          "name": "Sandra Wollner",
-          "previousWorks": [
-            {
-              "title": "The Trouble with Being Born",
-              "year": "2020"
-            },
-            {
-              "title": "The Impossible Picture",
-              "year": "2016"
-            }
-          ]
-        }
-      ],
-      "cast": [
-        "Birgit Minichmayr",
-        "Lotte Shirin Keiling",
-        "Tristán López",
-        "Carla Hüttermann"
-      ],
-      "additionalCast": [],
-      "shortDescription": "One year after a sudden tragedy, a mother, daughter, and teenage boy embark on a trip to Tenerife, hoping to re-create a family holiday that never happened. Under an unfamiliar sun, the lines between past and present begin to blur.",
-      "fullDescription": "One year after a sudden tragedy, a mother, daughter, and teenage boy embark on a trip to Tenerife, hoping to re-create a family holiday that never happened. Under an unfamiliar sun, the lines between past and present begin to blur.\n\nSandra Wollner’s remarkable film won the Un Certain Regard Prize following its premiere at the 2026 Cannes Film Festival and is Germany’s official entry for Best International Feature Film at the 2027 Academy Awards.\n\nWith extraordinary grace, Wollner creates a singular cinematic language for exploring grief in all its forms, drawing us into a film that feels less like an onscreen narrative and more like an embodied, often spiritual experience. Through dazzling visual flourishes, textures, and a surreal unearthing of time, she traces the very real impression someone can leave long after they have disappeared. Gregory Oke’s astonishing cinematography takes us deep into a liminal place where memory comes alive in unexpected whispers. Ultimately, Everytime cracks open new ways of seeing and cements Wollner’s place among the most distinctive filmmakers working today. — AS\n\nThis film contains strobe effects.",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/aakwtgv73Everytime_still_3.jpg",
-      "trailer": null,
-      "priorityScore": 55,
-      "priorityBreakdown": {
-        "section": 34,
-        "pedigree": 12,
-        "buzz": 6,
-        "readiness": 3
-      },
-      "priorityRank": 29
-    },
-    {
       "id": "6b12d92f1b077b93adca4a50",
       "name": "Girl Beast (Pigedyr)",
       "url": "https://festival.sundance.org/program/film/6b12d92f1b077b93adca4a50",
@@ -2002,7 +1931,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 30
+      "priorityRank": 29
     },
     {
       "id": "6b12d92ff19a6ca369add5fd",
@@ -2063,6 +1992,71 @@
         "pedigree": 6,
         "buzz": 6,
         "readiness": 3
+      },
+      "priorityRank": 30
+    },
+    {
+      "id": "6b12d9305f642c542fc7422c",
+      "name": "House of the Wind",
+      "url": "https://festival.sundance.org/program/film/6b12d9305f642c542fc7422c",
+      "sections": [
+        "Spotlight"
+      ],
+      "category": "feature",
+      "formats": [
+        "Film",
+        "Feature"
+      ],
+      "genres": [
+        "Drama",
+        "Fiction"
+      ],
+      "interests": [
+        "First-Time Features",
+        "Women-Centered Stories",
+        "BIPOC Stories",
+        "Non-English Language",
+        "All Features",
+        "International"
+      ],
+      "accessibility": [
+        "English Subtitles",
+        "English SDH Subtitles"
+      ],
+      "runtime": 105,
+      "country": "Cameroon/France/Belgium/Benin",
+      "language": "French",
+      "year": "2026",
+      "availableOnline": false,
+      "creatorRole": "Director",
+      "directors": [
+        {
+          "name": "Auguste Bernard Kouemo Yanghu",
+          "previousWorks": []
+        }
+      ],
+      "cast": [
+        "Josette Kwanya",
+        "Edwige Tatiana Moudjeu Pouadeu",
+        "Adrien Jolivet"
+      ],
+      "additionalCast": [],
+      "shortDescription": "At 80 years old, Josette still lives in Yaoundé, Cameroon. She urges her children living abroad to build houses back home, secretly hoping to bring them closer. But an unexpected bond with Sarah, a young woman from her neighborhood, challenges everything…",
+      "fullDescription": "At 80 years old, Josette still lives in Yaoundé, Cameroon. She urges her children living abroad to build houses back home, secretly hoping to bring them closer. But an unexpected bond with Sarah, a young woman from her neighborhood, challenges everything Josette believes about family, duty, and belonging. \n\nJosette is no helpless old lady. She oversees construction on her son’s house and does not suffer fools. Still, she wants presence, not gifts; family gatherings, not video calls. Sarah might not be her first choice of company, but she is company.\n\nWriter-director Auguste Bernard Kouemo Yanghu’s feature debut, which premiered at the 2026 Venice International Film Festival, tells a migration story from a rarely explored perspective — of those left behind. It raises an uncomfortable question: Are we acting in our parents’ best interests, or simply trying to ease our guilt for leaving?\n\nStarring the director’s own mother, Josette Kwanya, and Edwige Tatiana Moudjeu Pouadeu, House of the Wind captures loneliness with documentary-like intimacy. It is a portrait of the quiet bonds that endure across the distance that separates us. — AT",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/swwgzt0fpHouse_of_the_Wind_still_3.jpg",
+      "trailer": {
+        "url": "https://www.youtube.com/watch?v=IyEIDBAsMS8",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/IyEIDBAsMS8?rel=0",
+        "provider": "youtube",
+        "title": "HOUSE OF THE WIND teaser | BFI London Film Festival 2026 – 7-18 October",
+        "source": "youtube"
+      },
+      "priorityScore": 55,
+      "priorityBreakdown": {
+        "section": 34,
+        "pedigree": 5,
+        "buzz": 6,
+        "readiness": 10
       },
       "priorityRank": 31
     },
@@ -3033,74 +3027,6 @@
       "priorityRank": 47
     },
     {
-      "id": "6b12d932546229c15a554d55",
-      "name": "Crashout",
-      "url": "https://festival.sundance.org/program/film/6b12d932546229c15a554d55",
-      "sections": [
-        "Midnight"
-      ],
-      "category": "feature",
-      "formats": [
-        "Film",
-        "Feature"
-      ],
-      "genres": [
-        "Action/Adventure",
-        "Comedy",
-        "Drama",
-        "Thriller",
-        "Horror",
-        "Fiction"
-      ],
-      "interests": [
-        "First-Time Features",
-        "LGBTQ+ Stories",
-        "All Features",
-        "International"
-      ],
-      "accessibility": [
-        "Closed Caption",
-        "Open Caption"
-      ],
-      "runtime": 97,
-      "country": "Australia",
-      "language": "English",
-      "year": "2027",
-      "availableOnline": false,
-      "creatorRole": "Director",
-      "directors": [
-        {
-          "name": "Nick Annas",
-          "previousWorks": []
-        }
-      ],
-      "cast": [
-        "Catherine Laga’aia",
-        "Nick Annas",
-        "Evelyn Sims",
-        "Joe Bird"
-      ],
-      "additionalCast": [],
-      "shortDescription": "Stranded after a fatal car crash, three high school graduates fake a found-footage film to bury their crime.",
-      "fullDescription": "Stranded after a fatal car crash, three high school graduates fake a found-footage film to bury their crime. \n\nThe horror of high school graduation has long captured the imaginations of genre storytellers, eager to externalize the inner dread of anxious teens, terrified of the road ahead. But rarely is the storyteller barely a graduate himself. Writer-director and actor Nick Annas — 20 when he made Crashout — assembles a talented young cast, then pushes them to the edge of an existential cliff, where insecurity and duplicity set in. Who are your friends when it all falls apart? Annas’ tongue-in-cheek premise — turning a tragedy into a movie — is perfectly suited to a media-native generation that intuitively understands the power of narrative to mediate reality. With frenetic energy, Crashout twists, turns, and deftly weaves between dark comedy, gory existential thriller, teen-angst parable, and blood-soaked satire about fracturing friendships, loss of identity, and the fear of having nothing to say. — JN\n\nThis film contains strobe effects.",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/0jesh202zCrashout-Still_1.jpg",
-      "trailer": {
-        "url": "https://www.youtube.com/watch?v=8qpl87iIWl4",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/8qpl87iIWl4?rel=0",
-        "provider": "youtube",
-        "title": "Crashout (2027) – New Thriller Movie Official Trailer | Catherine Laga’aia | Sundance Film Festival",
-        "source": "youtube"
-      },
-      "priorityScore": 54,
-      "priorityBreakdown": {
-        "section": 32,
-        "pedigree": 6,
-        "buzz": 6,
-        "readiness": 10
-      },
-      "priorityRank": 48
-    },
-    {
       "id": "6b12d92fe7fa2dd2a85a8bcb",
       "name": "DED",
       "url": "https://festival.sundance.org/program/film/6b12d92fe7fa2dd2a85a8bcb",
@@ -3167,7 +3093,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 49
+      "priorityRank": 48
     },
     {
       "id": "6b12d92f6ec7b3dc13dc6f3f",
@@ -3231,7 +3157,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 50
+      "priorityRank": 49
     },
     {
       "id": "6b12d9305d894a7396a5c32f",
@@ -3290,7 +3216,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 51
+      "priorityRank": 50
     },
     {
       "id": "6b12d930796d55a51f4af55d",
@@ -3341,7 +3267,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 52
+      "priorityRank": 51
     },
     {
       "id": "6b12d930546229c15a554871",
@@ -3393,7 +3319,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 53
+      "priorityRank": 52
     },
     {
       "id": "6b12d92f26845e17e554501b",
@@ -3445,7 +3371,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 54
+      "priorityRank": 53
     },
     {
       "id": "6b12d9318813cf10fc6b1d60",
@@ -3503,7 +3429,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 55
+      "priorityRank": 54
     },
     {
       "id": "6b12d9302ad3eb9c5821f279",
@@ -3573,7 +3499,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 56
+      "priorityRank": 55
     },
     {
       "id": "6b12d92fa4adb0da586707f1",
@@ -3628,7 +3554,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 57
+      "priorityRank": 56
     },
     {
       "id": "6b12d92fa25aab244851ec80",
@@ -3684,6 +3610,79 @@
         "pedigree": 0,
         "buzz": 6,
         "readiness": 3
+      },
+      "priorityRank": 57
+    },
+    {
+      "id": "6b12d9307d800adfcfcb1bc9",
+      "name": "The Land of Nod",
+      "url": "https://festival.sundance.org/program/film/6b12d9307d800adfcfcb1bc9",
+      "sections": [
+        "Midnight"
+      ],
+      "category": "feature",
+      "formats": [
+        "Film",
+        "Feature"
+      ],
+      "genres": [
+        "Experimental",
+        "Horror",
+        "Fiction"
+      ],
+      "interests": [
+        "All Features",
+        "International"
+      ],
+      "accessibility": [
+        "Closed Caption",
+        "Photosensitivity",
+        "Open Caption"
+      ],
+      "runtime": 94,
+      "country": "United States",
+      "language": "English",
+      "year": "2026",
+      "availableOnline": false,
+      "creatorRole": "Director",
+      "directors": [
+        {
+          "name": "Kyle Edward Ball",
+          "previousWorks": [
+            {
+              "title": "Skinamarink",
+              "year": "2022"
+            }
+          ]
+        }
+      ],
+      "cast": [
+        "Clare Coulter"
+      ],
+      "additionalCast": [
+        "Huxley Fisher",
+        "Pamela Matthews",
+        "Duane Howard",
+        "Edward Simon",
+        "Phillip Forest Lewitski",
+        "Aviva Mongillo"
+      ],
+      "shortDescription": "In the winter of 1967, residents of a remote Arctic town inexplicably begin experiencing the same disturbing night terrors.",
+      "fullDescription": "In the winter of 1967, residents of a remote Arctic town inexplicably begin experiencing the same disturbing night terrors. \n\nWriter-director Kyle Edward Ball’s sophomore feature is an ice-cold recurring nightmare. A small town in the frozen expanse of the Canadian North hosts an indescribable presence that manifests amid a freak snowstorm. As calls for help go unanswered, the line between tundra and dreamscape blurs, and the mystery of what’s terrorizing the town compounds into something more bone-chilling than the cold.\n\nAs in Skinamarink, Ball’s brand of horror leans into the atmospheric, the analog, the anomalous — a retro-eldritch sensibility and a playfulness with form belying a truly sinister underbelly. The Land of Nod embraces the lo-fi yet is genuinely innovative in its scares. As eyes and faces stare back from a subzero abyss and nightfall exposes what lurks at the periphery of domestic vision, the film pulls viewers into a terrifying place beyond reality. — CA\n\nThis film contains strobe effects.",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/2a95l12z7Land_of_Nod-Still_1.jpg",
+      "trailer": {
+        "url": "https://www.youtube.com/watch?v=h5yNXyg_wU4",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/h5yNXyg_wU4?rel=0",
+        "provider": "youtube",
+        "title": "The Land of Nod | Official Teaser HD | A24",
+        "source": "youtube"
+      },
+      "priorityScore": 53,
+      "priorityBreakdown": {
+        "section": 32,
+        "pedigree": 5,
+        "buzz": 6,
+        "readiness": 10
       },
       "priorityRank": 58
     },
@@ -3861,6 +3860,83 @@
       "priorityRank": 61
     },
     {
+      "id": "6b12ed2437e300ec3cc7ff0f",
+      "name": "Better Luck Tomorrow",
+      "url": "https://festival.sundance.org/program/film/6b12ed2437e300ec3cc7ff0f",
+      "sections": [
+        "Legacy"
+      ],
+      "category": "feature",
+      "formats": [
+        "Film",
+        "Feature"
+      ],
+      "genres": [
+        "Drama",
+        "Thriller",
+        "Fiction"
+      ],
+      "interests": [
+        "BIPOC Stories",
+        "All Features"
+      ],
+      "accessibility": [
+        "Closed Caption"
+      ],
+      "runtime": 100,
+      "country": "United States",
+      "language": "English",
+      "year": "2002",
+      "availableOnline": false,
+      "creatorRole": "Director",
+      "directors": [
+        {
+          "name": "Justin Lin",
+          "previousWorks": [
+            {
+              "title": "The Fast and the Furious: Tokyo Drift",
+              "year": "2006"
+            },
+            {
+              "title": "Fast Five",
+              "year": "2011"
+            },
+            {
+              "title": "Fast & Furious",
+              "year": "2009"
+            }
+          ]
+        }
+      ],
+      "cast": [
+        "Karin Anna Cheung",
+        "John Cho",
+        "Roger Fan",
+        "Sung Kang",
+        "Parry Shen",
+        "Jason Tobin"
+      ],
+      "additionalCast": [],
+      "shortDescription": "To escape the crushing pressure of academic perfection, a group of high-achieving teens lead a secret, thrill-seeking double life of petty crime that quickly spins out of control.",
+      "fullDescription": "To escape the crushing pressure of academic perfection, a group of high-achieving teens lead a secret, thrill-seeking double life of petty crime that quickly spins out of control.\n\nOrange County high school junior Ben Manibag starts the school year with simple goals: make the basketball team, get good grades, and date his cheerleader crush. His slide from these all-American dreams into crime, drugs, and eventually murder captivated viewers from the film’s 2002 Sundance Film Festival premiere. With a nearly all–Asian American cast, Better Luck Tomorrow turned the model minority stereotype inside out, showing straight-A students as capable of the same kind of violence and degeneracy as any American teenager. The film launched the careers of director and co-writer Justin Lin and actors John Cho and Sung Kang, and it became an instant touchstone of Asian American film and a must-see for a generation of independent film lovers. — SS",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/fd0inj5bmBetter_Luck_Tomorrow_Still_3.jpg",
+      "trailer": {
+        "url": "https://www.youtube.com/watch?v=a4g_hIhwqaI",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/a4g_hIhwqaI?rel=0",
+        "provider": "youtube",
+        "title": "Better Luck Tomorrow (2002) Official Trailer #1 - Justin Lin Movie HD",
+        "source": "youtube"
+      },
+      "priorityScore": 51,
+      "priorityBreakdown": {
+        "section": 20,
+        "pedigree": 15,
+        "buzz": 6,
+        "readiness": 10
+      },
+      "priorityRank": 62
+    },
+    {
       "id": "6b12d93059edea83ee49e997",
       "name": "Consensus",
       "url": "https://festival.sundance.org/program/film/6b12d93059edea83ee49e997",
@@ -3923,7 +3999,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 62
+      "priorityRank": 63
     },
     {
       "id": "6b12d92f22f0fe63bb392a01",
@@ -3992,7 +4068,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 63
+      "priorityRank": 64
     },
     {
       "id": "6b12d92f5f642c542fc73d48",
@@ -4056,7 +4132,72 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 64
+      "priorityRank": 65
+    },
+    {
+      "id": "6b12d930225e837285cf7d8e",
+      "name": "Brides",
+      "url": "https://festival.sundance.org/program/film/6b12d930225e837285cf7d8e",
+      "sections": [
+        "Midnight"
+      ],
+      "category": "feature",
+      "formats": [
+        "Film",
+        "Feature"
+      ],
+      "genres": [
+        "Romance",
+        "Thriller",
+        "Horror",
+        "Fiction"
+      ],
+      "interests": [
+        "Women-Centered Stories",
+        "All Features"
+      ],
+      "accessibility": [
+        "Closed Caption",
+        "Open Caption",
+        "Audio Description"
+      ],
+      "runtime": 115,
+      "country": "United States",
+      "language": "English",
+      "year": "2026",
+      "availableOnline": false,
+      "creatorRole": "Director",
+      "directors": [
+        {
+          "name": "Chloe Okuno",
+          "previousWorks": [
+            {
+              "title": "Watcher",
+              "year": "2022"
+            }
+          ]
+        }
+      ],
+      "cast": [
+        "Olivia Cooke",
+        "Harry Lawtey",
+        "Jodie Turner-Smith",
+        "Viola Prettejohn",
+        "Burn Gorman"
+      ],
+      "additionalCast": [],
+      "shortDescription": "While vacationing in Italy in 1961, Sally Bishop and her husband become stranded at a remote villa run by a mysterious count and a household of beautiful, deathless women. Sally gets entangled in their world of seduction and violence, surrendering to her…",
+      "fullDescription": "While vacationing in Italy in 1961, Sally Bishop and her husband become stranded at a remote villa run by a mysterious count and a household of beautiful, deathless women. Sally gets entangled in their world of seduction and violence, surrendering to her desires as her own dark transformation unfolds. \n\nWriter-director Chloe Okuno returns to the Sundance Film Festival with her highly anticipated follow-up to Watcher (2022), this time choosing to detonate one of horror’s beloved canons by injecting the myth of Dracula with much-needed jolts of electricity and ingenuity. Olivia Cooke gives a captivating and beguiling performance as Sally, her gradual descent into the shadows taking hold as the boundaries of time and identity wither away. Through the eyes of the undying women flanking her, we are lured into the world of a charming and enigmatic force who is more than he appears — and sometimes less. Stylish, bloody, and dripping with languid sensuality, Brides invites us to an eternal party that’s as bewitching as it is perilous, shaping a new Gothic horror for the ages. — AS",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/bmt7brb76Brides-Still_1.jpg",
+      "trailer": null,
+      "priorityScore": 50,
+      "priorityBreakdown": {
+        "section": 32,
+        "pedigree": 9,
+        "buzz": 6,
+        "readiness": 3
+      },
+      "priorityRank": 66
     },
     {
       "id": "6b12d930a25aab244851f164",
@@ -4137,7 +4278,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 65
+      "priorityRank": 67
     },
     {
       "id": "6b12d9303440da8c1ca669b4",
@@ -4193,7 +4334,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 66
+      "priorityRank": 68
     },
     {
       "id": "6b12d93063ae748b53009b23",
@@ -4251,7 +4392,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 67
+      "priorityRank": 69
     },
     {
       "id": "6b12d931d1b03a1523459d8b",
@@ -4307,7 +4448,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 68
+      "priorityRank": 70
     },
     {
       "id": "6b12d9300a04aab21560c187",
@@ -4375,66 +4516,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 69
-    },
-    {
-      "id": "6b12d9305f642c542fc7422c",
-      "name": "House of the Wind",
-      "url": "https://festival.sundance.org/program/film/6b12d9305f642c542fc7422c",
-      "sections": [
-        "Spotlight"
-      ],
-      "category": "feature",
-      "formats": [
-        "Film",
-        "Feature"
-      ],
-      "genres": [
-        "Drama",
-        "Fiction"
-      ],
-      "interests": [
-        "First-Time Features",
-        "Women-Centered Stories",
-        "BIPOC Stories",
-        "Non-English Language",
-        "All Features",
-        "International"
-      ],
-      "accessibility": [
-        "English Subtitles",
-        "English SDH Subtitles"
-      ],
-      "runtime": 105,
-      "country": "Cameroon/France/Belgium/Benin",
-      "language": "French",
-      "year": "2026",
-      "availableOnline": false,
-      "creatorRole": "Director",
-      "directors": [
-        {
-          "name": "Auguste Bernard Kouemo Yanghu",
-          "previousWorks": []
-        }
-      ],
-      "cast": [
-        "Josette Kwanya",
-        "Edwige Tatiana Moudjeu Pouadeu",
-        "Adrien Jolivet"
-      ],
-      "additionalCast": [],
-      "shortDescription": "At 80 years old, Josette still lives in Yaoundé, Cameroon. She urges her children living abroad to build houses back home, secretly hoping to bring them closer. But an unexpected bond with Sarah, a young woman from her neighborhood, challenges everything…",
-      "fullDescription": "At 80 years old, Josette still lives in Yaoundé, Cameroon. She urges her children living abroad to build houses back home, secretly hoping to bring them closer. But an unexpected bond with Sarah, a young woman from her neighborhood, challenges everything Josette believes about family, duty, and belonging. \n\nJosette is no helpless old lady. She oversees construction on her son’s house and does not suffer fools. Still, she wants presence, not gifts; family gatherings, not video calls. Sarah might not be her first choice of company, but she is company.\n\nWriter-director Auguste Bernard Kouemo Yanghu’s feature debut, which premiered at the 2026 Venice International Film Festival, tells a migration story from a rarely explored perspective — of those left behind. It raises an uncomfortable question: Are we acting in our parents’ best interests, or simply trying to ease our guilt for leaving?\n\nStarring the director’s own mother, Josette Kwanya, and Edwige Tatiana Moudjeu Pouadeu, House of the Wind captures loneliness with documentary-like intimacy. It is a portrait of the quiet bonds that endure across the distance that separates us. — AT",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/swwgzt0fpHouse_of_the_Wind_still_3.jpg",
-      "trailer": null,
-      "priorityScore": 48,
-      "priorityBreakdown": {
-        "section": 34,
-        "pedigree": 5,
-        "buzz": 6,
-        "readiness": 3
-      },
-      "priorityRank": 70
+      "priorityRank": 71
     },
     {
       "id": "6b12d92f63ae748b53008fd1",
@@ -4493,7 +4575,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 71
+      "priorityRank": 72
     },
     {
       "id": "6b12d92fdd540d954ebd2f7c",
@@ -4551,7 +4633,69 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 72
+      "priorityRank": 73
+    },
+    {
+      "id": "6b12d932546229c15a554d55",
+      "name": "Crashout",
+      "url": "https://festival.sundance.org/program/film/6b12d932546229c15a554d55",
+      "sections": [
+        "Midnight"
+      ],
+      "category": "feature",
+      "formats": [
+        "Film",
+        "Feature"
+      ],
+      "genres": [
+        "Action/Adventure",
+        "Comedy",
+        "Drama",
+        "Thriller",
+        "Horror",
+        "Fiction"
+      ],
+      "interests": [
+        "First-Time Features",
+        "LGBTQ+ Stories",
+        "All Features",
+        "International"
+      ],
+      "accessibility": [
+        "Closed Caption",
+        "Open Caption"
+      ],
+      "runtime": 97,
+      "country": "Australia",
+      "language": "English",
+      "year": "2027",
+      "availableOnline": false,
+      "creatorRole": "Director",
+      "directors": [
+        {
+          "name": "Nick Annas",
+          "previousWorks": []
+        }
+      ],
+      "cast": [
+        "Catherine Laga’aia",
+        "Nick Annas",
+        "Evelyn Sims",
+        "Joe Bird"
+      ],
+      "additionalCast": [],
+      "shortDescription": "Stranded after a fatal car crash, three high school graduates fake a found-footage film to bury their crime.",
+      "fullDescription": "Stranded after a fatal car crash, three high school graduates fake a found-footage film to bury their crime. \n\nThe horror of high school graduation has long captured the imaginations of genre storytellers, eager to externalize the inner dread of anxious teens, terrified of the road ahead. But rarely is the storyteller barely a graduate himself. Writer-director and actor Nick Annas — 20 when he made Crashout — assembles a talented young cast, then pushes them to the edge of an existential cliff, where insecurity and duplicity set in. Who are your friends when it all falls apart? Annas’ tongue-in-cheek premise — turning a tragedy into a movie — is perfectly suited to a media-native generation that intuitively understands the power of narrative to mediate reality. With frenetic energy, Crashout twists, turns, and deftly weaves between dark comedy, gory existential thriller, teen-angst parable, and blood-soaked satire about fracturing friendships, loss of identity, and the fear of having nothing to say. — JN\n\nThis film contains strobe effects.",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/0jesh202zCrashout-Still_1.jpg",
+      "trailer": null,
+      "priorityScore": 47,
+      "priorityBreakdown": {
+        "section": 32,
+        "pedigree": 6,
+        "buzz": 6,
+        "readiness": 3
+      },
+      "priorityRank": 74
     },
     {
       "id": "6b12d92fd40a0048cd73621d",
@@ -4619,7 +4763,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 73
+      "priorityRank": 75
     },
     {
       "id": "6b12d9301b077b93adca4f34",
@@ -4679,7 +4823,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 74
+      "priorityRank": 76
     },
     {
       "id": "6b12d930268804c41e6139ed",
@@ -4740,14 +4884,14 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 75
+      "priorityRank": 77
     },
     {
-      "id": "6b12d9307d800adfcfcb1bc9",
-      "name": "The Land of Nod",
-      "url": "https://festival.sundance.org/program/film/6b12d9307d800adfcfcb1bc9",
+      "id": "6b12ed6b236c395947b381ff",
+      "name": "Y tu mamá también",
+      "url": "https://festival.sundance.org/program/film/6b12ed6b236c395947b381ff",
       "sections": [
-        "Midnight"
+        "Legacy"
       ],
       "category": "feature",
       "formats": [
@@ -4755,59 +4899,63 @@
         "Feature"
       ],
       "genres": [
-        "Experimental",
-        "Horror",
+        "Comedy",
+        "Drama",
         "Fiction"
       ],
       "interests": [
-        "All Features",
+        "BIPOC Stories",
+        "Non-English Language",
         "International"
       ],
       "accessibility": [
-        "Closed Caption",
-        "Photosensitivity",
-        "Open Caption"
+        "Closed Caption"
       ],
-      "runtime": 94,
-      "country": "United States",
-      "language": "English",
-      "year": "2026",
+      "runtime": 106,
+      "country": "Mexico",
+      "language": "Spanish",
+      "year": "2001",
       "availableOnline": false,
       "creatorRole": "Director",
       "directors": [
         {
-          "name": "Kyle Edward Ball",
+          "name": "Alfonso Cuarón",
           "previousWorks": [
             {
-              "title": "Skinamarink",
-              "year": "2022"
+              "title": "Harry Potter",
+              "year": "2001"
+            },
+            {
+              "title": "Roma",
+              "year": "2018"
             }
           ]
         }
       ],
       "cast": [
-        "Clare Coulter"
+        "Gael García Bernal",
+        "Diego Luna",
+        "Maribel Verdú"
       ],
-      "additionalCast": [
-        "Huxley Fisher",
-        "Pamela Matthews",
-        "Duane Howard",
-        "Edward Simon",
-        "Phillip Forest Lewitski",
-        "Aviva Mongillo"
-      ],
-      "shortDescription": "In the winter of 1967, residents of a remote Arctic town inexplicably begin experiencing the same disturbing night terrors.",
-      "fullDescription": "In the winter of 1967, residents of a remote Arctic town inexplicably begin experiencing the same disturbing night terrors. \n\nWriter-director Kyle Edward Ball’s sophomore feature is an ice-cold recurring nightmare. A small town in the frozen expanse of the Canadian North hosts an indescribable presence that manifests amid a freak snowstorm. As calls for help go unanswered, the line between tundra and dreamscape blurs, and the mystery of what’s terrorizing the town compounds into something more bone-chilling than the cold.\n\nAs in Skinamarink, Ball’s brand of horror leans into the atmospheric, the analog, the anomalous — a retro-eldritch sensibility and a playfulness with form belying a truly sinister underbelly. The Land of Nod embraces the lo-fi yet is genuinely innovative in its scares. As eyes and faces stare back from a subzero abyss and nightfall exposes what lurks at the periphery of domestic vision, the film pulls viewers into a terrifying place beyond reality. — CA\n\nThis film contains strobe effects.",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/2a95l12z7Land_of_Nod-Still_1.jpg",
-      "trailer": null,
-      "priorityScore": 46,
-      "priorityBreakdown": {
-        "section": 32,
-        "pedigree": 5,
-        "buzz": 6,
-        "readiness": 3
+      "additionalCast": [],
+      "shortDescription": "After their girlfriends jet off for the summer, a pair of Mexico City teenagers become bewitched by an older Spanish woman they meet at a wedding. When she agrees to accompany them on a road trip, the three form an increasingly intense and sensual bond.",
+      "fullDescription": "After their girlfriends jet off for the summer, a pair of Mexico City teenagers become bewitched by an older Spanish woman they meet at a wedding. When she agrees to accompany them on a road trip, the three form an increasingly intense and sensual bond.\n\nFew films live in the collective cinematic memory of the early 2000s the way Y tu mamá también does. It remains as intoxicating as ever, gorgeously shot by Emmanuel Lubezki and fearlessly performed by Diego Luna, Gael García Bernal, and Maribel Verdú. \n\nAlfonso Cuarón directs this energetic coming-of-age story with joy and a melancholy that creeps up quietly. An omniscient narrator keeps things grounded in reality, filling in the sociopolitical background and reminding us how fleeting time — and life — can be.\n\nWinner of Venice Film Festival’s Best Screenplay prize (Alfonso and Carlos Cuarón) and the Marcello Mastroianni Award (García Bernal and Luna), the film played the 2002 Sundance Film Festival and earned an Oscar nomination. Twenty-five years on, Y tu mamá también returns restored in 4K, and time has only made it more poignant. — AT",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/j7gkf6zlrYtumama1.png",
+      "trailer": {
+        "url": "https://www.youtube.com/watch?v=UW1LQbtRuAM",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/UW1LQbtRuAM?rel=0",
+        "provider": "youtube",
+        "title": "Y Tu Mama Tambien Official Trailer #1 - Gael GarcÍa Bernal Movie (2001) HD",
+        "source": "youtube"
       },
-      "priorityRank": 76
+      "priorityScore": 47,
+      "priorityBreakdown": {
+        "section": 20,
+        "pedigree": 11,
+        "buzz": 6,
+        "readiness": 10
+      },
+      "priorityRank": 78
     },
     {
       "id": "6b12d9304f768d7e52c6d8cb",
@@ -4862,7 +5010,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 77
+      "priorityRank": 79
     },
     {
       "id": "6b12d93097d21f787fe6ee51",
@@ -4930,7 +5078,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 78
+      "priorityRank": 80
     },
     {
       "id": "6b12d932e45747483b19871c",
@@ -4983,7 +5131,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 79
+      "priorityRank": 81
     },
     {
       "id": "6b12d9306ec7b3dc13dc742d",
@@ -5034,7 +5182,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 80
+      "priorityRank": 82
     },
     {
       "id": "6b12d93026845e17e5545856",
@@ -5087,7 +5235,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 81
+      "priorityRank": 83
     },
     {
       "id": "6b12d92f2ad3eb9c5821ed95",
@@ -5141,7 +5289,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 82
+      "priorityRank": 84
     },
     {
       "id": "6b12d930de13181a4496da69",
@@ -5195,7 +5343,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 83
+      "priorityRank": 85
     },
     {
       "id": "6b12d92fa6c9ff68f74ad6f2",
@@ -5248,7 +5396,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 84
+      "priorityRank": 86
     },
     {
       "id": "6b12d92fd1b03a152345939d",
@@ -5305,7 +5453,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 85
+      "priorityRank": 87
     },
     {
       "id": "6b12d930dd540d954ebd3470",
@@ -5362,7 +5510,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 86
+      "priorityRank": 88
     },
     {
       "id": "6b12d93158c00260b95c0762",
@@ -5414,7 +5562,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 87
+      "priorityRank": 89
     },
     {
       "id": "6b12d9301f9cbbf43651e89a",
@@ -5470,7 +5618,86 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 88
+      "priorityRank": 90
+    },
+    {
+      "id": "6b12efd5d1b03a152346417c",
+      "name": "Swoon",
+      "url": "https://festival.sundance.org/program/film/6b12efd5d1b03a152346417c",
+      "sections": [
+        "Legacy"
+      ],
+      "category": "feature",
+      "formats": [
+        "Film",
+        "Feature"
+      ],
+      "genres": [
+        "Drama",
+        "Thriller",
+        "Fiction"
+      ],
+      "interests": [
+        "First-Time Features",
+        "LGBTQ+ Stories",
+        "All Features"
+      ],
+      "accessibility": [
+        "Closed Caption",
+        "Open Caption",
+        "Audio Description"
+      ],
+      "runtime": 93,
+      "country": "United States",
+      "language": "English",
+      "year": "1992",
+      "availableOnline": false,
+      "creatorRole": "Director",
+      "directors": [
+        {
+          "name": "Tom Kalin",
+          "previousWorks": [
+            {
+              "title": "Savage Grace",
+              "year": "2007"
+            }
+          ]
+        }
+      ],
+      "cast": [
+        "Craig Chester",
+        "Daniel Schlachet",
+        "Michael Kirby",
+        "Ron Vawter",
+        "Adina Porter",
+        "Michael Stumm"
+      ],
+      "additionalCast": [
+        "Glenn Backes",
+        "Richard Elovich",
+        "Valda Drabla",
+        "Dan Haughey",
+        "John A. Mudd",
+        "Natalie Stanford"
+      ],
+      "shortDescription": "The true story of Nathan Leopold and Richard Loeb, who kidnapped and brutally murdered 14-year-old Bobby Franks in Chicago in 1924. The revelation that these wealthy Jewish college students had a sexual relationship scandalized the nation. After their…",
+      "fullDescription": "The true story of Nathan Leopold and Richard Loeb, who kidnapped and brutally murdered 14-year-old Bobby Franks in Chicago in 1924. The revelation that these wealthy Jewish college students had a sexual relationship scandalized the nation. After their arrest and trial, they were sentenced to life plus 99 years.\n\nWriter-director Tom Kalin’s provocative feature debut revisits one of the Jazz Age’s most notorious crimes. More a study of gay transgression than a true crime procedural, Swoon centers on the sexually charged relationship between Nathan “Babe” Leopold Jr. (Craig Chester) and Richard “Dicky” Loeb (Daniel Schlachet), the pair of teenage Jewish intellectuals who kidnapped and murdered a young boy in a ransom hoax. Shot in black and white by cinematographer Ellen Kuras, whose work earned the Excellence in Cinematography Award: Dramatic at the 1992 Sundance Film Festival, the film weaves archival material and stylized period compositions into an examination of how 1920s America conflated queerness with deviance and violence. Released amid the AIDS crisis and widespread stigma against gay men, Swoon remains a daring cornerstone of New Queer Cinema. — ZD",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/kby98p2r3Swoon_Still_1.jpg",
+      "trailer": {
+        "url": "https://www.youtube.com/watch?v=Ebzul9IoH-c",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/Ebzul9IoH-c?rel=0",
+        "provider": "youtube",
+        "title": "Swoon - Trailer",
+        "source": "youtube"
+      },
+      "priorityScore": 45,
+      "priorityBreakdown": {
+        "section": 20,
+        "pedigree": 9,
+        "buzz": 6,
+        "readiness": 10
+      },
+      "priorityRank": 91
     },
     {
       "id": "6b12d92f12cc2a27444ae6ac",
@@ -5520,7 +5747,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 89
+      "priorityRank": 92
     },
     {
       "id": "6b12d9309ac31e9bbec5eecb",
@@ -5573,7 +5800,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 90
+      "priorityRank": 93
     },
     {
       "id": "6b12d93044899f1b67a4a2fb",
@@ -5627,7 +5854,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 91
+      "priorityRank": 94
     },
     {
       "id": "6b12d930ee3848876680e392",
@@ -5678,7 +5905,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 92
+      "priorityRank": 95
     },
     {
       "id": "6b12d93196a8166091fc0842",
@@ -5730,7 +5957,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 93
+      "priorityRank": 96
     },
     {
       "id": "6b12d92f634435e7c2246c85",
@@ -5784,7 +6011,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 94
+      "priorityRank": 97
     },
     {
       "id": "6b12d93083f808106dd04bbc",
@@ -5836,78 +6063,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 95
-    },
-    {
-      "id": "6b12ed2437e300ec3cc7ff0f",
-      "name": "Better Luck Tomorrow",
-      "url": "https://festival.sundance.org/program/film/6b12ed2437e300ec3cc7ff0f",
-      "sections": [
-        "Legacy"
-      ],
-      "category": "feature",
-      "formats": [
-        "Film",
-        "Feature"
-      ],
-      "genres": [
-        "Drama",
-        "Thriller",
-        "Fiction"
-      ],
-      "interests": [
-        "BIPOC Stories",
-        "All Features"
-      ],
-      "accessibility": [
-        "Closed Caption"
-      ],
-      "runtime": 100,
-      "country": "United States",
-      "language": "English",
-      "year": "2002",
-      "availableOnline": false,
-      "creatorRole": "Director",
-      "directors": [
-        {
-          "name": "Justin Lin",
-          "previousWorks": [
-            {
-              "title": "The Fast and the Furious: Tokyo Drift",
-              "year": "2006"
-            },
-            {
-              "title": "Fast Five",
-              "year": "2011"
-            },
-            {
-              "title": "Fast & Furious",
-              "year": "2009"
-            }
-          ]
-        }
-      ],
-      "cast": [
-        "Karin Anna Cheung",
-        "John Cho",
-        "Roger Fan",
-        "Sung Kang",
-        "Parry Shen",
-        "Jason Tobin"
-      ],
-      "additionalCast": [],
-      "shortDescription": "To escape the crushing pressure of academic perfection, a group of high-achieving teens lead a secret, thrill-seeking double life of petty crime that quickly spins out of control.",
-      "fullDescription": "To escape the crushing pressure of academic perfection, a group of high-achieving teens lead a secret, thrill-seeking double life of petty crime that quickly spins out of control.\n\nOrange County high school junior Ben Manibag starts the school year with simple goals: make the basketball team, get good grades, and date his cheerleader crush. His slide from these all-American dreams into crime, drugs, and eventually murder captivated viewers from the film’s 2002 Sundance Film Festival premiere. With a nearly all–Asian American cast, Better Luck Tomorrow turned the model minority stereotype inside out, showing straight-A students as capable of the same kind of violence and degeneracy as any American teenager. The film launched the careers of director and co-writer Justin Lin and actors John Cho and Sung Kang, and it became an instant touchstone of Asian American film and a must-see for a generation of independent film lovers. — SS",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/fd0inj5bmBetter_Luck_Tomorrow_Still_3.jpg",
-      "trailer": null,
-      "priorityScore": 44,
-      "priorityBreakdown": {
-        "section": 20,
-        "pedigree": 15,
-        "buzz": 6,
-        "readiness": 3
-      },
-      "priorityRank": 96
+      "priorityRank": 98
     },
     {
       "id": "6b12d92f8813cf10fc6b1398",
@@ -5972,7 +6128,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 97
+      "priorityRank": 99
     },
     {
       "id": "6b12f1e0f7486305d78b6a4c",
@@ -6042,7 +6198,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 98
+      "priorityRank": 100
     },
     {
       "id": "6b12d92fecdd0a0fce6ecb3e",
@@ -6094,7 +6250,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 99
+      "priorityRank": 101
     },
     {
       "id": "6b12d932cb1e9f43ef1a49c1",
@@ -6159,7 +6315,70 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 100
+      "priorityRank": 102
+    },
+    {
+      "id": "6b12f8bef2236877f1c8a7d0",
+      "name": "Memento",
+      "url": "https://festival.sundance.org/program/film/6b12f8bef2236877f1c8a7d0",
+      "sections": [
+        "Legacy"
+      ],
+      "category": "feature",
+      "formats": [
+        "Film",
+        "Feature"
+      ],
+      "genres": [
+        "Fiction"
+      ],
+      "interests": [
+        "All Features"
+      ],
+      "accessibility": [
+        "Closed Caption"
+      ],
+      "runtime": 114,
+      "country": "United States",
+      "language": "English",
+      "year": "2000",
+      "availableOnline": false,
+      "creatorRole": "Director",
+      "directors": [
+        {
+          "name": "Christopher Nolan",
+          "previousWorks": [
+            {
+              "title": "Interstellar",
+              "year": "2014"
+            },
+            {
+              "title": "Inception",
+              "year": "2010"
+            }
+          ]
+        }
+      ],
+      "cast": [],
+      "additionalCast": [],
+      "shortDescription": "A former insurance investigator who now suffers from anterograde amnesia uses notes and tattoos to hunt down his wife’s murderer.",
+      "fullDescription": "A former insurance investigator who now suffers from anterograde amnesia uses notes and tattoos to hunt down his wife’s murderer.",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/uyjx89um5Memento_Still_3.png",
+      "trailer": {
+        "url": "https://www.youtube.com/watch?v=4CV41hoyS8A",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/4CV41hoyS8A?rel=0",
+        "provider": "youtube",
+        "title": "Memento (2000) Trailer #1 | Movieclips Classic Trailers",
+        "source": "youtube"
+      },
+      "priorityScore": 42,
+      "priorityBreakdown": {
+        "section": 20,
+        "pedigree": 6,
+        "buzz": 6,
+        "readiness": 10
+      },
+      "priorityRank": 103
     },
     {
       "id": "6b12ed3f41f678746812047e",
@@ -6225,72 +6444,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 101
-    },
-    {
-      "id": "6b12ed6b236c395947b381ff",
-      "name": "Y tu mamá también",
-      "url": "https://festival.sundance.org/program/film/6b12ed6b236c395947b381ff",
-      "sections": [
-        "Legacy"
-      ],
-      "category": "feature",
-      "formats": [
-        "Film",
-        "Feature"
-      ],
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Fiction"
-      ],
-      "interests": [
-        "BIPOC Stories",
-        "Non-English Language",
-        "International"
-      ],
-      "accessibility": [
-        "Closed Caption"
-      ],
-      "runtime": 106,
-      "country": "Mexico",
-      "language": "Spanish",
-      "year": "2001",
-      "availableOnline": false,
-      "creatorRole": "Director",
-      "directors": [
-        {
-          "name": "Alfonso Cuarón",
-          "previousWorks": [
-            {
-              "title": "Harry Potter",
-              "year": "2001"
-            },
-            {
-              "title": "Roma",
-              "year": "2018"
-            }
-          ]
-        }
-      ],
-      "cast": [
-        "Gael García Bernal",
-        "Diego Luna",
-        "Maribel Verdú"
-      ],
-      "additionalCast": [],
-      "shortDescription": "After their girlfriends jet off for the summer, a pair of Mexico City teenagers become bewitched by an older Spanish woman they meet at a wedding. When she agrees to accompany them on a road trip, the three form an increasingly intense and sensual bond.",
-      "fullDescription": "After their girlfriends jet off for the summer, a pair of Mexico City teenagers become bewitched by an older Spanish woman they meet at a wedding. When she agrees to accompany them on a road trip, the three form an increasingly intense and sensual bond.\n\nFew films live in the collective cinematic memory of the early 2000s the way Y tu mamá también does. It remains as intoxicating as ever, gorgeously shot by Emmanuel Lubezki and fearlessly performed by Diego Luna, Gael García Bernal, and Maribel Verdú. \n\nAlfonso Cuarón directs this energetic coming-of-age story with joy and a melancholy that creeps up quietly. An omniscient narrator keeps things grounded in reality, filling in the sociopolitical background and reminding us how fleeting time — and life — can be.\n\nWinner of Venice Film Festival’s Best Screenplay prize (Alfonso and Carlos Cuarón) and the Marcello Mastroianni Award (García Bernal and Luna), the film played the 2002 Sundance Film Festival and earned an Oscar nomination. Twenty-five years on, Y tu mamá también returns restored in 4K, and time has only made it more poignant. — AT",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/j7gkf6zlrYtumama1.png",
-      "trailer": null,
-      "priorityScore": 40,
-      "priorityBreakdown": {
-        "section": 20,
-        "pedigree": 11,
-        "buzz": 6,
-        "readiness": 3
-      },
-      "priorityRank": 102
+      "priorityRank": 104
     },
     {
       "id": "6b12d93119d06e6823b641da",
@@ -6346,7 +6500,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 103
+      "priorityRank": 105
     },
     {
       "id": "6b12d9315d894a7396a5c813",
@@ -6408,7 +6562,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 104
+      "priorityRank": 106
     },
     {
       "id": "6b12d931a8ab5414d4983c3a",
@@ -6470,7 +6624,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 105
+      "priorityRank": 107
     },
     {
       "id": "6b12d930978a12d03ab3483e",
@@ -6521,7 +6675,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 106
+      "priorityRank": 108
     },
     {
       "id": "6b12f2907d800adfcfcbf2d8",
@@ -6579,136 +6733,6 @@
       "priorityBreakdown": {
         "section": 20,
         "pedigree": 9,
-        "buzz": 6,
-        "readiness": 3
-      },
-      "priorityRank": 107
-    },
-    {
-      "id": "6b12efd5d1b03a152346417c",
-      "name": "Swoon",
-      "url": "https://festival.sundance.org/program/film/6b12efd5d1b03a152346417c",
-      "sections": [
-        "Legacy"
-      ],
-      "category": "feature",
-      "formats": [
-        "Film",
-        "Feature"
-      ],
-      "genres": [
-        "Drama",
-        "Thriller",
-        "Fiction"
-      ],
-      "interests": [
-        "First-Time Features",
-        "LGBTQ+ Stories",
-        "All Features"
-      ],
-      "accessibility": [
-        "Closed Caption",
-        "Open Caption",
-        "Audio Description"
-      ],
-      "runtime": 93,
-      "country": "United States",
-      "language": "English",
-      "year": "1992",
-      "availableOnline": false,
-      "creatorRole": "Director",
-      "directors": [
-        {
-          "name": "Tom Kalin",
-          "previousWorks": [
-            {
-              "title": "Savage Grace",
-              "year": "2007"
-            }
-          ]
-        }
-      ],
-      "cast": [
-        "Craig Chester",
-        "Daniel Schlachet",
-        "Michael Kirby",
-        "Ron Vawter",
-        "Adina Porter",
-        "Michael Stumm"
-      ],
-      "additionalCast": [
-        "Glenn Backes",
-        "Richard Elovich",
-        "Valda Drabla",
-        "Dan Haughey",
-        "John A. Mudd",
-        "Natalie Stanford"
-      ],
-      "shortDescription": "The true story of Nathan Leopold and Richard Loeb, who kidnapped and brutally murdered 14-year-old Bobby Franks in Chicago in 1924. The revelation that these wealthy Jewish college students had a sexual relationship scandalized the nation. After their…",
-      "fullDescription": "The true story of Nathan Leopold and Richard Loeb, who kidnapped and brutally murdered 14-year-old Bobby Franks in Chicago in 1924. The revelation that these wealthy Jewish college students had a sexual relationship scandalized the nation. After their arrest and trial, they were sentenced to life plus 99 years.\n\nWriter-director Tom Kalin’s provocative feature debut revisits one of the Jazz Age’s most notorious crimes. More a study of gay transgression than a true crime procedural, Swoon centers on the sexually charged relationship between Nathan “Babe” Leopold Jr. (Craig Chester) and Richard “Dicky” Loeb (Daniel Schlachet), the pair of teenage Jewish intellectuals who kidnapped and murdered a young boy in a ransom hoax. Shot in black and white by cinematographer Ellen Kuras, whose work earned the Excellence in Cinematography Award: Dramatic at the 1992 Sundance Film Festival, the film weaves archival material and stylized period compositions into an examination of how 1920s America conflated queerness with deviance and violence. Released amid the AIDS crisis and widespread stigma against gay men, Swoon remains a daring cornerstone of New Queer Cinema. — ZD",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/kby98p2r3Swoon_Still_1.jpg",
-      "trailer": null,
-      "priorityScore": 38,
-      "priorityBreakdown": {
-        "section": 20,
-        "pedigree": 9,
-        "buzz": 6,
-        "readiness": 3
-      },
-      "priorityRank": 108
-    },
-    {
-      "id": "6b12f8bef2236877f1c8a7d0",
-      "name": "Memento",
-      "url": "https://festival.sundance.org/program/film/6b12f8bef2236877f1c8a7d0",
-      "sections": [
-        "Legacy"
-      ],
-      "category": "feature",
-      "formats": [
-        "Film",
-        "Feature"
-      ],
-      "genres": [
-        "Fiction"
-      ],
-      "interests": [
-        "All Features"
-      ],
-      "accessibility": [
-        "Closed Caption"
-      ],
-      "runtime": 114,
-      "country": "United States",
-      "language": "English",
-      "year": "2000",
-      "availableOnline": false,
-      "creatorRole": "Director",
-      "directors": [
-        {
-          "name": "Christopher Nolan",
-          "previousWorks": [
-            {
-              "title": "Interstellar",
-              "year": "2014"
-            },
-            {
-              "title": "Inception",
-              "year": "2010"
-            }
-          ]
-        }
-      ],
-      "cast": [],
-      "additionalCast": [],
-      "shortDescription": "A former insurance investigator who now suffers from anterograde amnesia uses notes and tattoos to hunt down his wife’s murderer.",
-      "fullDescription": "A former insurance investigator who now suffers from anterograde amnesia uses notes and tattoos to hunt down his wife’s murderer.",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/uyjx89um5Memento_Still_3.png",
-      "trailer": null,
-      "priorityScore": 35,
-      "priorityBreakdown": {
-        "section": 20,
-        "pedigree": 6,
         "buzz": 6,
         "readiness": 3
       },
@@ -6941,177 +6965,6 @@
       "priorityRank": 113
     },
     {
-      "id": "6b12d931e45747483b198238",
-      "name": "bags",
-      "url": "https://festival.sundance.org/program/film/6b12d931e45747483b198238",
-      "sections": [
-        "Episodic"
-      ],
-      "category": "episodic",
-      "formats": [
-        "Film",
-        "Series",
-        "Shorts"
-      ],
-      "genres": [],
-      "interests": [],
-      "accessibility": [
-        "Closed Caption"
-      ],
-      "runtime": 25,
-      "country": "United States",
-      "language": "English",
-      "year": "2026",
-      "availableOnline": true,
-      "creatorRole": "Director",
-      "directors": [
-        {
-          "name": "Juan Pablo Rivera Garza",
-          "previousWorks": []
-        }
-      ],
-      "cast": [
-        "Charlie Besso",
-        "Fernando Casablancas",
-        "Ludwig Hurtado",
-        "Sean Ford"
-      ],
-      "additionalCast": [],
-      "shortDescription": "Dumped by his now-famous ex and at risk of being dropped by his acting agency, Henry is in his flop era. Amid humiliating sponcon, house parties, and awkward hookups, Henry and his besties navigate the chaos of being young, queer creatives.",
-      "fullDescription": "Dumped by his now-famous ex and at risk of being dropped by his acting agency, Henry is in his flop era. Amid humiliating sponcon, house parties, and awkward hookups, Henry and his besties navigate the chaos of being young, queer creatives.\n\nThis film contains strobe effects.",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/pw2ez68lpbags_still_3.jpg",
-      "trailer": {
-        "url": "https://www.youtube.com/watch?v=HwnQ0kSSiJQ",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/HwnQ0kSSiJQ?rel=0",
-        "provider": "youtube",
-        "title": "Bags (2027) – Official Trailer | Charlie Besso, Fernando Casablancas | Sundance 2027",
-        "source": "youtube"
-      },
-      "priorityScore": 30,
-      "priorityBreakdown": {
-        "section": 14,
-        "pedigree": 6,
-        "buzz": 0,
-        "readiness": 10
-      },
-      "priorityRank": 114
-    },
-    {
-      "id": "6b12d931a25aab244851f648",
-      "name": "Good Daughter",
-      "url": "https://festival.sundance.org/program/film/6b12d931a25aab244851f648",
-      "sections": [
-        "Episodic"
-      ],
-      "category": "episodic",
-      "formats": [
-        "Film",
-        "Series"
-      ],
-      "genres": [],
-      "interests": [],
-      "accessibility": [
-        "Closed Caption"
-      ],
-      "runtime": 20,
-      "country": "United States",
-      "language": "English",
-      "year": "2026",
-      "availableOnline": true,
-      "creatorRole": "Director",
-      "directors": [
-        {
-          "name": "Vanessa Leigh",
-          "previousWorks": []
-        }
-      ],
-      "cast": [
-        "Addie Weyrich",
-        "Bradley Fisher",
-        "Alexandra Fragoso",
-        "Rebecca Wolf"
-      ],
-      "additionalCast": [],
-      "shortDescription": "Quinn, a 30-year-old queer woman, juggles romance, stalled ambition, and the challenges of late-stage caregiving for her father with Parkinson’s disease.",
-      "fullDescription": "Quinn, a 30-year-old queer woman, juggles romance, stalled ambition, and the challenges of late-stage caregiving for her father with Parkinson’s disease.",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/4wc2eeizfGood_Daughter-Still_3.jpg",
-      "trailer": {
-        "url": "https://www.youtube.com/watch?v=WIL0enG7vt4",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/WIL0enG7vt4?rel=0",
-        "provider": "youtube",
-        "title": "THE GOOD DAUGHTER Official Trailer (2026) Rose Byrne",
-        "source": "youtube"
-      },
-      "priorityScore": 30,
-      "priorityBreakdown": {
-        "section": 14,
-        "pedigree": 6,
-        "buzz": 0,
-        "readiness": 10
-      },
-      "priorityRank": 115
-    },
-    {
-      "id": "6b12d931cb1e9f43ef1a44dd",
-      "name": "I Love LA Season 2",
-      "url": "https://festival.sundance.org/program/film/6b12d931cb1e9f43ef1a44dd",
-      "sections": [
-        "Episodic"
-      ],
-      "category": "episodic",
-      "formats": [
-        "Film",
-        "Series"
-      ],
-      "genres": [
-        "Fiction"
-      ],
-      "interests": [
-        "Women-Centered Stories"
-      ],
-      "accessibility": [
-        "Closed Caption"
-      ],
-      "runtime": 90,
-      "country": "United States",
-      "language": "English",
-      "year": "2026",
-      "availableOnline": false,
-      "creatorRole": "Creator",
-      "directors": [
-        {
-          "name": "Rachel Sennott",
-          "previousWorks": []
-        }
-      ],
-      "cast": [
-        "Rachel Sennott",
-        "Odessa A’zion",
-        "Jordan Firstman",
-        "True Whitaker",
-        "Josh Hutcherson"
-      ],
-      "additionalCast": [],
-      "shortDescription": "An ambitious friend group navigates life and love in Los Angeles.",
-      "fullDescription": "An ambitious friend group navigates life and love in Los Angeles.\n\nRachel Sennott’s bold and energetic ode to LA returns for season two. We are excited to premiere the first three episodes at this year’s Festival, followed by an extended Q&A with the cast and crew.",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/890ukb8o2I_Love_LA_(Season_2)_still_1.jpg",
-      "trailer": {
-        "url": "https://www.youtube.com/watch?v=yDWNgs6EeZg",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/yDWNgs6EeZg?rel=0",
-        "provider": "youtube",
-        "title": "I Love LA Season 2 (2027) –Official Trailer | Rachel Sennott | HBO Comedy Series",
-        "source": "youtube"
-      },
-      "priorityScore": 30,
-      "priorityBreakdown": {
-        "section": 14,
-        "pedigree": 6,
-        "buzz": 0,
-        "readiness": 10
-      },
-      "priorityRank": 116
-    },
-    {
       "id": "6b12d931f4a07efd12036c48",
       "name": "Calvin Klein: Inside Out",
       "url": "https://festival.sundance.org/program/film/6b12d931f4a07efd12036c48",
@@ -7174,7 +7027,7 @@
         "buzz": 0,
         "readiness": 3
       },
-      "priorityRank": 117
+      "priorityRank": 114
     },
     {
       "id": "6b12d931a6c9ff68f74adbd6",
@@ -7237,7 +7090,7 @@
         "buzz": 0,
         "readiness": 3
       },
-      "priorityRank": 118
+      "priorityRank": 115
     },
     {
       "id": "6b12d93126845e17e5545d3a",
@@ -7286,6 +7139,159 @@
       "shortDescription": "Leaving the comedy club stage behind, Ivy Wolk transforms her one-woman show across a series of charged locations, exploring sexuality, mental health, and the ways women’s suffering is consumed, aestheticized, and eroticized.",
       "fullDescription": "Leaving the comedy club stage behind, Ivy Wolk transforms her one-woman show across a series of charged locations, exploring sexuality, mental health, and the ways women’s suffering is consumed, aestheticized, and eroticized.",
       "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/ag0134b4aAge_of_Consent-Still_3.jpg",
+      "trailer": null,
+      "priorityScore": 23,
+      "priorityBreakdown": {
+        "section": 14,
+        "pedigree": 6,
+        "buzz": 0,
+        "readiness": 3
+      },
+      "priorityRank": 116
+    },
+    {
+      "id": "6b12d931e45747483b198238",
+      "name": "bags",
+      "url": "https://festival.sundance.org/program/film/6b12d931e45747483b198238",
+      "sections": [
+        "Episodic"
+      ],
+      "category": "episodic",
+      "formats": [
+        "Film",
+        "Series",
+        "Shorts"
+      ],
+      "genres": [],
+      "interests": [],
+      "accessibility": [
+        "Closed Caption"
+      ],
+      "runtime": 25,
+      "country": "United States",
+      "language": "English",
+      "year": "2026",
+      "availableOnline": true,
+      "creatorRole": "Director",
+      "directors": [
+        {
+          "name": "Juan Pablo Rivera Garza",
+          "previousWorks": []
+        }
+      ],
+      "cast": [
+        "Charlie Besso",
+        "Fernando Casablancas",
+        "Ludwig Hurtado",
+        "Sean Ford"
+      ],
+      "additionalCast": [],
+      "shortDescription": "Dumped by his now-famous ex and at risk of being dropped by his acting agency, Henry is in his flop era. Amid humiliating sponcon, house parties, and awkward hookups, Henry and his besties navigate the chaos of being young, queer creatives.",
+      "fullDescription": "Dumped by his now-famous ex and at risk of being dropped by his acting agency, Henry is in his flop era. Amid humiliating sponcon, house parties, and awkward hookups, Henry and his besties navigate the chaos of being young, queer creatives.\n\nThis film contains strobe effects.",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/pw2ez68lpbags_still_3.jpg",
+      "trailer": null,
+      "priorityScore": 23,
+      "priorityBreakdown": {
+        "section": 14,
+        "pedigree": 6,
+        "buzz": 0,
+        "readiness": 3
+      },
+      "priorityRank": 117
+    },
+    {
+      "id": "6b12d931a25aab244851f648",
+      "name": "Good Daughter",
+      "url": "https://festival.sundance.org/program/film/6b12d931a25aab244851f648",
+      "sections": [
+        "Episodic"
+      ],
+      "category": "episodic",
+      "formats": [
+        "Film",
+        "Series"
+      ],
+      "genres": [],
+      "interests": [],
+      "accessibility": [
+        "Closed Caption"
+      ],
+      "runtime": 20,
+      "country": "United States",
+      "language": "English",
+      "year": "2026",
+      "availableOnline": true,
+      "creatorRole": "Director",
+      "directors": [
+        {
+          "name": "Vanessa Leigh",
+          "previousWorks": []
+        }
+      ],
+      "cast": [
+        "Addie Weyrich",
+        "Bradley Fisher",
+        "Alexandra Fragoso",
+        "Rebecca Wolf"
+      ],
+      "additionalCast": [],
+      "shortDescription": "Quinn, a 30-year-old queer woman, juggles romance, stalled ambition, and the challenges of late-stage caregiving for her father with Parkinson’s disease.",
+      "fullDescription": "Quinn, a 30-year-old queer woman, juggles romance, stalled ambition, and the challenges of late-stage caregiving for her father with Parkinson’s disease.",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/4wc2eeizfGood_Daughter-Still_3.jpg",
+      "trailer": null,
+      "priorityScore": 23,
+      "priorityBreakdown": {
+        "section": 14,
+        "pedigree": 6,
+        "buzz": 0,
+        "readiness": 3
+      },
+      "priorityRank": 118
+    },
+    {
+      "id": "6b12d931cb1e9f43ef1a44dd",
+      "name": "I Love LA Season 2",
+      "url": "https://festival.sundance.org/program/film/6b12d931cb1e9f43ef1a44dd",
+      "sections": [
+        "Episodic"
+      ],
+      "category": "episodic",
+      "formats": [
+        "Film",
+        "Series"
+      ],
+      "genres": [
+        "Fiction"
+      ],
+      "interests": [
+        "Women-Centered Stories"
+      ],
+      "accessibility": [
+        "Closed Caption"
+      ],
+      "runtime": 90,
+      "country": "United States",
+      "language": "English",
+      "year": "2026",
+      "availableOnline": false,
+      "creatorRole": "Creator",
+      "directors": [
+        {
+          "name": "Rachel Sennott",
+          "previousWorks": []
+        }
+      ],
+      "cast": [
+        "Rachel Sennott",
+        "Odessa A’zion",
+        "Jordan Firstman",
+        "True Whitaker",
+        "Josh Hutcherson"
+      ],
+      "additionalCast": [],
+      "shortDescription": "An ambitious friend group navigates life and love in Los Angeles.",
+      "fullDescription": "An ambitious friend group navigates life and love in Los Angeles.\n\nRachel Sennott’s bold and energetic ode to LA returns for season two. We are excited to premiere the first three episodes at this year’s Festival, followed by an extended Q&A with the cast and crew.",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/890ukb8o2I_Love_LA_(Season_2)_still_1.jpg",
       "trailer": null,
       "priorityScore": 23,
       "priorityBreakdown": {

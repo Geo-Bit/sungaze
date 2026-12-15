@@ -4,6 +4,7 @@ import os from "node:os";
 import path from "node:path";
 import type { NormalizedFilm } from "../scripts/lib/types.ts";
 import {
+  isDescriptionCorroborated,
   parseYoutubeInitialData,
   scoreYoutubeCandidate,
 } from "../scripts/lib/youtube.ts";
@@ -40,12 +41,22 @@ const sampleFilm: NormalizedFilm = {
 };
 
 describe("YouTube trailer scoring & parsing", () => {
-  it("scores genuine Sundance film trailers high and rejects spam/reactions/unrelated movies", () => {
-    const good = scoreYoutubeCandidate(
+  it("accepts official studio trailers (e.g. A24) and rejects spam channels, reactions, old uploads, and wrong movies", () => {
+    const officialA24 = scoreYoutubeCandidate(
       {
-        videoId: "dQw4w9WgXcQ",
-        title: "Dennis — Official Trailer | Sundance 2027 | Emily Mortimer",
-        channel: "Indie Film Trailers",
+        videoId: "h5yNXyg_wU4",
+        title: "The Land of Nod | Official Teaser HD | A24",
+        channel: "A24",
+        publishedTime: "2 weeks ago",
+      },
+      { ...sampleFilm, name: "The Land of Nod", creatorNames: ["Kyle Edward Ball"] },
+    );
+    const spamFarm = scoreYoutubeCandidate(
+      {
+        videoId: "RF1glRJ3ZmA",
+        title: "Dennis Trailer 2027 | Yura Borisov | Emily Mortimer | Sundance Film Festival | Jan 21-31",
+        channel: "CircleX Creations",
+        publishedTime: "2 days ago",
       },
       sampleFilm,
     );
@@ -53,7 +64,8 @@ describe("YouTube trailer scoring & parsing", () => {
       {
         videoId: "xxxxxxxxxxx",
         title: "Dennis Trailer Reaction & Review Explained Sundance 2027",
-        channel: "Movie Reacts",
+        channel: "IGN",
+        publishedTime: "1 week ago",
       },
       sampleFilm,
     );
@@ -61,33 +73,119 @@ describe("YouTube trailer scoring & parsing", () => {
       {
         videoId: "yyyyyyyyyyy",
         title: "Dennis the Menace (1993) Official Trailer",
-        channel: "Classic Trailers",
+        channel: "Rotten Tomatoes Classic Trailers",
+        publishedTime: "6 years ago",
       },
       sampleFilm,
     );
-    const clickbait = scoreYoutubeCandidate(
+    const oldSameTitle = scoreYoutubeCandidate(
       {
         videoId: "zzzzzzzzzzz",
-        title: "Dennis (2027) First Look | Emily Mortimer | Release Date | CastAndCrew",
-        channel: "AI Trailers Hub",
+        title: "The Land of Nod | Official Trailer",
+        channel: "Rotten Tomatoes Trailers",
+        publishedTime: "5 years ago",
       },
-      sampleFilm,
+      { ...sampleFilm, name: "The Land of Nod", creatorNames: ["Kyle Edward Ball"] },
+    );
+    const legacyFilm = scoreYoutubeCandidate(
+      {
+        videoId: "4CV41hoyS8A",
+        title: "Memento (2000) Official Trailer",
+        channel: "Rotten Tomatoes Classic Trailers",
+        publishedTime: "8 years ago",
+      },
+      {
+        ...sampleFilm,
+        name: "Memento",
+        sections: ["Legacy"],
+        year: "2000",
+        creatorNames: ["Christopher Nolan"],
+      },
+    );
+    const accentedLegacy = scoreYoutubeCandidate(
+      {
+        videoId: "a1b2c3d4e5f",
+        title: "Y Tu Mama Tambien Official Trailer #1 - Gael Garcia Bernal Movie (2001) HD",
+        channel: "Rotten Tomatoes Classic Trailers",
+        publishedTime: "14y ago",
+      },
+      {
+        ...sampleFilm,
+        name: "Y tu mamá también",
+        sections: ["Legacy"],
+        year: "2001",
+        creatorNames: ["Alfonso Cuarón"],
+      },
+    );
+    const shortOldUpload = scoreYoutubeCandidate(
+      {
+        videoId: "f5e4d3c2b1a",
+        title: "The Land of Nod | Official Trailer",
+        channel: "A24",
+        publishedTime: "4y ago",
+      },
+      { ...sampleFilm, name: "The Land of Nod", creatorNames: ["Kyle Edward Ball"] },
+    );
+    const wrongTwoWordShow = scoreYoutubeCandidate(
+      {
+        videoId: "WIL0enG7vt4",
+        title: "THE GOOD DAUGHTER Official Trailer (2026) Rose Byrne",
+        channel: "KinoCheck.com",
+        publishedTime: "1mo ago",
+      },
+      {
+        ...sampleFilm,
+        name: "Good Daughter",
+        sections: ["Episodic"],
+        creatorNames: ["Vanessa Leigh"],
+        cast: ["Addie Weyrich"],
+      },
     );
 
-    expect(good).toBeGreaterThanOrEqual(70);
-    expect(reaction).toBeLessThan(70);
-    expect(wrongMovie).toBeLessThan(70);
-    expect(clickbait).toBe(0);
+    expect(officialA24).toBeGreaterThanOrEqual(70);
+    expect(spamFarm).toBe(0);
+    expect(reaction).toBe(0);
+    expect(wrongMovie).toBe(0);
+    expect(oldSameTitle).toBe(0);
+    expect(legacyFilm).toBeGreaterThanOrEqual(70);
+    expect(accentedLegacy).toBeGreaterThanOrEqual(70);
+    expect(shortOldUpload).toBe(0);
+    expect(wrongTwoWordShow).toBe(0);
+
+    expect(
+      isDescriptionCorroborated(
+        "From writer/director Kyle Edward Ball, THE LAND OF NOD – Coming Soon.",
+        "The Land of Nod | Official Teaser HD | A24",
+        "A24",
+        { ...sampleFilm, name: "The Land of Nod", creatorNames: ["Kyle Edward Ball"] },
+      ),
+    ).toBe(true);
+
+    expect(
+      isDescriptionCorroborated(
+        "Sisters Charlotte (Meghann Fahy) and Samantha (Rose Byrne) Quinn...",
+        "The Good Daughter | Official Trailer | Peacock Original",
+        "Peacock",
+        {
+          ...sampleFilm,
+          name: "Good Daughter",
+          sections: ["Episodic"],
+          creatorNames: ["Vanessa Leigh"],
+          cast: ["Addie Weyrich"],
+        },
+      ),
+    ).toBe(false);
   });
 
-  it("extracts videoRenderer items from ytInitialData HTML", () => {
-    const html = `<html><script>var ytInitialData = {"contents":{"twoColumnSearchResultsRenderer":{"primaryContents":{"sectionListRenderer":{"contents":[{"itemSectionRenderer":{"contents":[{"videoRenderer":{"videoId":"abc123XYZ89","title":{"runs":[{"text":"Dennis Official Teaser Sundance 2027"}]},"ownerText":{"runs":[{"text":"Sundance Institute"}]}}}]}}]}}}}};</script></html>`;
+  it("extracts videoRenderer items including publishedTime from ytInitialData HTML", () => {
+    const html = `<html><script>var ytInitialData = {"contents":{"twoColumnSearchResultsRenderer":{"primaryContents":{"sectionListRenderer":{"contents":[{"itemSectionRenderer":{"contents":[{"videoRenderer":{"videoId":"abc123XYZ89","title":{"runs":[{"text":"Dennis Official Teaser Sundance 2027"}]},"ownerText":{"runs":[{"text":"Sundance Institute"}]},"publishedTimeText":{"simpleText":"3 days ago"}}}]}}]}}}}};</script></html>`;
     const parsed = parseYoutubeInitialData(html);
     expect(parsed).toEqual([
       {
         videoId: "abc123XYZ89",
         title: "Dennis Official Teaser Sundance 2027",
         channel: "Sundance Institute",
+        publishedTime: "3 days ago",
       },
     ]);
   });
