@@ -144,7 +144,18 @@ export const ScreeningStage: React.FC<ScreeningStageProps> = ({
               {genre}
             </span>
           ))}
-          {film.hasMatinee && <span className="pill pill-online">Matinee</span>}
+          {film.hasMatinee && (
+            <span
+              className="pill pill-online"
+              title={
+                film.screenings?.length
+                  ? `Matinee Pass eligible (Jan 25–29, before 5 PM MT):\n${film.screenings.join("\n")}`
+                  : "Matinee Pass eligible (Jan 25–29, before 5 PM MT)"
+              }
+            >
+              Matinee
+            </span>
+          )}
           {film.availableOnline && (
             <span className="pill pill-online">Online</span>
           )}

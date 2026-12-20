@@ -14,6 +14,15 @@ import {
   looksLikePerformer,
 } from "../scripts/lib/cast.ts";
 import {
+  isBoulderMatineeScreening,
+  mergeEventiveData,
+} from "../scripts/lib/sundance.ts";
+import {
+  extractVimeoSearchResults,
+  searchVimeoTrailer,
+  verifyVimeoOembed,
+} from "../scripts/lib/vimeo.ts";
+import {
   fetchTmdbDirectorWorks,
   fetchTmdbFilmEnrichment,
 } from "../scripts/lib/tmdb.ts";
@@ -182,6 +191,59 @@ describe("YouTube trailer scoring & parsing", () => {
         },
       ),
     ).toBe(false);
+
+    // Date Announcement on Tier 1 HBO collab channel
+    const hboDateAnnouncement = scoreYoutubeCandidate(
+      {
+        videoId: "FSZTwNJbAI8",
+        title: "I Love LA Season 2 | Date Announcement | HBO Max",
+        channel: "HBO Max and HBO",
+        publishedTime: "2 weeks ago",
+      },
+      {
+        ...sampleFilm,
+        name: "I Love LA Season 2",
+        sections: ["Episodic"],
+        category: "episodic",
+        creatorNames: ["Rachel Sennott"],
+      },
+    );
+    expect(hboDateAnnouncement).toBeGreaterThanOrEqual(70);
+
+    // International festival & distributor channels
+    const rigaTeaser = scoreYoutubeCandidate(
+      {
+        videoId: "H82AsHiccQY",
+        title: "WOMAN UNKNOWN Teaser | RIGA IFF 2026",
+        channel: "RIGA IFF",
+        publishedTime: "3 months ago",
+      },
+      {
+        ...sampleFilm,
+        name: "Woman Unknown",
+        sections: ["Spotlight"],
+        creatorNames: ["May el-Toukhy"],
+      },
+    );
+    expect(rigaTeaser).toBeGreaterThanOrEqual(70);
+
+    // Legacy film with +1 theatrical release year (2001 Sundance vs 2002 Sony theatrical)
+    const dogtownSony = scoreYoutubeCandidate(
+      {
+        videoId: "0yrEHjl1vFo",
+        title: "DOGTOWN AND Z-BOYS [2002] - Official Trailer",
+        channel: "Sony Pics at Home",
+        publishedTime: "4 years ago",
+      },
+      {
+        ...sampleFilm,
+        name: "Dogtown and Z-Boys",
+        sections: ["Legacy"],
+        year: "2001",
+        creatorNames: ["Stacy Peralta"],
+      },
+    );
+    expect(dogtownSony).toBeGreaterThanOrEqual(70);
   });
 
   it("extracts videoRenderer items including publishedTime from ytInitialData HTML", () => {
@@ -294,6 +356,147 @@ describe("YouTube trailer scoring & parsing", () => {
       knownFor: "Bridesmaids",
     });
     expect(profiles["random town"]).toBeUndefined();
+  });
+
+  it("extracts and strictly verifies Vimeo teasers and backs off on rate limits", async () => {
+    const html = `<a href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fvimeo.com%2F1249250459">Woman Unknown Teaser</a> Directed by May el-Toukhy`;
+    const parsed = extractVimeoSearchResults(html);
+    expect(parsed[0]?.id).toBe("1249250459");
+
+    const womanFilm = {
+      ...sampleFilm,
+      name: "Woman Unknown",
+      sections: ["Spotlight"],
+      creatorNames: ["May el-Toukhy"],
+    };
+
+    expect(
+      verifyVimeoOembed(
+        {
+          title: "Woman Unknown Teaser",
+          author_name: "Mystic Collective",
+          duration: 62,
+          upload_date: "2026-11-23 03:30:21",
+          description: "Directed by May el-Toukhy",
+        },
+        "",
+        womanFilm,
+      ),
+    ).toBe(true);
+
+    // Rejects overly long non-trailer uploads
+    expect(
+      verifyVimeoOembed(
+        {
+          title: "Woman Unknown Teaser",
+          author_name: "Mystic Collective",
+          duration: 5400,
+          upload_date: "2026-11-23 03:30:21",
+          description: "May el-Toukhy",
+        },
+        "",
+        womanFilm,
+      ),
+    ).toBe(false);
+
+    // Circuit-breaker sets ctx.rateLimited on HTTP 202
+    const ctx = { rateLimited: false };
+    const limitedFetch: typeof fetch = async () =>
+      new Response("challenge", { status: 202 });
+    const res = await searchVimeoTrailer(womanFilm, limitedFetch, ctx);
+    expect(res).toBeNull();
+    expect(ctx.rateLimited).toBe(true);
+  });
+
+  it("identifies Sundance 2027 Boulder Matinee Pass screenings (Jan 25-29 before 5 PM MT) and ignores press/online/evening slots", () => {
+    // Mon Jan 25, 2027 1:00 PM MST = 20:00Z -> Matinee!
+    expect(isBoulderMatineeScreening("2027-01-25T20:00:00.000Z")).toBe(true);
+    // Thu Jan 21, 2027 1:00 PM MST = 20:00Z -> Outside Jan 25-29 Matinee Pass window
+    expect(isBoulderMatineeScreening("2027-01-21T20:00:00.000Z")).toBe(false);
+    // Mon Jan 25, 2027 6:00 PM MST = Jan 26 01:00Z -> Evening (after 5 PM MT)
+    expect(isBoulderMatineeScreening("2027-01-26T01:00:00.000Z")).toBe(false);
+
+    const { films, updatedAny } = mergeEventiveData(
+      [
+        {
+          id: "f1",
+          name: "Test Feature",
+          url: "",
+          sections: ["Premieres"],
+          formats: ["Film", "Feature"],
+          genres: [],
+          interests: [],
+          accessibility: [],
+          runtime: 100,
+          country: "US",
+          language: "English",
+          year: "2027",
+          director: "Dir",
+          cast: "",
+          additionalCast: "",
+          credits: {},
+          shortDescription: "Desc",
+          description: "Desc",
+          stillImage: "https://example.com/a.jpg",
+          trailerUrl: "",
+        },
+        {
+          id: "f2",
+          name: "Evening Only",
+          url: "",
+          sections: ["Midnight"],
+          formats: ["Film", "Feature"],
+          genres: [],
+          interests: [],
+          accessibility: [],
+          runtime: 95,
+          country: "US",
+          language: "English",
+          year: "2027",
+          director: "Dir 2",
+          cast: "",
+          additionalCast: "",
+          credits: {},
+          shortDescription: "Desc",
+          description: "Desc",
+          stillImage: "https://example.com/b.jpg",
+          trailerUrl: "",
+        },
+      ],
+      [
+        { id: "f1", trailer_url: "https://vimeo.com/987654321" },
+        { id: "f2", trailer_url: "" },
+      ],
+      [
+        {
+          start_time: "2027-01-26T19:30:00.000Z", // Tue Jan 26 12:30 PM MT -> Matinee!
+          is_virtual: false,
+          venue: { name: "Boulder Theater" },
+          tags: [{ name: "[S] Screening" }],
+          films: [{ id: "f1" }],
+        },
+        {
+          start_time: "2027-01-26T19:30:00.000Z", // Press & Industry -> excluded
+          is_virtual: false,
+          venue: { name: "Casey" },
+          tags: [{ name: "[S] Press & Industry Screening" }],
+          films: [{ id: "f2" }],
+        },
+        {
+          start_time: "2027-01-27T02:00:00.000Z", // Tue Jan 26 7:00 PM MT -> Evening only
+          is_virtual: false,
+          venue: { name: "Boulder Theater" },
+          tags: [{ name: "[S] Screening" }],
+          films: [{ id: "f2" }],
+        },
+      ],
+    );
+
+    expect(updatedAny).toBe(true);
+    expect(films[0].trailerUrl).toBe("https://vimeo.com/987654321");
+    expect(films[0].hasMatinee).toBe(true);
+    expect(films[0].screenings?.[0]).toContain("Boulder Theater");
+    expect(films[1].hasMatinee).toBe(false);
   });
 });
 

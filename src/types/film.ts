@@ -18,7 +18,7 @@ export interface TrailerInfo {
   embedUrl: string;
   provider: "youtube" | "vimeo" | "direct";
   title?: string;
-  source: "sundance" | "tmdb" | "youtube";
+  source: "sundance" | "tmdb" | "youtube" | "vimeo";
 }
 
 export interface DirectorVibeTrailer {

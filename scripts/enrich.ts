@@ -21,6 +21,7 @@ import {
 } from "./lib/tmdb.ts";
 import type { EnrichmentCache, NormalizedFilm } from "./lib/types.ts";
 import { fetchWikidataDirectorWorks } from "./lib/wikidata.ts";
+import { searchVimeoTrailer, type VimeoSearchContext } from "./lib/vimeo.ts";
 import {
   searchDirectorWorkTrailer,
   searchMeetTheArtist,
@@ -211,6 +212,7 @@ export async function enrichProgram(
 
   // 3. Resolve trailers, Meet the Artist 2027 videos, Director's Vibe trailers & extra stills
   const workTrailersCache = cache.workTrailers ?? (cache.workTrailers = {});
+  const vimeoCtx: VimeoSearchContext = { rateLimited: false };
 
   const resolveFilm = async (
     film: NormalizedFilm,
@@ -236,7 +238,7 @@ export async function enrichProgram(
         if (tmdbFilm.popularity > 0) {
           tmdbPopularity = tmdbFilm.popularity;
         }
-        if (tmdbFilm.trailer && (!trailer || trailer.source === "youtube")) {
+        if (tmdbFilm.trailer && (!trailer || trailer.source === "youtube" || trailer.source === "vimeo")) {
           trailer = tmdbFilm.trailer;
         }
         if (tmdbFilm.extraStills.length > 0) {
@@ -244,15 +246,20 @@ export async function enrichProgram(
         }
       }
 
-      const shouldSearchYoutube =
+      const shouldSearchTrailer =
         !trailer &&
         (!cachedFilm?.trailerCheckedAt ||
           !isFresh(cachedFilm.trailerCheckedAt, TRAILER_RECHECK_MS));
 
-      if (shouldSearchYoutube) {
+      if (shouldSearchTrailer) {
         const ytTrailer = await searchYoutubeTrailer(film, fetchImpl);
         if (ytTrailer) {
           trailer = ytTrailer;
+        } else if (!vimeoCtx.rateLimited) {
+          const vimeoTrailer = await searchVimeoTrailer(film, fetchImpl, vimeoCtx);
+          if (vimeoTrailer) {
+            trailer = vimeoTrailer;
+          }
         }
       }
 
@@ -411,8 +418,37 @@ export async function enrichProgram(
     f.directors.some((d) => d.previousWorks.length > 0),
   ).length;
 
+  // Preserve generatedAt if the catalog payload itself is unchanged so quiet nights don't trigger no-op redeploys
+  let effectiveGeneratedAt = nowIso;
+  try {
+    if (fs.existsSync(outputPath)) {
+      const prev = JSON.parse(
+        fs.readFileSync(outputPath, "utf8"),
+      ) as Partial<EnrichedProgram>;
+      if (
+        prev.generatedAt &&
+        JSON.stringify(prev.films) === JSON.stringify(rankedFilms) &&
+        JSON.stringify(prev.sourceStats) ===
+          JSON.stringify({
+            rawCount: rawFilms.length,
+            filteredCount: rankedFilms.length,
+            withTrailer,
+            withDirectorVibe,
+            withMeetTheArtist,
+            withCastPortraits,
+            withDirectorHistory,
+            tmdbEnabled: Boolean(tmdbApiKey),
+          })
+      ) {
+        effectiveGeneratedAt = prev.generatedAt;
+      }
+    }
+  } catch {
+    // Ignore parse error and use fresh timestamp
+  }
+
   const program: EnrichedProgram = {
-    generatedAt: nowIso,
+    generatedAt: effectiveGeneratedAt,
     festival: "Sundance 2027",
     sourceStats: {
       rawCount: rawFilms.length,
@@ -434,8 +470,9 @@ export async function enrichProgram(
   fs.writeFileSync(outputPath, `${JSON.stringify(program, null, 2)}\n`, "utf8");
 
   if (!skipNetwork) {
+    const withMatinee = rankedFilms.filter((f) => f.hasMatinee).length;
     console.log(
-      `[sungaze:enrich] ${rankedFilms.length} films ranked (${withTrailer} trailers, ${withDirectorVibe} director vibe clips, ${withMeetTheArtist} Meet the Artist, ${withCastPortraits} w/ cast portraits, ${withDirectorHistory} w/ director credits, liveSundance=${refreshedLive}, tmdb=${Boolean(tmdbApiKey)})`,
+      `[sungaze:enrich] ${rankedFilms.length} films ranked (${withTrailer} trailers, ${withDirectorVibe} director vibe clips, ${withMeetTheArtist} Meet the Artist, ${withCastPortraits} w/ cast portraits, ${withMatinee} matinee-eligible, liveSundance=${refreshedLive}, tmdb=${Boolean(tmdbApiKey)})`,
     );
   }
 

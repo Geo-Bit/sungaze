@@ -18,7 +18,7 @@ const BANNED_TITLE_RE =
   /\b(reaction|review|explained|breakdown|full movie|soundtrack|ost|podcast|interview|red carpet|press conference|recap|parody|gameplay|lyrics|karaoke|audition|unboxing|release\s+date|cast\s*and\s*crew|cast\s*&\s*crew|castandcrew|concept\s+trailer|fan\s+trailer|fan\s+made|everything\s+we\s+know|ending\s+explained|trailer\s+drops)\b/i;
 
 const TRAILER_KEYWORD_RE =
-  /\b(official\s+trailer|official\s+teaser|teaser\s+trailer|trailer|teaser|first\s+look|official\s+clip)\b/i;
+  /\b(official\s+trailer|official\s+teaser|teaser\s+trailer|trailer|teaser|first\s+look|date\s+announcement|sneak\s+peek|official\s+clip|new\s+clip\s+official|clip\s+oficial|offizieller\s+(?:teaser|trailer)|tr[aá]iler(?:\s+(?:oficial|internacional))?|bande[- ]annonce)\b/i;
 
 const OLD_YEAR_RE = /\b(19\d{2}|200\d|201\d|202[0-4])\b/;
 const OLD_UPLOAD_RE = /\b([2-9]|\d{2,})\s*(?:years?|y)\s+ago\b/i;
@@ -47,6 +47,7 @@ const TIER1_CHANNELS = [
   "criterion collection",
   "netflix",
   "hbo",
+  "hbo max",
   "max",
   "apple tv",
   "prime video",
@@ -93,14 +94,59 @@ const TIER1_CHANNELS = [
   "magnet releasing",
   "samuel goldwyn films",
   "gravitas ventures",
+  // International distributors, sales agents & public broadcasters
+  "filmcoopi",
+  "karma films",
+  "pathe",
+  "mk2",
+  "wild bunch",
+  "charades",
+  "the match factory",
+  "match factory",
+  "memento international",
+  "memento distribution",
+  "film movement",
+  "trustnordisk",
+  "nordisk film",
+  "sf studios",
+  "goodfellas",
+  "beta cinema",
+  "madman",
+  "transmission films",
+  "mongrel media",
+  "elevation pictures",
+  "cohen media",
+  "hanway films",
+  "bankside films",
+  "arte",
+  "channel 4",
+  "itvx",
+  "cbc",
+  "nfb",
+  "screen australia",
+  // Major international film festivals
   "tiff",
   "tribeca",
   "sxsw",
   "festival de cannes",
   "berlinale",
+  "riga iff",
+  "la biennale di venezia",
+  "venice film festival",
+  "locarno film festival",
+  "iffr",
+  "rotterdam film festival",
+  "idfa",
+  "cph dox",
+  "karlovy vary",
+  "san sebastian",
+  "hot docs",
+  "film at lincoln center",
+  "nyff",
+  "telluride",
 ];
 
-// Established official trailer aggregators & major entertainment outlets
+// Established official trailer aggregators & major festival press outlets
 const TIER2_CHANNELS = [
   "rotten tomatoes trailers",
   "rotten tomatoes tv",
@@ -125,9 +171,18 @@ const TIER2_CHANNELS = [
   "variety",
   "deadline hollywood",
   "vanity fair",
+  "entertainment tonight",
   "letterboxd",
   "firstshowing",
   "comingsoon",
+  "the upcoming",
+  "redazione venezianews",
+  "movieclips",
+  "fandango",
+  "screen international",
+  "cineuropa",
+  "festival scope",
+  "allocine",
 ];
 
 function stripAccents(value: string): string {
@@ -158,7 +213,10 @@ export function getTrustedChannelTier(channel: string | undefined): 0 | 1 | 2 {
   return 0;
 }
 
-function hasExactFilmTitleBoundary(rawVideoTitle: string, filmName: string): boolean {
+export function hasExactFilmTitleBoundary(
+  rawVideoTitle: string,
+  filmName: string,
+): boolean {
   const filmNorm = normalizeWords(filmName);
   const videoAscii = stripAccents(rawVideoTitle);
   const videoNorm = normalizeWords(videoAscii);
@@ -186,7 +244,7 @@ function hasExactFilmTitleBoundary(rawVideoTitle: string, filmName: string): boo
 
   if (/^[|–—:(\[\-/]/.test(trailing)) return true;
   if (
-    /^(official|teaser|trailer|first\s+look|clip|hd|4k|202[567]|19\d{2}|20[01]\d|us\b|uk\b|new\b|final\b|red\s+band|main\b|sundance\b|movie\b|film\b|series\b|season\b)/i.test(
+    /^(official|offizieller|teaser|trailer|first\s+look|date\s+announcement|sneak\s+peek|new\s+clip|clip|bande|hd|4k|202[567]|19\d{2}|20[01]\d|us\b|uk\b|new\b|final\b|red\s+band|main\b|sundance\b|movie\b|film\b|series\b|season\b|by\b)/i.test(
       trailing,
     )
   ) {
@@ -213,8 +271,13 @@ export function isDescriptionCorroborated(
   if (/\bsundance\b/.test(combined)) return true;
 
   const isLegacy = film.sections.some((s) => s.toLowerCase() === "legacy");
-  if (isLegacy && film.year && /^\d{4}$/.test(film.year) && combined.includes(film.year)) {
-    return true;
+  const legacyYearNum =
+    isLegacy && film.year && /^\d{4}$/.test(film.year) ? Number(film.year) : 0;
+  if (legacyYearNum > 0) {
+    const yearMatches = combined.match(/\b(19\d{2}|20\d{2})\b/g) ?? [];
+    if (yearMatches.some((y) => Math.abs(Number(y) - legacyYearNum) <= 1)) {
+      return true;
+    }
   }
 
   const nameTokens = [
@@ -260,12 +323,15 @@ export function scoreYoutubeCandidate(
       return 0;
     }
   } else if (film.year && /^\d{4}$/.test(film.year)) {
+    // Allow ±1 year for Legacy films (Sundance premiere year vs theatrical release year, e.g. 2001 vs 2002)
+    const targetYear = Number(film.year);
     const yearMatches = rawTitle.match(/\b(19\d{2}|20\d{2})\b/g);
     if (
       yearMatches &&
-      !yearMatches.includes(film.year) &&
-      !yearMatches.includes("2026") &&
-      !yearMatches.includes("2027")
+      !yearMatches.some(
+        (y) =>
+          Math.abs(Number(y) - targetYear) <= 1 || y === "2026" || y === "2027",
+      )
     ) {
       return 0;
     }
@@ -280,16 +346,20 @@ export function scoreYoutubeCandidate(
   let score = 40;
   score += channelTier === 1 ? 35 : 25;
 
-  if (/\bofficial\s+(trailer|teaser)\b/i.test(rawTitle)) {
+  if (/\b(official\s+(trailer|teaser)|offizieller\s+(teaser|trailer)|tr[aá]iler\s+(oficial|internacional)|date\s+announcement)\b/i.test(rawTitle)) {
     score += 8;
   }
 
   let extraCorroboration = false;
-  if (isLegacy && film.year && /^\d{4}$/.test(film.year) && rawTitle.includes(film.year)) {
-    score += 10;
-    extraCorroboration = true;
+  if (isLegacy && film.year && /^\d{4}$/.test(film.year)) {
+    const targetYear = Number(film.year);
+    const yearMatches = rawTitle.match(/\b(19\d{2}|20\d{2})\b/g) ?? [];
+    if (yearMatches.some((y) => Math.abs(Number(y) - targetYear) <= 1)) {
+      score += 10;
+      extraCorroboration = true;
+    }
   }
-  if (/\bsundance\b/.test(combined)) {
+  if (/\b(sundance|venice|venezia|cannes|tiff|riga\s+iff|bfi\s+london|berlinale|locarno)\b/.test(combined)) {
     score += 10;
     extraCorroboration = true;
   }
@@ -528,50 +598,73 @@ export async function searchYoutubeTrailer(
 
   let candidates = await queryYoutubeCandidates(primaryQuery, fetchImpl);
 
-  // If including director name returned no videos, fall back to a clean title-only trailer query
-  if (candidates.length === 0 && directorHint && !isLegacy) {
-    candidates = await queryYoutubeCandidates(
-      `"${film.name}" official trailer OR teaser`,
-      fetchImpl,
-    );
-  }
+  const scoreAndVerify = async (
+    list: YoutubeCandidate[],
+  ): Promise<TrailerInfo | null> => {
+    const scored = list
+      .map((candidate) => ({
+        candidate,
+        score: scoreYoutubeCandidate(candidate, film),
+      }))
+      .filter((entry) => entry.score >= 70)
+      .sort((a, b) => b.score - a.score);
 
-  const scored = candidates
-    .map((candidate) => ({
-      candidate,
-      score: scoreYoutubeCandidate(candidate, film),
-    }))
-    .filter((entry) => entry.score >= 70)
-    .sort((a, b) => b.score - a.score);
-
-  // Verify top scoring candidate(s) against snippet or full YouTube video description
-  for (const { candidate } of scored.slice(0, 3)) {
-    const snippetOk = isDescriptionCorroborated(
-      candidate.snippet ?? "",
-      candidate.title,
-      candidate.channel ?? "",
-      film,
-    );
-    const fullDesc = snippetOk
-      ? ""
-      : await fetchYoutubeVideoDescription(candidate.videoId, fetchImpl);
-
-    if (
-      snippetOk ||
-      isDescriptionCorroborated(
-        fullDesc,
+    for (const { candidate } of scored.slice(0, 3)) {
+      const snippetOk = isDescriptionCorroborated(
+        candidate.snippet ?? "",
         candidate.title,
         candidate.channel ?? "",
         film,
-      )
-    ) {
-      return {
-        url: `https://www.youtube.com/watch?v=${candidate.videoId}`,
-        embedUrl: `https://www.youtube-nocookie.com/embed/${candidate.videoId}?rel=0`,
-        provider: "youtube",
-        title: candidate.title,
-        source: "youtube",
-      };
+      );
+      const fullDesc = snippetOk
+        ? ""
+        : await fetchYoutubeVideoDescription(candidate.videoId, fetchImpl);
+
+      if (
+        snippetOk ||
+        isDescriptionCorroborated(
+          fullDesc,
+          candidate.title,
+          candidate.channel ?? "",
+          film,
+        )
+      ) {
+        return {
+          url: `https://www.youtube.com/watch?v=${candidate.videoId}`,
+          embedUrl: `https://www.youtube-nocookie.com/embed/${candidate.videoId}?rel=0`,
+          provider: "youtube",
+          title: candidate.title,
+          source: "youtube",
+        };
+      }
+    }
+    return null;
+  };
+
+  const primaryHit = await scoreAndVerify(candidates);
+  if (primaryHit) return primaryHit;
+
+  // Secondary fallback without director name and including Date Announcement / festival clips
+  if (!isLegacy) {
+    const fallbackCandidates = await queryYoutubeCandidates(
+      `"${film.name}" trailer OR teaser OR "date announcement" OR clip`,
+      fetchImpl,
+    );
+    const seenIds = new Set(candidates.map((c) => c.videoId));
+    const fresh = fallbackCandidates.filter((c) => !seenIds.has(c.videoId));
+    if (fresh.length > 0) {
+      return scoreAndVerify(fresh);
+    }
+  } else if (film.year) {
+    // Legacy fallback without year (catches +1 year theatrical trailers like 2001 vs 2002)
+    const fallbackCandidates = await queryYoutubeCandidates(
+      `"${film.name}" ${directorHint} official trailer`.trim(),
+      fetchImpl,
+    );
+    const seenIds = new Set(candidates.map((c) => c.videoId));
+    const fresh = fallbackCandidates.filter((c) => !seenIds.has(c.videoId));
+    if (fresh.length > 0) {
+      return scoreAndVerify(fresh);
     }
   }
 
