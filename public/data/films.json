@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T23:26:38.428Z",
+  "generatedAt": "2026-12-20T23:33:34.720Z",
   "festival": "Sundance 2027",
   "sourceStats": {
     "rawCount": 142,
@@ -45,6 +45,40 @@
       "screenings": [
         "Wed, Jan 27, 3:30 PM · Boulder Theater",
         "Thu, Jan 28, 2:45 PM · Cinemark Century - 8"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "8:00 PM",
+          "hour": 20,
+          "venue": "Macky Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "3:30 PM",
+          "hour": 15,
+          "venue": "Boulder Theater",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "2:45 PM",
+          "hour": 14,
+          "venue": "Cinemark Century - 8",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "10:00 AM",
+          "hour": 10,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -202,6 +236,48 @@
       "screenings": [
         "Wed, Jan 27, 3:30 PM · Chautauqua Auditorium"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "3:30 PM",
+          "hour": 15,
+          "venue": "Macky Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "1:45 PM",
+          "hour": 13,
+          "venue": "Muenzinger Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "3:30 PM",
+          "hour": 15,
+          "venue": "Chautauqua Auditorium",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "8:00 PM",
+          "hour": 20,
+          "venue": "Cinemark Century - 8",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "3:30 PM",
+          "hour": 15,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -356,6 +432,48 @@
         "Tue, Jan 26, 3:45 PM · Macky Auditorium",
         "Fri, Jan 29, 12:15 PM · Cinemark Century - 9"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "3:45 PM",
+          "hour": 15,
+          "venue": "Macky Auditorium",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "6:00 PM",
+          "hour": 18,
+          "venue": "Muenzinger Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "12:15 PM",
+          "hour": 12,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "8:15 PM",
+          "hour": 20,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "10:00 AM",
+          "hour": 10,
+          "venue": "Casey",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -489,6 +607,40 @@
       "hasMatinee": true,
       "screenings": [
         "Fri, Jan 29, 12:30 PM · Boulder Theater"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "5:30 PM",
+          "hour": 17,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "9:30 PM",
+          "hour": 21,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "12:30 PM",
+          "hour": 12,
+          "venue": "Boulder Theater",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "1:00 PM",
+          "hour": 13,
+          "venue": "Cinemark Century - 8",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -626,6 +778,40 @@
         "Sat, Jan 23, 1:45 PM · Muenzinger Auditorium",
         "Sun, Jan 24, 9:00 AM · Cinemark Century - 9",
         "Fri, Jan 29, 8:00 PM · Chautauqua Auditorium"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "8:00 PM",
+          "hour": 20,
+          "venue": "Macky Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "1:45 PM",
+          "hour": 13,
+          "venue": "Muenzinger Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "9:00 AM",
+          "hour": 9,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "8:00 PM",
+          "hour": 20,
+          "venue": "Chautauqua Auditorium",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -774,6 +960,48 @@
       "screenings": [
         "Fri, Jan 29, 11:00 AM · Roe Green Theatre"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-21",
+          "dayLabel": "Thu, Jan 21",
+          "timeLabel": "4:00 PM",
+          "hour": 16,
+          "venue": "Macky Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "9:00 AM",
+          "hour": 9,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "11:00 PM",
+          "hour": 23,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "11:00 AM",
+          "hour": 11,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": true
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -908,6 +1136,48 @@
         "Wed, Jan 27, 8:30 AM · Boulder Theater",
         "Thu, Jan 28, 11:00 AM · Chautauqua Auditorium"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "4:00 PM",
+          "hour": 16,
+          "venue": "Macky Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "8:30 AM",
+          "hour": 8,
+          "venue": "BHS Theater",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "8:30 AM",
+          "hour": 8,
+          "venue": "Boulder Theater",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "11:00 AM",
+          "hour": 11,
+          "venue": "Chautauqua Auditorium",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "8:00 PM",
+          "hour": 20,
+          "venue": "Cinemark Century - 8",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -1040,6 +1310,48 @@
         "Mon, Jan 25, 1:15 PM · Cinemark Century - 13",
         "Fri, Jan 29, 9:00 AM · Cinemark Century - 9"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "7:30 PM",
+          "hour": 19,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "1:15 PM",
+          "hour": 13,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "8:00 PM",
+          "hour": 20,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "9:00 AM",
+          "hour": 9,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "11:00 AM",
+          "hour": 11,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -1168,6 +1480,48 @@
         "Wed, Jan 27, 12:15 PM · Boulder Theater",
         "Fri, Jan 29, 11:15 AM · Cinemark Century - 16"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "11:00 AM",
+          "hour": 11,
+          "venue": "Chautauqua Auditorium",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "12:15 PM",
+          "hour": 12,
+          "venue": "Boulder Theater",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "11:15 AM",
+          "hour": 11,
+          "venue": "Cinemark Century - 16",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "4:45 PM",
+          "hour": 16,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "10:00 AM",
+          "hour": 10,
+          "venue": "eTown Hall",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -1284,6 +1638,48 @@
         "Wed, Jan 27, 8:00 PM · Macky Auditorium",
         "Fri, Jan 29, 8:15 PM · Cinemark Century - 13"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "11:00 AM",
+          "hour": 11,
+          "venue": "Chautauqua Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "10:00 AM",
+          "hour": 10,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "8:00 PM",
+          "hour": 20,
+          "venue": "Macky Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "8:15 PM",
+          "hour": 20,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "9:00 AM",
+          "hour": 9,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -1389,6 +1785,48 @@
       "hasMatinee": true,
       "screenings": [
         "Thu, Jan 28, 3:30 PM · Chautauqua Auditorium"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "12:00 PM",
+          "hour": 12,
+          "venue": "Macky Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "9:00 AM",
+          "hour": 9,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "10:30 AM",
+          "hour": 10,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "3:30 PM",
+          "hour": 15,
+          "venue": "Chautauqua Auditorium",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -1513,6 +1951,48 @@
         "Tue, Jan 26, 12:00 PM · Macky Auditorium",
         "Thu, Jan 28, 3:30 PM · Cinemark Century - 12"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "3:45 PM",
+          "hour": 15,
+          "venue": "BHS Theater",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "12:00 PM",
+          "hour": 12,
+          "venue": "Macky Auditorium",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "3:30 PM",
+          "hour": 15,
+          "venue": "Cinemark Century - 12",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "4:30 PM",
+          "hour": 16,
+          "venue": "Cinemark Century - 8",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "2:30 PM",
+          "hour": 14,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -1627,6 +2107,48 @@
         "Tue, Jan 26, 9:00 PM · Cinemark Century - 10",
         "Thu, Jan 28, 9:00 PM · Roe Green Theatre"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "12:30 PM",
+          "hour": 12,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "10:00 AM",
+          "hour": 10,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -1740,6 +2262,48 @@
       "screenings": [
         "Wed, Jan 27, 2:30 PM · Casey",
         "Fri, Jan 29, 9:00 AM · Boulder Theater"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-21",
+          "dayLabel": "Thu, Jan 21",
+          "timeLabel": "1:00 PM",
+          "hour": 13,
+          "venue": "Chautauqua Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "7:30 PM",
+          "hour": 19,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "7:00 PM",
+          "hour": 19,
+          "venue": "Cinemark Century - 12",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "2:30 PM",
+          "hour": 14,
+          "venue": "Casey",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "9:00 AM",
+          "hour": 9,
+          "venue": "Boulder Theater",
+          "isMatineePass": true
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -1862,6 +2426,40 @@
         "Mon, Jan 25, 12:00 PM · Macky Auditorium",
         "Tue, Jan 26, 10:00 AM · BHS Theater",
         "Thu, Jan 28, 12:30 PM · Cinemark Century - 9"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "12:00 PM",
+          "hour": 12,
+          "venue": "Macky Auditorium",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "10:00 AM",
+          "hour": 10,
+          "venue": "BHS Theater",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "12:30 PM",
+          "hour": 12,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "10:30 AM",
+          "hour": 10,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -2007,6 +2605,48 @@
         "Wed, Jan 27, 1:30 PM · eTown Hall",
         "Fri, Jan 29, 11:00 AM · Casey"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-21",
+          "dayLabel": "Thu, Jan 21",
+          "timeLabel": "7:30 PM",
+          "hour": 19,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "9:15 PM",
+          "hour": 21,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "1:15 PM",
+          "hour": 13,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "1:30 PM",
+          "hour": 13,
+          "venue": "eTown Hall",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "11:00 AM",
+          "hour": 11,
+          "venue": "Casey",
+          "isMatineePass": true
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -2127,6 +2767,40 @@
         "Tue, Jan 26, 3:30 PM · Chautauqua Auditorium",
         "Thu, Jan 28, 2:00 PM · Cinemark Century - 10"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "3:30 PM",
+          "hour": 15,
+          "venue": "Chautauqua Auditorium",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "6:00 PM",
+          "hour": 18,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "2:00 PM",
+          "hour": 14,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "2:00 PM",
+          "hour": 14,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -2212,6 +2886,48 @@
         "Fri, Jan 22, 9:00 AM · Boulder Theater",
         "Sat, Jan 23, 2:00 PM · Cinemark Century - 10",
         "Tue, Jan 26, 9:00 PM · BHS Theater"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-21",
+          "dayLabel": "Thu, Jan 21",
+          "timeLabel": "8:00 PM",
+          "hour": 20,
+          "venue": "Macky Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "9:00 AM",
+          "hour": 9,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "2:00 PM",
+          "hour": 14,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "11:00 PM",
+          "hour": 23,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -2338,6 +3054,48 @@
         "Tue, Jan 26, 9:00 AM · Boulder Theater",
         "Fri, Jan 29, 3:00 PM · Cinemark Century - 11"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "11:00 AM",
+          "hour": 11,
+          "venue": "Chautauqua Auditorium",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "9:00 AM",
+          "hour": 9,
+          "venue": "Boulder Theater",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "8:45 PM",
+          "hour": 20,
+          "venue": "Cinemark Century - 8",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "3:00 PM",
+          "hour": 15,
+          "venue": "Cinemark Century - 11",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "12:30 PM",
+          "hour": 12,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -2430,6 +3188,48 @@
       "hasMatinee": true,
       "screenings": [
         "Wed, Jan 27, 10:30 AM · Casey"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-21",
+          "dayLabel": "Thu, Jan 21",
+          "timeLabel": "2:00 PM",
+          "hour": 14,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "7:00 PM",
+          "hour": 19,
+          "venue": "Cinemark Century - 12",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "11:00 AM",
+          "hour": 11,
+          "venue": "Cinemark Century - 16",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "10:30 AM",
+          "hour": 10,
+          "venue": "Casey",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "5:30 PM",
+          "hour": 17,
+          "venue": "Cinemark Century - 7",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -2556,6 +3356,48 @@
         "Tue, Jan 26, 12:30 PM · Cinemark Century - 9",
         "Fri, Jan 29, 12:00 PM · Macky Auditorium"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "8:00 PM",
+          "hour": 20,
+          "venue": "Chautauqua Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "12:30 PM",
+          "hour": 12,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "12:00 PM",
+          "hour": 12,
+          "venue": "Macky Auditorium",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "10:30 AM",
+          "hour": 10,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -2654,6 +3496,48 @@
         "Sun, Jan 24, 9:00 AM · Boulder Theater",
         "Wed, Jan 27, 8:00 PM · Chautauqua Auditorium",
         "Fri, Jan 29, 9:00 PM · BHS Theater"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "8:00 PM",
+          "hour": 20,
+          "venue": "Macky Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "9:00 AM",
+          "hour": 9,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "8:00 PM",
+          "hour": 20,
+          "venue": "Chautauqua Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "4:30 PM",
+          "hour": 16,
+          "venue": "Cinemark Century - 8",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -2777,6 +3661,48 @@
         "Mon, Jan 25, 4:00 PM · Cinemark Century - 9",
         "Fri, Jan 29, 9:30 AM · Cinemark Century - 8"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "8:00 PM",
+          "hour": 20,
+          "venue": "Macky Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "4:00 PM",
+          "hour": 16,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "5:30 PM",
+          "hour": 17,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "9:30 AM",
+          "hour": 9,
+          "venue": "Cinemark Century - 8",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "1:45 PM",
+          "hour": 13,
+          "venue": "Casey",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -2895,6 +3821,40 @@
       "screenings": [
         "Mon, Jan 25, 10:30 AM · Roe Green Theatre",
         "Fri, Jan 29, 3:30 PM · Chautauqua Auditorium"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "12:00 PM",
+          "hour": 12,
+          "venue": "Macky Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "10:30 AM",
+          "hour": 10,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "8:30 PM",
+          "hour": 20,
+          "venue": "Cinemark Century - 8",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "3:30 PM",
+          "hour": 15,
+          "venue": "Chautauqua Auditorium",
+          "isMatineePass": true
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -3016,6 +3976,48 @@
         "Tue, Jan 26, 9:30 AM · Gordon Gamm, The Dairy",
         "Thu, Jan 28, 9:00 AM · Cinemark Century - 9",
         "Fri, Jan 29, 10:00 AM · BHS Theater"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "8:00 PM",
+          "hour": 20,
+          "venue": "Macky Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "9:30 AM",
+          "hour": 9,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "9:00 AM",
+          "hour": 9,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "10:00 AM",
+          "hour": 10,
+          "venue": "BHS Theater",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "7:45 PM",
+          "hour": 19,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -3160,6 +4162,48 @@
       "screenings": [
         "Mon, Jan 25, 12:30 PM · Cinemark Century - 9"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "12:15 PM",
+          "hour": 12,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "9:30 PM",
+          "hour": 21,
+          "venue": "Muenzinger Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "12:30 PM",
+          "hour": 12,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "10:45 PM",
+          "hour": 22,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "6:00 PM",
+          "hour": 18,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -3282,6 +4326,40 @@
         "Wed, Jan 27, 2:00 PM · Cinemark Century - 10",
         "Fri, Jan 29, 2:00 PM · BHS Theater"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-21",
+          "dayLabel": "Thu, Jan 21",
+          "timeLabel": "4:00 PM",
+          "hour": 16,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "9:30 AM",
+          "hour": 9,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "2:00 PM",
+          "hour": 14,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "2:00 PM",
+          "hour": 14,
+          "venue": "BHS Theater",
+          "isMatineePass": true
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -3393,6 +4471,48 @@
       "screenings": [
         "Wed, Jan 27, 4:00 PM · Macky Auditorium",
         "Fri, Jan 29, 4:30 PM · Cinemark Century - 8"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "8:00 PM",
+          "hour": 20,
+          "venue": "Chautauqua Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "9:00 AM",
+          "hour": 9,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "5:30 PM",
+          "hour": 17,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "4:00 PM",
+          "hour": 16,
+          "venue": "Macky Auditorium",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "4:30 PM",
+          "hour": 16,
+          "venue": "Cinemark Century - 8",
+          "isMatineePass": true
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -3515,6 +4635,40 @@
         "Mon, Jan 25, 3:30 PM · Cinemark Century - 11",
         "Thu, Jan 28, 2:15 PM · Gordon Gamm, The Dairy"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "8:00 PM",
+          "hour": 20,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "3:30 PM",
+          "hour": 15,
+          "venue": "Cinemark Century - 11",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "2:15 PM",
+          "hour": 14,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "9:45 PM",
+          "hour": 21,
+          "venue": "Cinemark Century - 16",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -3626,6 +4780,40 @@
       "hasMatinee": true,
       "screenings": [
         "Fri, Jan 29, 4:00 PM · Cinemark Century - 9"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "11:00 AM",
+          "hour": 11,
+          "venue": "Chautauqua Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "8:15 PM",
+          "hour": 20,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "9:30 PM",
+          "hour": 21,
+          "venue": "Muenzinger Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "4:00 PM",
+          "hour": 16,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": true
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -3741,6 +4929,40 @@
         "Mon, Jan 25, 1:30 PM · eTown Hall",
         "Wed, Jan 27, 9:00 AM · Cinemark Century - 9",
         "Fri, Jan 29, 2:00 PM · Cinemark Century - 10"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "12:30 PM",
+          "hour": 12,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "1:30 PM",
+          "hour": 13,
+          "venue": "eTown Hall",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "9:00 AM",
+          "hour": 9,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "2:00 PM",
+          "hour": 14,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": true
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -3858,6 +5080,40 @@
         "Mon, Jan 25, 4:00 PM · Macky Auditorium",
         "Tue, Jan 26, 11:00 AM · Casey"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "4:00 PM",
+          "hour": 16,
+          "venue": "Macky Auditorium",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "11:00 AM",
+          "hour": 11,
+          "venue": "Casey",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "10:30 PM",
+          "hour": 22,
+          "venue": "Cinemark Century - 12",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "9:30 PM",
+          "hour": 21,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -3972,6 +5228,48 @@
       "screenings": [
         "Mon, Jan 25, 9:00 AM · Cinemark Century - 9",
         "Wed, Jan 27, 11:00 AM · Cinemark Century - 8"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-21",
+          "dayLabel": "Thu, Jan 21",
+          "timeLabel": "7:00 PM",
+          "hour": 19,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "9:30 AM",
+          "hour": 9,
+          "venue": "Casey",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "9:00 AM",
+          "hour": 9,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "11:00 AM",
+          "hour": 11,
+          "venue": "Cinemark Century - 8",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "11:00 PM",
+          "hour": 23,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -4099,6 +5397,48 @@
       "hasMatinee": true,
       "screenings": [
         "Fri, Jan 29, 3:45 PM · Boulder Theater"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "3:30 PM",
+          "hour": 15,
+          "venue": "Chautauqua Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "6:00 PM",
+          "hour": 18,
+          "venue": "Muenzinger Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "7:30 PM",
+          "hour": 19,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "3:45 PM",
+          "hour": 15,
+          "venue": "Boulder Theater",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "10:00 AM",
+          "hour": 10,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -4228,6 +5568,48 @@
         "Wed, Jan 27, 1:45 PM · BHS Theater",
         "Fri, Jan 29, 1:00 PM · Cinemark Century - 8"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-21",
+          "dayLabel": "Thu, Jan 21",
+          "timeLabel": "5:00 PM",
+          "hour": 17,
+          "venue": "Chautauqua Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "8:30 PM",
+          "hour": 20,
+          "venue": "eTown Hall",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "2:00 PM",
+          "hour": 14,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "1:45 PM",
+          "hour": 13,
+          "venue": "BHS Theater",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "1:00 PM",
+          "hour": 13,
+          "venue": "Cinemark Century - 8",
+          "isMatineePass": true
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -4343,6 +5725,48 @@
         "Thu, Jan 28, 10:45 AM · Cinemark Century - 8",
         "Fri, Jan 29, 1:15 PM · Cinemark Century - 6"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "4:00 PM",
+          "hour": 16,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "9:30 AM",
+          "hour": 9,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "10:45 AM",
+          "hour": 10,
+          "venue": "Cinemark Century - 8",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "1:15 PM",
+          "hour": 13,
+          "venue": "Cinemark Century - 6",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "9:30 AM",
+          "hour": 9,
+          "venue": "Cinemark Century - 8",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -4444,6 +5868,48 @@
         "Fri, Jan 29, 9:30 PM · Cinemark Century - 5",
         "Sat, Jan 30, 10:30 AM · Gordon Gamm, The Dairy"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "5:45 PM",
+          "hour": 17,
+          "venue": "Casey",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "6:15 PM",
+          "hour": 18,
+          "venue": "Cinemark Century - 16",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "9:30 PM",
+          "hour": 21,
+          "venue": "Cinemark Century - 5",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "10:30 AM",
+          "hour": 10,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "11:00 AM",
+          "hour": 11,
+          "venue": "Cinemark Century - 5",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -4537,6 +6003,48 @@
       "hasMatinee": true,
       "screenings": [
         "Thu, Jan 28, 4:15 PM · Boulder Theater"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "4:00 PM",
+          "hour": 16,
+          "venue": "Chautauqua Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "5:30 PM",
+          "hour": 17,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "10:00 PM",
+          "hour": 22,
+          "venue": "Cinemark Century - 16",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "4:15 PM",
+          "hour": 16,
+          "venue": "Boulder Theater",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "1:30 PM",
+          "hour": 13,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -4685,6 +6193,48 @@
       "screenings": [
         "Fri, Jan 29, 4:45 PM · Cinemark Century - 13"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "12:30 PM",
+          "hour": 12,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "8:30 PM",
+          "hour": 20,
+          "venue": "eTown Hall",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "9:45 PM",
+          "hour": 21,
+          "venue": "Cinemark Century - 16",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "4:45 PM",
+          "hour": 16,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "9:00 AM",
+          "hour": 9,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -4787,6 +6337,48 @@
       "screenings": [
         "Thu, Jan 28, 4:00 PM · Macky Auditorium"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-21",
+          "dayLabel": "Thu, Jan 21",
+          "timeLabel": "3:30 PM",
+          "hour": 15,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "5:30 PM",
+          "hour": 17,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "8:00 PM",
+          "hour": 20,
+          "venue": "Chautauqua Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "4:00 PM",
+          "hour": 16,
+          "venue": "Macky Auditorium",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "9:00 AM",
+          "hour": 9,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -4868,6 +6460,48 @@
       "hasMatinee": true,
       "screenings": [
         "Thu, Jan 28, 11:15 AM · Cinemark Century - 6"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "1:30 PM",
+          "hour": 13,
+          "venue": "Casey",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "7:00 PM",
+          "hour": 19,
+          "venue": "Cinemark Century - 12",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "8:30 PM",
+          "hour": 20,
+          "venue": "eTown Hall",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "11:15 AM",
+          "hour": 11,
+          "venue": "Cinemark Century - 6",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "7:00 PM",
+          "hour": 19,
+          "venue": "Cinemark Century - 12",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -4971,6 +6605,48 @@
         "Sun, Jan 24, 4:45 PM · Cinemark Century - 13",
         "Thu, Jan 28, 5:30 PM · Gordon Gamm, The Dairy"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-21",
+          "dayLabel": "Thu, Jan 21",
+          "timeLabel": "3:45 PM",
+          "hour": 15,
+          "venue": "Casey",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "4:45 PM",
+          "hour": 16,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "5:30 PM",
+          "hour": 17,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "10:00 AM",
+          "hour": 10,
+          "venue": "eTown Hall",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -5073,6 +6749,48 @@
         "Sun, Jan 24, 10:30 AM · Muenzinger Auditorium",
         "Tue, Jan 26, 9:15 PM · Roe Green Theatre",
         "Thu, Jan 28, 9:00 PM · Cinemark Century - 10"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "7:45 PM",
+          "hour": 19,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "10:30 AM",
+          "hour": 10,
+          "venue": "Muenzinger Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "9:15 PM",
+          "hour": 21,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "4:00 PM",
+          "hour": 16,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -5188,6 +6906,48 @@
         "Tue, Jan 26, 4:45 PM · Cinemark Century - 13",
         "Thu, Jan 28, 10:30 AM · Gordon Gamm, The Dairy"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "12:00 PM",
+          "hour": 12,
+          "venue": "BHS Theater",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "4:45 PM",
+          "hour": 16,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "10:30 AM",
+          "hour": 10,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "8:30 PM",
+          "hour": 20,
+          "venue": "eTown Hall",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "12:00 PM",
+          "hour": 12,
+          "venue": "Cinemark Century - 12",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -5297,6 +7057,48 @@
         "Thu, Jan 28, 7:30 PM · Cinemark Century - 9",
         "Fri, Jan 29, 9:45 PM · Cinemark Century - 16"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "3:45 PM",
+          "hour": 15,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "8:30 PM",
+          "hour": 20,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "7:30 PM",
+          "hour": 19,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "9:45 PM",
+          "hour": 21,
+          "venue": "Cinemark Century - 16",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "12:30 PM",
+          "hour": 12,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -5404,6 +7206,48 @@
         "Sat, Jan 23, 1:00 PM · eTown Hall",
         "Sun, Jan 24, 9:00 PM · Cinemark Century - 10",
         "Sat, Jan 30, 5:30 PM · Cinemark Century - 10"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "1:00 PM",
+          "hour": 13,
+          "venue": "eTown Hall",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "5:30 PM",
+          "hour": 17,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "3:45 PM",
+          "hour": 15,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -5530,6 +7374,48 @@
         "Thu, Jan 28, 5:15 PM · Cinemark Century - 6",
         "Fri, Jan 29, 6:00 PM · Cinemark Century - 5"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "6:00 PM",
+          "hour": 18,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "8:30 PM",
+          "hour": 20,
+          "venue": "eTown Hall",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "5:15 PM",
+          "hour": 17,
+          "venue": "Cinemark Century - 6",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "6:00 PM",
+          "hour": 18,
+          "venue": "Cinemark Century - 5",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "3:30 PM",
+          "hour": 15,
+          "venue": "Cinemark Century - 12",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -5622,6 +7508,48 @@
       "screenings": [
         "Mon, Jan 25, 9:00 AM · Boulder Theater",
         "Fri, Jan 29, 4:00 PM · Macky Auditorium"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "8:00 PM",
+          "hour": 20,
+          "venue": "Chautauqua Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "9:00 AM",
+          "hour": 9,
+          "venue": "Boulder Theater",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "4:00 PM",
+          "hour": 16,
+          "venue": "Macky Auditorium",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "2:00 PM",
+          "hour": 14,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -5744,6 +7672,40 @@
         "Mon, Jan 25, 10:30 AM · Cinemark Century - 10",
         "Wed, Jan 27, 10:00 AM · eTown Hall"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "5:30 PM",
+          "hour": 17,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "10:30 AM",
+          "hour": 10,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "10:00 AM",
+          "hour": 10,
+          "venue": "eTown Hall",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "5:30 PM",
+          "hour": 17,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -5837,6 +7799,40 @@
       "hasMatinee": true,
       "screenings": [
         "Thu, Jan 28, 9:00 AM · Boulder Theater"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "3:30 PM",
+          "hour": 15,
+          "venue": "Chautauqua Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "10:30 AM",
+          "hour": 10,
+          "venue": "Muenzinger Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "7:30 PM",
+          "hour": 19,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "9:00 AM",
+          "hour": 9,
+          "venue": "Boulder Theater",
+          "isMatineePass": true
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -5948,6 +7944,48 @@
       "hasMatinee": true,
       "screenings": [
         "Tue, Jan 26, 4:15 PM · Boulder Theater"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "12:00 PM",
+          "hour": 12,
+          "venue": "Macky Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "9:00 AM",
+          "hour": 9,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "4:15 PM",
+          "hour": 16,
+          "venue": "Boulder Theater",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "5:30 PM",
+          "hour": 17,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "4:00 PM",
+          "hour": 16,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -6067,6 +8105,40 @@
       "screenings": [
         "Tue, Jan 26, 3:00 PM · Cinemark Century - 16"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "7:15 PM",
+          "hour": 19,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "3:00 PM",
+          "hour": 15,
+          "venue": "Cinemark Century - 16",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "7:00 PM",
+          "hour": 19,
+          "venue": "Cinemark Century - 12",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "8:30 PM",
+          "hour": 20,
+          "venue": "Cinemark Century - 6",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -6168,6 +8240,48 @@
         "Sun, Jan 24, 9:00 PM · Muenzinger Auditorium",
         "Thu, Jan 28, 9:00 PM · Cinemark Century - 7",
         "Sat, Jan 30, 9:30 PM · Cinemark Century - 5"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "7:15 PM",
+          "hour": 19,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "Muenzinger Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "Cinemark Century - 7",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "9:30 PM",
+          "hour": 21,
+          "venue": "Cinemark Century - 5",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "1:30 PM",
+          "hour": 13,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -6279,6 +8393,48 @@
       "screenings": [
         "Thu, Jan 28, 1:45 PM · Cinemark Century - 7"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-21",
+          "dayLabel": "Thu, Jan 21",
+          "timeLabel": "12:00 PM",
+          "hour": 12,
+          "venue": "Macky Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "6:00 PM",
+          "hour": 18,
+          "venue": "Muenzinger Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "7:30 PM",
+          "hour": 19,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "1:45 PM",
+          "hour": 13,
+          "venue": "Cinemark Century - 7",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "12:45 PM",
+          "hour": 12,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -6372,6 +8528,40 @@
         "Tue, Jan 26, 4:00 PM · Cinemark Century - 9",
         "Thu, Jan 28, 1:30 PM · BHS Theater"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "3:30 PM",
+          "hour": 15,
+          "venue": "Chautauqua Auditorium",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "4:00 PM",
+          "hour": 16,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "1:30 PM",
+          "hour": 13,
+          "venue": "BHS Theater",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "9:00 AM",
+          "hour": 9,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -6453,6 +8643,48 @@
       "screenings": [
         "Tue, Jan 26, 9:00 AM · Cinemark Century - 9",
         "Thu, Jan 28, 12:00 PM · Macky Auditorium"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "12:30 PM",
+          "hour": 12,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "10:00 AM",
+          "hour": 10,
+          "venue": "Casey",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "9:00 AM",
+          "hour": 9,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "12:00 PM",
+          "hour": 12,
+          "venue": "Macky Auditorium",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "Muenzinger Auditorium",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -6540,6 +8772,48 @@
         "Fri, Jan 22, 4:00 PM · Cinemark Century - 9",
         "Sun, Jan 24, 8:15 PM · Cinemark Century - 13",
         "Thu, Jan 28, 9:30 PM · Casey"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-21",
+          "dayLabel": "Thu, Jan 21",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "4:00 PM",
+          "hour": 16,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "8:15 PM",
+          "hour": 20,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "9:30 PM",
+          "hour": 21,
+          "venue": "Casey",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "10:30 AM",
+          "hour": 10,
+          "venue": "Muenzinger Auditorium",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -6676,6 +8950,48 @@
         "Wed, Jan 27, 10:15 AM · BHS Theater",
         "Fri, Jan 29, 11:00 AM · Chautauqua Auditorium"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "4:00 PM",
+          "hour": 16,
+          "venue": "Macky Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "10:00 AM",
+          "hour": 10,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "7:30 PM",
+          "hour": 19,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "10:15 AM",
+          "hour": 10,
+          "venue": "BHS Theater",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "11:00 AM",
+          "hour": 11,
+          "venue": "Chautauqua Auditorium",
+          "isMatineePass": true
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -6765,6 +9081,48 @@
         "Tue, Jan 26, 1:00 PM · Boulder Theater",
         "Fri, Jan 29, 2:45 PM · Cinemark Century - 16"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "1:00 PM",
+          "hour": 13,
+          "venue": "Boulder Theater",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "6:00 PM",
+          "hour": 18,
+          "venue": "Casey",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "2:45 PM",
+          "hour": 14,
+          "venue": "Cinemark Century - 16",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "11:00 AM",
+          "hour": 11,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "1:15 PM",
+          "hour": 13,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -6852,6 +9210,48 @@
         "Fri, Jan 22, 9:30 PM · Muenzinger Auditorium",
         "Wed, Jan 27, 5:15 PM · Cinemark Century - 8",
         "Thu, Jan 28, 8:00 PM · Macky Auditorium"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-21",
+          "dayLabel": "Thu, Jan 21",
+          "timeLabel": "11:00 PM",
+          "hour": 23,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "9:30 PM",
+          "hour": 21,
+          "venue": "Muenzinger Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "5:15 PM",
+          "hour": 17,
+          "venue": "Cinemark Century - 8",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "8:00 PM",
+          "hour": 20,
+          "venue": "Macky Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "5:15 PM",
+          "hour": 17,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -6983,6 +9383,40 @@
       "hasMatinee": true,
       "screenings": [
         "Thu, Jan 28, 12:15 PM · Boulder Theater"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "11:00 PM",
+          "hour": 23,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "5:15 PM",
+          "hour": 17,
+          "venue": "Muenzinger Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "12:15 PM",
+          "hour": 12,
+          "venue": "Boulder Theater",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "Cinemark Century - 7",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -7120,6 +9554,40 @@
       "screenings": [
         "Thu, Jan 28, 2:15 PM · Cinemark Century - 6"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "11:00 PM",
+          "hour": 23,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "10:30 PM",
+          "hour": 22,
+          "venue": "Cinemark Century - 12",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "2:15 PM",
+          "hour": 14,
+          "venue": "Cinemark Century - 6",
+          "isMatineePass": true
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -7226,6 +9694,48 @@
       "screenings": [
         "Thu, Jan 28, 2:00 PM · Roe Green Theatre"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "4:15 PM",
+          "hour": 16,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "5:45 PM",
+          "hour": 17,
+          "venue": "Muenzinger Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "7:30 PM",
+          "hour": 19,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "2:00 PM",
+          "hour": 14,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "7:30 PM",
+          "hour": 19,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -7319,6 +9829,48 @@
       "screenings": [
         "Mon, Jan 25, 3:45 PM · Boulder Theater",
         "Tue, Jan 26, 10:30 AM · Cinemark Century - 10"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "3:45 PM",
+          "hour": 15,
+          "venue": "Boulder Theater",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "10:30 AM",
+          "hour": 10,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "6:15 PM",
+          "hour": 18,
+          "venue": "Cinemark Century - 16",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "12:00 PM",
+          "hour": 12,
+          "venue": "Cinemark Century - 12",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "2:00 PM",
+          "hour": 14,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -7427,6 +9979,40 @@
       "screenings": [
         "Thu, Jan 28, 4:00 PM · Cinemark Century - 9"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-21",
+          "dayLabel": "Thu, Jan 21",
+          "timeLabel": "1:00 PM",
+          "hour": 13,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "6:00 PM",
+          "hour": 18,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "11:15 AM",
+          "hour": 11,
+          "venue": "Cinemark Century - 16",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "4:00 PM",
+          "hour": 16,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": true
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -7530,6 +10116,40 @@
         "Mon, Jan 25, 3:45 PM · Cinemark Century - 12",
         "Thu, Jan 28, 2:30 PM · Casey"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "2:00 PM",
+          "hour": 14,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "10:00 AM",
+          "hour": 10,
+          "venue": "eTown Hall",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "3:45 PM",
+          "hour": 15,
+          "venue": "Cinemark Century - 12",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "2:30 PM",
+          "hour": 14,
+          "venue": "Casey",
+          "isMatineePass": true
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -7617,6 +10237,16 @@
       "hasMatinee": false,
       "screenings": [
         "Fri, Jan 29, 7:00 PM · Boulder Theater"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "7:00 PM",
+          "hour": 19,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -7747,6 +10377,48 @@
       "screenings": [
         "Wed, Jan 27, 1:00 PM · Gordon Gamm, The Dairy"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-21",
+          "dayLabel": "Thu, Jan 21",
+          "timeLabel": "12:00 PM",
+          "hour": 12,
+          "venue": "Casey",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "4:45 PM",
+          "hour": 16,
+          "venue": "eTown Hall",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "3:00 PM",
+          "hour": 15,
+          "venue": "Cinemark Century - 12",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "1:00 PM",
+          "hour": 13,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "6:00 PM",
+          "hour": 18,
+          "venue": "Cinemark Century - 16",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -7839,6 +10511,48 @@
       "screenings": [
         "Wed, Jan 27, 2:00 PM · Cinemark Century - 8",
         "Fri, Jan 29, 2:30 PM · Casey"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "1:45 PM",
+          "hour": 13,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "5:00 PM",
+          "hour": 17,
+          "venue": "eTown Hall",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "2:00 PM",
+          "hour": 14,
+          "venue": "Cinemark Century - 8",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "2:30 PM",
+          "hour": 14,
+          "venue": "Casey",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "10:30 AM",
+          "hour": 10,
+          "venue": "Cinemark Century - 7",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -7939,6 +10653,48 @@
       "hasMatinee": true,
       "screenings": [
         "Thu, Jan 28, 1:15 PM · Cinemark Century - 13"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "7:30 PM",
+          "hour": 19,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "5:30 PM",
+          "hour": 17,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "1:15 PM",
+          "hour": 13,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "10:30 AM",
+          "hour": 10,
+          "venue": "Muenzinger Auditorium",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -8049,6 +10805,40 @@
       "screenings": [
         "Fri, Jan 29, 10:00 AM · Cinemark Century - 6"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "11:00 PM",
+          "hour": 23,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "10:30 PM",
+          "hour": 22,
+          "venue": "Cinemark Century - 12",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "9:30 PM",
+          "hour": 21,
+          "venue": "Muenzinger Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "10:00 AM",
+          "hour": 10,
+          "venue": "Cinemark Century - 6",
+          "isMatineePass": true
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -8158,6 +10948,48 @@
       "screenings": [
         "Fri, Jan 29, 12:00 PM · Cinemark Century - 12"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-21",
+          "dayLabel": "Thu, Jan 21",
+          "timeLabel": "12:30 PM",
+          "hour": 12,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "10:00 AM",
+          "hour": 10,
+          "venue": "eTown Hall",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "5:30 PM",
+          "hour": 17,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "12:00 PM",
+          "hour": 12,
+          "venue": "Cinemark Century - 12",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "2:00 PM",
+          "hour": 14,
+          "venue": "Cinemark Century - 7",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -8249,6 +11081,48 @@
       "hasMatinee": true,
       "screenings": [
         "Wed, Jan 27, 12:30 PM · Cinemark Century - 9"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-21",
+          "dayLabel": "Thu, Jan 21",
+          "timeLabel": "10:30 PM",
+          "hour": 22,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "10:30 PM",
+          "hour": 22,
+          "venue": "Cinemark Century - 12",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "12:30 PM",
+          "hour": 12,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "11:15 PM",
+          "hour": 23,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -8359,6 +11233,48 @@
         "Mon, Jan 25, 10:00 AM · eTown Hall",
         "Fri, Jan 29, 2:30 PM · Roe Green Theatre"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "8:30 PM",
+          "hour": 20,
+          "venue": "Casey",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "10:00 AM",
+          "hour": 10,
+          "venue": "eTown Hall",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "7:00 PM",
+          "hour": 19,
+          "venue": "Cinemark Century - 12",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "2:30 PM",
+          "hour": 14,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "1:00 PM",
+          "hour": 13,
+          "venue": "Cinemark Century - 8",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -8450,6 +11366,40 @@
       "screenings": [
         "Tue, Jan 26, 3:30 PM · Cinemark Century - 12",
         "Thu, Jan 28, 11:00 AM · Cinemark Century - 11"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "5:30 PM",
+          "hour": 17,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "3:30 PM",
+          "hour": 15,
+          "venue": "Cinemark Century - 12",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "11:00 AM",
+          "hour": 11,
+          "venue": "Cinemark Century - 11",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "5:30 PM",
+          "hour": 17,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -8547,6 +11497,48 @@
       "hasMatinee": true,
       "screenings": [
         "Thu, Jan 28, 10:30 AM · Roe Green Theatre"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "4:30 PM",
+          "hour": 16,
+          "venue": "Casey",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "5:30 PM",
+          "hour": 17,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "9:45 PM",
+          "hour": 21,
+          "venue": "Cinemark Century - 16",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "10:30 AM",
+          "hour": 10,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "5:30 PM",
+          "hour": 17,
+          "venue": "Muenzinger Auditorium",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -8664,6 +11656,48 @@
         "Wed, Jan 27, 5:00 PM · eTown Hall",
         "Sat, Jan 30, 1:30 PM · Cinemark Century - 6"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "Casey",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "8:15 PM",
+          "hour": 20,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "5:00 PM",
+          "hour": 17,
+          "venue": "eTown Hall",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "1:30 PM",
+          "hour": 13,
+          "venue": "Cinemark Century - 6",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "9:45 AM",
+          "hour": 9,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -8762,6 +11796,40 @@
         "Wed, Jan 27, 9:30 AM · Gordon Gamm, The Dairy",
         "Fri, Jan 29, 3:30 PM · Cinemark Century - 12"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "5:30 PM",
+          "hour": 17,
+          "venue": "Casey",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "1:15 PM",
+          "hour": 13,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "9:30 AM",
+          "hour": 9,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "3:30 PM",
+          "hour": 15,
+          "venue": "Cinemark Century - 12",
+          "isMatineePass": true
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -8852,6 +11920,48 @@
         "Sat, Jan 23, 5:00 PM · eTown Hall",
         "Thu, Jan 28, 5:45 PM · Cinemark Century - 7",
         "Fri, Jan 29, 8:30 PM · Cinemark Century - 6"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "8:00 PM",
+          "hour": 20,
+          "venue": "Casey",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "5:00 PM",
+          "hour": 17,
+          "venue": "eTown Hall",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "5:45 PM",
+          "hour": 17,
+          "venue": "Cinemark Century - 7",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "8:30 PM",
+          "hour": 20,
+          "venue": "Cinemark Century - 6",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "2:00 PM",
+          "hour": 14,
+          "venue": "Muenzinger Auditorium",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -8958,6 +12068,48 @@
         "Wed, Jan 27, 10:30 AM · Cinemark Century - 10",
         "Fri, Jan 29, 1:15 PM · Cinemark Century - 13"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "3:45 PM",
+          "hour": 15,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "10:00 AM",
+          "hour": 10,
+          "venue": "Casey",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "10:30 AM",
+          "hour": 10,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "1:15 PM",
+          "hour": 13,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "9:45 AM",
+          "hour": 9,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -9057,6 +12209,48 @@
       "screenings": [
         "Wed, Jan 27, 4:45 PM · Cinemark Century - 13"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "1:00 PM",
+          "hour": 13,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "4:45 PM",
+          "hour": 16,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "4:45 PM",
+          "hour": 16,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "5:00 PM",
+          "hour": 17,
+          "venue": "Cinemark Century - 6",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "1:30 PM",
+          "hour": 13,
+          "venue": "eTown Hall",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -9150,6 +12344,40 @@
         "Sun, Jan 24, 10:30 PM · Cinemark Century - 12",
         "Thu, Jan 28, 9:30 PM · Muenzinger Auditorium",
         "Sat, Jan 30, 10:30 PM · Cinemark Century - 12"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "11:00 PM",
+          "hour": 23,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "10:30 PM",
+          "hour": 22,
+          "venue": "Cinemark Century - 12",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "9:30 PM",
+          "hour": 21,
+          "venue": "Muenzinger Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "10:30 PM",
+          "hour": 22,
+          "venue": "Cinemark Century - 12",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -9264,6 +12492,40 @@
         "Thu, Jan 28, 9:00 PM · BHS Theater",
         "Sat, Jan 30, 6:00 PM · Roe Green Theatre"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "12:30 PM",
+          "hour": 12,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "8:15 PM",
+          "hour": 20,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "6:00 PM",
+          "hour": 18,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -9377,6 +12639,40 @@
       "hasMatinee": true,
       "screenings": [
         "Wed, Jan 27, 4:00 PM · Cinemark Century - 9"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "11:00 PM",
+          "hour": 23,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "10:30 PM",
+          "hour": 22,
+          "venue": "Cinemark Century - 12",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "4:00 PM",
+          "hour": 16,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "9:30 PM",
+          "hour": 21,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -9496,6 +12792,48 @@
         "Thu, Jan 28, 10:15 AM · BHS Theater",
         "Fri, Jan 29, 2:15 PM · Cinemark Century - 7"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "11:00 PM",
+          "hour": 23,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "12:30 PM",
+          "hour": 12,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "10:15 AM",
+          "hour": 10,
+          "venue": "BHS Theater",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "2:15 PM",
+          "hour": 14,
+          "venue": "Cinemark Century - 7",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "2:00 PM",
+          "hour": 14,
+          "venue": "Muenzinger Auditorium",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -9613,6 +12951,16 @@
       "screenings": [
         "Wed, Jan 27, 6:45 PM · Boulder Theater"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "6:45 PM",
+          "hour": 18,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -9726,6 +13074,16 @@
       "screenings": [
         "Thu, Jan 28, 5:30 PM · Roe Green Theatre"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "5:30 PM",
+          "hour": 17,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -9837,6 +13195,24 @@
       "screenings": [
         "Mon, Jan 25, 9:00 AM · Casey"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "11:00 AM",
+          "hour": 11,
+          "venue": "Chautauqua Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "9:00 AM",
+          "hour": 9,
+          "venue": "Casey",
+          "isMatineePass": true
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -9935,6 +13311,16 @@
       "screenings": [
         "Thu, Jan 28, 7:45 PM · Boulder Theater"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "7:45 PM",
+          "hour": 19,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -10018,6 +13404,48 @@
       "screenings": [
         "Mon, Jan 25, 2:00 PM · Cinemark Century - 10"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "4:00 PM",
+          "hour": 16,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "2:00 PM",
+          "hour": 14,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "5:30 PM",
+          "hour": 17,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "7:30 PM",
+          "hour": 19,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "2:30 PM",
+          "hour": 14,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -10098,6 +13526,48 @@
       "hasMatinee": true,
       "screenings": [
         "Mon, Jan 25, 4:45 PM · Cinemark Century - 13"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "1:30 PM",
+          "hour": 13,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "4:45 PM",
+          "hour": 16,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "5:00 PM",
+          "hour": 17,
+          "venue": "eTown Hall",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "7:00 PM",
+          "hour": 19,
+          "venue": "Cinemark Century - 12",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "4:45 PM",
+          "hour": 16,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -10180,6 +13650,48 @@
       "screenings": [
         "Mon, Jan 25, 9:45 AM · Cinemark Century - 13"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "10:30 AM",
+          "hour": 10,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "9:45 AM",
+          "hour": 9,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "6:00 PM",
+          "hour": 18,
+          "venue": "Cinemark Century - 8",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "5:30 PM",
+          "hour": 17,
+          "venue": "Cinemark Century - 7",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "2:00 PM",
+          "hour": 14,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -10259,6 +13771,40 @@
       "hasMatinee": true,
       "screenings": [
         "Mon, Jan 25, 4:30 PM · Gordon Gamm, The Dairy"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "4:30 PM",
+          "hour": 16,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "7:00 PM",
+          "hour": 19,
+          "venue": "Cinemark Century - 12",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "6:00 PM",
+          "hour": 18,
+          "venue": "Casey",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "2:30 PM",
+          "hour": 14,
+          "venue": "Cinemark Century - 5",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -10375,6 +13921,48 @@
       "screenings": [
         "Thu, Jan 28, 1:30 PM · eTown Hall"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "5:30 PM",
+          "hour": 17,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "1:15 PM",
+          "hour": 13,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "8:00 PM",
+          "hour": 20,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "1:30 PM",
+          "hour": 13,
+          "venue": "eTown Hall",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "6:00 PM",
+          "hour": 18,
+          "venue": "Cinemark Century - 5",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -10467,6 +14055,48 @@
         "Sat, Jan 23, 12:30 PM · Cinemark Century - 9",
         "Tue, Jan 26, 9:30 PM · Casey",
         "Fri, Jan 29, 5:30 PM · BHS Theater"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "7:30 PM",
+          "hour": 19,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "12:30 PM",
+          "hour": 12,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "9:30 PM",
+          "hour": 21,
+          "venue": "Casey",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "5:30 PM",
+          "hour": 17,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "12:30 PM",
+          "hour": 12,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -10571,6 +14201,48 @@
         "Wed, Jan 27, 1:15 PM · Cinemark Century - 13",
         "Fri, Jan 29, 2:00 PM · Gordon Gamm, The Dairy"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-21",
+          "dayLabel": "Thu, Jan 21",
+          "timeLabel": "4:15 PM",
+          "hour": 16,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "9:30 PM",
+          "hour": 21,
+          "venue": "Cinemark Century - 16",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "1:15 PM",
+          "hour": 13,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "2:00 PM",
+          "hour": 14,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "10:00 AM",
+          "hour": 10,
+          "venue": "Cinemark Century - 6",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -10655,6 +14327,48 @@
       "hasMatinee": true,
       "screenings": [
         "Thu, Jan 28, 4:45 PM · Cinemark Century - 13"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "4:30 PM",
+          "hour": 16,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "12:00 PM",
+          "hour": 12,
+          "venue": "Cinemark Century - 12",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "4:45 PM",
+          "hour": 16,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "6:15 PM",
+          "hour": 18,
+          "venue": "Cinemark Century - 16",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "1:30 PM",
+          "hour": 13,
+          "venue": "eTown Hall",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -10747,6 +14461,16 @@
       "hasMatinee": true,
       "screenings": [
         "Wed, Jan 27, 2:15 PM · Roe Green Theatre"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "2:15 PM",
+          "hour": 14,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": true
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -10862,6 +14586,48 @@
         "Tue, Jan 26, 2:00 PM · Cinemark Century - 10",
         "Thu, Jan 28, 10:00 AM · eTown Hall"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "8:45 PM",
+          "hour": 20,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "3:30 PM",
+          "hour": 15,
+          "venue": "Cinemark Century - 12",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "2:00 PM",
+          "hour": 14,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "10:00 AM",
+          "hour": 10,
+          "venue": "eTown Hall",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "5:00 PM",
+          "hour": 17,
+          "venue": "Casey",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -10946,6 +14712,48 @@
       "hasMatinee": true,
       "screenings": [
         "Thu, Jan 28, 10:30 AM · Cinemark Century - 10"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "1:30 PM",
+          "hour": 13,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "6:15 PM",
+          "hour": 18,
+          "venue": "Cinemark Century - 16",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "6:00 PM",
+          "hour": 18,
+          "venue": "Muenzinger Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "10:30 AM",
+          "hour": 10,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "10:00 AM",
+          "hour": 10,
+          "venue": "Casey",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -11042,6 +14850,40 @@
         "Thu, Jan 28, 8:15 PM · Cinemark Century - 13",
         "Sat, Jan 30, 5:00 PM · Cinemark Century - 6"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "8:30 PM",
+          "hour": 20,
+          "venue": "Casey",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "1:30 PM",
+          "hour": 13,
+          "venue": "eTown Hall",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "8:15 PM",
+          "hour": 20,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "5:00 PM",
+          "hour": 17,
+          "venue": "Cinemark Century - 6",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -11127,6 +14969,48 @@
         "Sun, Jan 24, 5:00 PM · eTown Hall",
         "Wed, Jan 27, 8:15 PM · Cinemark Century - 13",
         "Fri, Jan 29, 6:00 PM · Casey"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "5:15 PM",
+          "hour": 17,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "5:00 PM",
+          "hour": 17,
+          "venue": "eTown Hall",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "8:15 PM",
+          "hour": 20,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "6:00 PM",
+          "hour": 18,
+          "venue": "Casey",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "2:30 PM",
+          "hour": 14,
+          "venue": "Cinemark Century - 5",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -11220,6 +15104,48 @@
         "Wed, Jan 27, 12:00 PM · Cinemark Century - 12",
         "Fri, Jan 29, 1:30 PM · eTown Hall"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "5:00 PM",
+          "hour": 17,
+          "venue": "Casey",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "2:45 PM",
+          "hour": 14,
+          "venue": "Cinemark Century - 16",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "12:00 PM",
+          "hour": 12,
+          "venue": "Cinemark Century - 12",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "1:30 PM",
+          "hour": 13,
+          "venue": "eTown Hall",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "5:30 PM",
+          "hour": 17,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -11309,6 +15235,48 @@
         "Thu, Jan 28, 8:30 PM · Cinemark Century - 6",
         "Fri, Jan 29, 8:30 PM · eTown Hall"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "5:00 PM",
+          "hour": 17,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "8:30 PM",
+          "hour": 20,
+          "venue": "eTown Hall",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "8:30 PM",
+          "hour": 20,
+          "venue": "Cinemark Century - 6",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "8:30 PM",
+          "hour": 20,
+          "venue": "eTown Hall",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "3:30 PM",
+          "hour": 15,
+          "venue": "Cinemark Century - 12",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -11395,6 +15363,16 @@
       "screenings": [
         "Fri, Jan 29, 6:00 PM · Muenzinger Auditorium"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "6:00 PM",
+          "hour": 18,
+          "venue": "Muenzinger Auditorium",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -11477,6 +15455,32 @@
         "Sun, Jan 24, 1:30 PM · Casey",
         "Mon, Jan 25, 6:15 PM · Cinemark Century - 16",
         "Sun, Jan 31, 2:45 PM · Cinemark Century - 16"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "1:30 PM",
+          "hour": 13,
+          "venue": "Casey",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "6:15 PM",
+          "hour": 18,
+          "venue": "Cinemark Century - 16",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "2:45 PM",
+          "hour": 14,
+          "venue": "Cinemark Century - 16",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -11593,6 +15597,40 @@
         "Mon, Jan 25, 2:15 PM · Roe Green Theatre",
         "Thu, Jan 28, 10:15 AM · Cinemark Century - 7"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "2:15 PM",
+          "hour": 14,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "6:30 PM",
+          "hour": 18,
+          "venue": "Cinemark Century - 16",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "10:15 AM",
+          "hour": 10,
+          "venue": "Cinemark Century - 7",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "1:45 PM",
+          "hour": 13,
+          "venue": "Casey",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -11675,6 +15713,16 @@
       "hasMatinee": false,
       "screenings": [
         "Tue, Jan 26, 7:30 PM · Boulder Theater"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "7:30 PM",
+          "hour": 19,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -11799,6 +15847,32 @@
         "Sun, Jan 24, 2:45 PM · Cinemark Century - 16",
         "Sat, Jan 30, 3:00 PM · Cinemark Century - 16"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "1:30 PM",
+          "hour": 13,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "2:45 PM",
+          "hour": 14,
+          "venue": "Cinemark Century - 16",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "3:00 PM",
+          "hour": 15,
+          "venue": "Cinemark Century - 16",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -11896,6 +15970,24 @@
       "screenings": [
         "Mon, Jan 25, 12:15 PM · Boulder Theater"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "12:15 PM",
+          "hour": 12,
+          "venue": "Boulder Theater",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "5:00 PM",
+          "hour": 17,
+          "venue": "eTown Hall",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -11990,6 +16082,16 @@
       "screenings": [
         "Tue, Jan 26, 1:00 PM · Gordon Gamm, The Dairy"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "1:00 PM",
+          "hour": 13,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": true
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -12057,6 +16159,24 @@
       "screenings": [
         "Tue, Jan 26, 2:30 PM · Casey",
         "Wed, Jan 27, 9:45 AM · Cinemark Century - 13"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "2:30 PM",
+          "hour": 14,
+          "venue": "Casey",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "9:45 AM",
+          "hour": 9,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": true
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -12135,6 +16255,32 @@
         "Fri, Jan 22, 4:00 PM · Boulder Theater",
         "Sat, Jan 23, 8:30 PM · eTown Hall",
         "Fri, Jan 29, 9:00 PM · Cinemark Century - 7"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "4:00 PM",
+          "hour": 16,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "8:30 PM",
+          "hour": 20,
+          "venue": "eTown Hall",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "Cinemark Century - 7",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -12245,6 +16391,24 @@
       "screenings": [
         "Sat, Jan 23, 8:00 PM · Chautauqua Auditorium",
         "Sun, Jan 24, 4:00 PM · Cinemark Century - 9"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "8:00 PM",
+          "hour": 20,
+          "venue": "Chautauqua Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "4:00 PM",
+          "hour": 16,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Creator",
       "directors": [
@@ -12360,6 +16524,32 @@
       "screenings": [
         "Fri, Jan 29, 9:45 AM · Cinemark Century - 7"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-21",
+          "dayLabel": "Thu, Jan 21",
+          "timeLabel": "7:00 PM",
+          "hour": 19,
+          "venue": "Casey",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "5:00 PM",
+          "hour": 17,
+          "venue": "Cinemark Century - 16",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "9:45 AM",
+          "hour": 9,
+          "venue": "Cinemark Century - 7",
+          "isMatineePass": true
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -12462,6 +16652,32 @@
         "Tue, Jan 26, 10:15 AM · Cinemark Century - 16",
         "Fri, Jan 29, 9:30 AM · Cinemark Century - 10"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "7:30 PM",
+          "hour": 19,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "10:15 AM",
+          "hour": 10,
+          "venue": "Cinemark Century - 16",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "9:30 AM",
+          "hour": 9,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": true
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -12540,6 +16756,32 @@
       "screenings": [
         "Tue, Jan 26, 1:45 PM · BHS Theater",
         "Fri, Jan 29, 2:30 PM · Cinemark Century - 5"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "1:45 PM",
+          "hour": 13,
+          "venue": "BHS Theater",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "9:30 PM",
+          "hour": 21,
+          "venue": "Casey",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "2:30 PM",
+          "hour": 14,
+          "venue": "Cinemark Century - 5",
+          "isMatineePass": true
+        }
       ],
       "creatorRole": "Creator",
       "directors": [
@@ -12642,6 +16884,32 @@
         "Tue, Jan 26, 1:45 PM · BHS Theater",
         "Fri, Jan 29, 2:30 PM · Cinemark Century - 5"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "1:45 PM",
+          "hour": 13,
+          "venue": "BHS Theater",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "9:30 PM",
+          "hour": 21,
+          "venue": "Casey",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "2:30 PM",
+          "hour": 14,
+          "venue": "Cinemark Century - 5",
+          "isMatineePass": true
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -12737,6 +17005,32 @@
       "screenings": [
         "Tue, Jan 26, 1:45 PM · BHS Theater",
         "Fri, Jan 29, 2:30 PM · Cinemark Century - 5"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "1:45 PM",
+          "hour": 13,
+          "venue": "BHS Theater",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "9:30 PM",
+          "hour": 21,
+          "venue": "Casey",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "2:30 PM",
+          "hour": 14,
+          "venue": "Cinemark Century - 5",
+          "isMatineePass": true
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -13033,6 +17327,32 @@
         "Tue, Jan 26, 1:45 PM · BHS Theater",
         "Fri, Jan 29, 2:30 PM · Cinemark Century - 5"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "1:45 PM",
+          "hour": 13,
+          "venue": "BHS Theater",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "9:30 PM",
+          "hour": 21,
+          "venue": "Casey",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "2:30 PM",
+          "hour": 14,
+          "venue": "Cinemark Century - 5",
+          "isMatineePass": true
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -13131,6 +17451,168 @@
         "Sat, Jan 23, 9:00 PM · Vandeveer, The Dairy",
         "Sat, Jan 23, 10:00 PM · Vandeveer, The Dairy"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "7:00 PM",
+          "hour": 19,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "8:00 PM",
+          "hour": 20,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "10:00 PM",
+          "hour": 22,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "7:00 PM",
+          "hour": 19,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "8:00 PM",
+          "hour": 20,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "10:00 PM",
+          "hour": 22,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "7:00 PM",
+          "hour": 19,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "8:00 PM",
+          "hour": 20,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "10:00 PM",
+          "hour": 22,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "7:00 PM",
+          "hour": 19,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "8:00 PM",
+          "hour": 20,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "10:00 PM",
+          "hour": 22,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "7:00 PM",
+          "hour": 19,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "8:00 PM",
+          "hour": 20,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "10:00 PM",
+          "hour": 22,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Lead Artist",
       "directors": [
         {
@@ -13198,6 +17680,32 @@
       "screenings": [
         "Tue, Jan 26, 2:00 PM · eTown Hall",
         "Fri, Jan 29, 11:00 AM · Cinemark Century - 5"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "2:00 PM",
+          "hour": 14,
+          "venue": "eTown Hall",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "11:00 AM",
+          "hour": 11,
+          "venue": "Cinemark Century - 5",
+          "isMatineePass": true
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -13294,6 +17802,24 @@
       "screenings": [
         "Thu, Jan 21, 6:00 PM · Roe Green Theatre",
         "Fri, Jan 22, 10:30 AM · Roe Green Theatre"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-21",
+          "dayLabel": "Thu, Jan 21",
+          "timeLabel": "6:00 PM",
+          "hour": 18,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "10:30 AM",
+          "hour": 10,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -13468,6 +17994,32 @@
         "Tue, Jan 26, 9:00 AM · eTown Hall",
         "Thu, Jan 28, 10:00 AM · Cinemark Century - 12"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "12:30 PM",
+          "hour": 12,
+          "venue": "Casey",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "9:00 AM",
+          "hour": 9,
+          "venue": "eTown Hall",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "10:00 AM",
+          "hour": 10,
+          "venue": "Cinemark Century - 12",
+          "isMatineePass": true
+        }
+      ],
       "creatorRole": "Director",
       "directors": [
         {
@@ -13536,6 +18088,24 @@
       "screenings": [
         "Tue, Jan 26, 4:30 PM · Gordon Gamm, The Dairy",
         "Wed, Jan 27, 4:45 PM · Gordon Gamm, The Dairy"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "4:30 PM",
+          "hour": 16,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "4:45 PM",
+          "hour": 16,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": true
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -13675,8 +18245,25 @@
       "availableOnline": false,
       "hasMatinee": true,
       "screenings": [
-        "Mon, Jan 25, 12:15 PM · Boulder Theater",
         "Mon, Jan 25, 12:15 PM · Boulder Theater"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "12:15 PM",
+          "hour": 12,
+          "venue": "Boulder Theater",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "5:00 PM",
+          "hour": 17,
+          "venue": "eTown Hall",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Director",
       "directors": [
@@ -13879,6 +18466,24 @@
         "Tue, Jan 26, 8:30 PM · Grace Gamm, The Dairy",
         "Fri, Jan 29, 8:30 PM · Grace Gamm, The Dairy"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "8:30 PM",
+          "hour": 20,
+          "venue": "Grace Gamm, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "8:30 PM",
+          "hour": 20,
+          "venue": "Grace Gamm, The Dairy",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Lead Artist",
       "directors": [
         {
@@ -14019,6 +18624,24 @@
         "Sun, Jan 24, 8:30 PM · Grace Gamm, The Dairy",
         "Thu, Jan 28, 8:30 PM · Grace Gamm, The Dairy"
       ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "8:30 PM",
+          "hour": 20,
+          "venue": "Grace Gamm, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "8:30 PM",
+          "hour": 20,
+          "venue": "Grace Gamm, The Dairy",
+          "isMatineePass": false
+        }
+      ],
       "creatorRole": "Lead Artist",
       "directors": [
         {
@@ -14105,6 +18728,416 @@
         "Fri, Jan 29, 2:00 PM · Vandeveer, The Dairy",
         "Fri, Jan 29, 3:00 PM · Vandeveer, The Dairy",
         "Fri, Jan 29, 4:00 PM · Vandeveer, The Dairy"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-21",
+          "dayLabel": "Thu, Jan 21",
+          "timeLabel": "5:00 PM",
+          "hour": 17,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-21",
+          "dayLabel": "Thu, Jan 21",
+          "timeLabel": "6:00 PM",
+          "hour": 18,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-21",
+          "dayLabel": "Thu, Jan 21",
+          "timeLabel": "7:00 PM",
+          "hour": 19,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-21",
+          "dayLabel": "Thu, Jan 21",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-21",
+          "dayLabel": "Thu, Jan 21",
+          "timeLabel": "10:00 PM",
+          "hour": 22,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "1:00 PM",
+          "hour": 13,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "2:00 PM",
+          "hour": 14,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "4:00 PM",
+          "hour": 16,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "5:00 PM",
+          "hour": 17,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "6:00 PM",
+          "hour": 18,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "8:00 PM",
+          "hour": 20,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "10:00 PM",
+          "hour": 22,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "2:00 PM",
+          "hour": 14,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "3:00 PM",
+          "hour": 15,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "2:00 PM",
+          "hour": 14,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "3:00 PM",
+          "hour": 15,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "4:00 PM",
+          "hour": 16,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "2:00 PM",
+          "hour": 14,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "3:00 PM",
+          "hour": 15,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "4:00 PM",
+          "hour": 16,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "1:00 PM",
+          "hour": 13,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "2:00 PM",
+          "hour": 14,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "4:00 PM",
+          "hour": 16,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "5:00 PM",
+          "hour": 17,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "6:00 PM",
+          "hour": 18,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "8:00 PM",
+          "hour": 20,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "10:00 PM",
+          "hour": 22,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "1:00 PM",
+          "hour": 13,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "2:00 PM",
+          "hour": 14,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "4:00 PM",
+          "hour": 16,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "5:00 PM",
+          "hour": 17,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "6:00 PM",
+          "hour": 18,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "8:00 PM",
+          "hour": 20,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "10:00 PM",
+          "hour": 22,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "1:00 PM",
+          "hour": 13,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "2:00 PM",
+          "hour": 14,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "4:00 PM",
+          "hour": 16,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "5:00 PM",
+          "hour": 17,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "6:00 PM",
+          "hour": 18,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "8:00 PM",
+          "hour": 20,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "10:00 PM",
+          "hour": 22,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "2:00 PM",
+          "hour": 14,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "3:00 PM",
+          "hour": 15,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "4:00 PM",
+          "hour": 16,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "2:00 PM",
+          "hour": 14,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "3:00 PM",
+          "hour": 15,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "4:00 PM",
+          "hour": 16,
+          "venue": "Vandeveer, The Dairy",
+          "isMatineePass": false
+        }
       ],
       "creatorRole": "Lead Artist",
       "directors": [

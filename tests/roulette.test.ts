@@ -49,13 +49,21 @@ describe("Blind Roulette candidate selection", () => {
     f1: { status: "must_see", updatedAt: "2026-12-14T18:00:00.000Z" },
   };
 
-  it("includes only unreviewed feature films by default and optionally expands to non-features", () => {
+  it("includes only unreviewed feature films by default, optionally expands to non-features, and supports Matinee Pass filtering", () => {
     expect(getRoulettePool(catalog, reviews).map((f) => f.id)).toEqual(["f2", "f3"]);
     expect(getRoulettePool(catalog, reviews, true).map((f) => f.id)).toEqual([
       "f2",
       "f3",
       "e1",
     ]);
+
+    const withMatinee = catalog.map((f) => ({
+      ...f,
+      hasMatinee: f.id === "f3",
+    }));
+    expect(
+      getRoulettePool(withMatinee, reviews, false, true).map((f) => f.id),
+    ).toEqual(["f3"]);
   });
 
   it("avoids repeating excludeId when alternatives exist and returns null on empty pool", () => {

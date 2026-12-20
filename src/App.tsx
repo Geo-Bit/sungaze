@@ -8,6 +8,7 @@ import type {
 } from "./types/film.ts";
 import {
   DEFAULT_FILTERS,
+  SCHEDULE_LABELS,
   extractFilterFacets,
   filterAndSortFilms,
   type FilterState,
@@ -362,6 +363,12 @@ export const App: React.FC<AppProps> = ({ initialProgram }) => {
       } else if (key === "q") {
         e.preventDefault();
         setQueueOpen(true);
+      } else if (key === "m" && facets.hasAnyMatinee) {
+        e.preventDefault();
+        setFilters((prev) => ({
+          ...prev,
+          schedule: prev.schedule === "matinee_pass" ? "all" : "matinee_pass",
+        }));
       } else if (key === "r") {
         e.preventDefault();
         setRouletteOpen(true);
@@ -387,19 +394,30 @@ export const App: React.FC<AppProps> = ({ initialProgram }) => {
     goNext,
     handleUndo,
     undoStack.length,
+    facets.hasAnyMatinee,
   ]);
 
   const activeFilterLabel = useMemo(() => {
     const parts: string[] = [];
     if (filters.status !== "all") parts.push(filters.status.replace("_", " "));
+    if (filters.schedule !== "all") {
+      parts.push(
+        filters.schedule === "matinee_pass"
+          ? "☀ Matinee Pass"
+          : SCHEDULE_LABELS[filters.schedule],
+      );
+    }
+    if (filters.day !== "all") {
+      const dayMatch = facets.days.find((d) => d.date === filters.day);
+      parts.push(dayMatch?.label ?? filters.day);
+    }
     if (filters.section !== "all") parts.push(filters.section);
     if (filters.genre !== "all") parts.push(filters.genre);
     if (filters.category !== "all") parts.push(filters.category.replace("_", " "));
     if (filters.hasTrailerOnly) parts.push("trailers");
-    if (filters.matineeOnly) parts.push("matinee");
     if (filters.search.trim()) parts.push(`“${filters.search.trim()}”`);
     return parts.length > 0 ? `Filtered: ${parts.join(" · ")}` : null;
-  }, [filters]);
+  }, [filters, facets.days]);
 
   // Separate real saved votes from unvoted draft notes
   const savedReview = currentFilm ? reviews[currentFilm.id] : undefined;
@@ -484,6 +502,14 @@ export const App: React.FC<AppProps> = ({ initialProgram }) => {
         totalCatalog={allFilms.length}
         counts={counts}
         activeFilterLabel={activeFilterLabel}
+        hasAnyMatinee={facets.hasAnyMatinee}
+        matineeActive={filters.schedule === "matinee_pass"}
+        onToggleMatinee={() =>
+          setFilters((prev) => ({
+            ...prev,
+            schedule: prev.schedule === "matinee_pass" ? "all" : "matinee_pass",
+          }))
+        }
         onOpenQueue={() => setQueueOpen(true)}
         onOpenRoulette={() => setRouletteOpen(true)}
         onOpenSession={() => setSessionOpen(true)}
@@ -547,6 +573,8 @@ export const App: React.FC<AppProps> = ({ initialProgram }) => {
         open={rouletteOpen}
         films={allFilms}
         reviews={reviews}
+        hasAnyMatinee={facets.hasAnyMatinee}
+        defaultMatineeOnly={filters.schedule === "matinee_pass"}
         onLockPick={handleLockRoulette}
         onUnlockPick={handleUnlockRoulette}
         onClose={() => setRouletteOpen(false)}

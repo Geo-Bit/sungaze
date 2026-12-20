@@ -14,10 +14,11 @@ An **Alpine Dusk Cinema** static web app for exploring, watching trailers, and t
 - **Couch-Ready Keyboard Flow**:
   - `1` / `2` / `3` — Flag **★ Must See**, **✓ Interested**, or **✕ Pass** and advance
   - `←` / `→` (or `K` / `J`) — Browse previous / next film
-  - `Space` — Toggle inline trailer player
+  - `Space` — Toggle inline trailer / clip player
   - `N` — Focus 1-line note field
-  - `Q` — Open Queue, Filters & Shortlist drawer
-  - `R` — Open **🎲 Blind Roulette** (spoiler-free wildcard picker from unreviewed features)
+  - `M` — Toggle **☀ Matinee Pass** filter (Jan 25–29, before 5 PM MT)
+  - `Q` — Open Queue, Scheduling & Filters drawer (filter by Time of Day, Festival Day, Section, Genre, Format, or Online)
+  - `R` — Open **🎲 Blind Roulette** (spoiler-free wildcard picker, with optional Matinee Pass filter)
   - `S` — Open **Save / Load / Share** modal
   - `Z` — Undo last vote
 - **Multi-Session Persistence & Portability**:

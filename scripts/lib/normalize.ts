@@ -245,6 +245,7 @@ export function normalizeFilm(raw: RawFilm): NormalizedFilm {
     availableOnline,
     hasMatinee: raw.hasMatinee,
     screenings: raw.screenings,
+    screeningSlots: raw.screeningSlots,
     creatorRole,
     creatorNames,
     cast: splitNames(raw.cast),

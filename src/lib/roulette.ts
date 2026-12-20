@@ -4,10 +4,12 @@ export function getRoulettePool(
   films: EnrichedFilm[],
   reviews: Record<string, FilmReview>,
   includeNonFeatures = false,
+  matineePassOnly = false,
 ): EnrichedFilm[] {
   return films.filter((film) => {
     if (reviews[film.id]) return false;
     if (!includeNonFeatures && film.category !== "feature") return false;
+    if (matineePassOnly && !film.hasMatinee) return false;
     return true;
   });
 }

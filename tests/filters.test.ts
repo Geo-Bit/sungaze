@@ -135,10 +135,91 @@ describe("queue filtering and sorting", () => {
     ).toEqual(["2", "3", "1"]);
   });
 
-  it("extracts sorted unique sections and genres", () => {
+  it("extracts sorted unique sections, genres, and festival days", () => {
     const facets = extractFilterFacets(catalog);
     expect(facets.sections).toContain("Premieres");
     expect(facets.genres).toEqual(["Comedy", "Drama", "Horror"]);
     expect(facets.hasAnyMatinee).toBe(false);
+    expect(facets.days).toEqual([]);
+  });
+
+  it("composes schedule time-of-day, Matinee Pass, Online, and specific festival day filters accurately", () => {
+    const scheduled = [
+      makeFilm({
+        id: "mat",
+        name: "Matinee Feature",
+        hasMatinee: true,
+        availableOnline: false,
+        screeningSlots: [
+          {
+            date: "2027-01-25",
+            dayLabel: "Mon, Jan 25",
+            timeLabel: "10:00 AM",
+            hour: 10,
+            venue: "Boulder Theater",
+            isMatineePass: true,
+          },
+          {
+            date: "2027-01-27",
+            dayLabel: "Wed, Jan 27",
+            timeLabel: "8:00 PM",
+            hour: 20,
+            venue: "Casey",
+            isMatineePass: false,
+          },
+        ],
+      }),
+      makeFilm({
+        id: "eve",
+        name: "Evening Online Feature",
+        hasMatinee: false,
+        availableOnline: true,
+        screeningSlots: [
+          {
+            date: "2027-01-27",
+            dayLabel: "Wed, Jan 27",
+            timeLabel: "2:00 PM",
+            hour: 14,
+            venue: "Macky Auditorium",
+            isMatineePass: false,
+          },
+        ],
+      }),
+    ];
+
+    expect(
+      filterAndSortFilms(scheduled, {}, { ...DEFAULT_FILTERS, schedule: "matinee_pass" }).map(
+        (f) => f.id,
+      ),
+    ).toEqual(["mat"]);
+
+    expect(
+      filterAndSortFilms(scheduled, {}, { ...DEFAULT_FILTERS, schedule: "online" }).map(
+        (f) => f.id,
+      ),
+    ).toEqual(["eve"]);
+
+    // Morning + Wed Jan 27 must require the SAME slot (mat has Mon morning + Wed evening, so neither qualifies)
+    expect(
+      filterAndSortFilms(
+        scheduled,
+        {},
+        { ...DEFAULT_FILTERS, schedule: "morning", day: "2027-01-27" },
+      ).map((f) => f.id),
+    ).toEqual([]);
+
+    // Afternoon + Wed Jan 27 matches eve
+    expect(
+      filterAndSortFilms(
+        scheduled,
+        {},
+        { ...DEFAULT_FILTERS, schedule: "afternoon", day: "2027-01-27" },
+      ).map((f) => f.id),
+    ).toEqual(["eve"]);
+
+    const facets = extractFilterFacets(scheduled);
+    expect(facets.hasAnyMatinee).toBe(true);
+    expect(facets.hasAnySchedule).toBe(true);
+    expect(facets.days.map((d) => d.date)).toEqual(["2027-01-25", "2027-01-27"]);
   });
 });

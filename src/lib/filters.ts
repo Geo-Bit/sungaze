@@ -3,18 +3,42 @@ import type {
   FilmCategory,
   FilmReview,
   ReviewStatus,
+  ScreeningSlot,
 } from "../types/film.ts";
 
 export type StatusFilter = "unreviewed" | "all" | "shortlist" | ReviewStatus;
 export type SortMode = "priority" | "section" | "runtime_asc" | "title_asc";
+export type ScheduleFilter =
+  | "all"
+  | "matinee_pass"
+  | "morning"
+  | "afternoon"
+  | "evening"
+  | "online";
+
+export interface DayFacet {
+  date: string;
+  label: string;
+  isMatineeWindow: boolean;
+}
+
+export interface FilterFacets {
+  sections: string[];
+  genres: string[];
+  days: DayFacet[];
+  hasAnyMatinee: boolean;
+  hasAnySchedule: boolean;
+  hasAnyOnline: boolean;
+}
 
 export interface FilterState {
   status: StatusFilter;
   section: string;
   genre: string;
   category: "all" | FilmCategory;
+  schedule: ScheduleFilter;
+  day: string;
   hasTrailerOnly: boolean;
-  matineeOnly: boolean;
   search: string;
   sort: SortMode;
 }
@@ -24,10 +48,20 @@ export const DEFAULT_FILTERS: FilterState = {
   section: "all",
   genre: "all",
   category: "all",
+  schedule: "all",
+  day: "all",
   hasTrailerOnly: false,
-  matineeOnly: false,
   search: "",
   sort: "priority",
+};
+
+export const SCHEDULE_LABELS: Record<ScheduleFilter, string> = {
+  all: "All Schedules",
+  matinee_pass: "Matinee Pass (Jan 25–29, <5 PM)",
+  morning: "Morning (Before 12 PM)",
+  afternoon: "Afternoon (12–5 PM)",
+  evening: "Evening (5 PM+)",
+  online: "Available Online",
 };
 
 const SECTION_TIER_ORDER = [
@@ -56,19 +90,80 @@ function getSectionTierIndex(sections: string[]): number {
   return best;
 }
 
-export function extractFilterFacets(films: EnrichedFilm[]): {
-  sections: string[];
-  genres: string[];
-  hasAnyMatinee: boolean;
-} {
+export function slotMatchesTimeWindow(
+  slot: ScreeningSlot,
+  schedule: ScheduleFilter,
+): boolean {
+  switch (schedule) {
+    case "matinee_pass":
+      return slot.isMatineePass;
+    case "morning":
+      return slot.hour < 12;
+    case "afternoon":
+      return slot.hour >= 12 && slot.hour < 17;
+    case "evening":
+      return slot.hour >= 17;
+    case "all":
+    case "online":
+    default:
+      return true;
+  }
+}
+
+export function filmMatchesSchedule(
+  film: EnrichedFilm,
+  schedule: ScheduleFilter,
+  day: string,
+): boolean {
+  if (schedule === "online") {
+    if (!film.availableOnline) return false;
+    if (day === "all") return true;
+    return (film.screeningSlots ?? []).some((slot) => slot.date === day);
+  }
+
+  const slots = film.screeningSlots ?? [];
+
+  if (day !== "all") {
+    // Require the SAME screening slot to satisfy both the selected day and time window
+    return slots.some(
+      (slot) => slot.date === day && slotMatchesTimeWindow(slot, schedule),
+    );
+  }
+
+  if (schedule === "all") return true;
+  if (schedule === "matinee_pass") {
+    return slots.length > 0
+      ? slots.some((slot) => slot.isMatineePass)
+      : Boolean(film.hasMatinee);
+  }
+
+  return slots.some((slot) => slotMatchesTimeWindow(slot, schedule));
+}
+
+export function extractFilterFacets(films: EnrichedFilm[]): FilterFacets {
   const sectionSet = new Set<string>();
   const genreSet = new Set<string>();
+  const dayMap = new Map<string, DayFacet>();
   let hasAnyMatinee = false;
+  let hasAnySchedule = false;
+  let hasAnyOnline = false;
 
   for (const film of films) {
     for (const s of film.sections) sectionSet.add(s);
     for (const g of film.genres) genreSet.add(g);
     if (film.hasMatinee) hasAnyMatinee = true;
+    if (film.availableOnline) hasAnyOnline = true;
+    for (const slot of film.screeningSlots ?? []) {
+      hasAnySchedule = true;
+      if (!dayMap.has(slot.date)) {
+        dayMap.set(slot.date, {
+          date: slot.date,
+          label: slot.dayLabel,
+          isMatineeWindow:
+            slot.date >= "2027-01-25" && slot.date <= "2027-01-29",
+        });
+      }
+    }
   }
 
   const sections = Array.from(sectionSet).sort((a, b) => {
@@ -81,8 +176,18 @@ export function extractFilterFacets(films: EnrichedFilm[]): {
   });
 
   const genres = Array.from(genreSet).sort((a, b) => a.localeCompare(b));
+  const days = Array.from(dayMap.values()).sort((a, b) =>
+    a.date.localeCompare(b.date),
+  );
 
-  return { sections, genres, hasAnyMatinee };
+  return {
+    sections,
+    genres,
+    days,
+    hasAnyMatinee,
+    hasAnySchedule,
+    hasAnyOnline,
+  };
 }
 
 export function filterAndSortFilms(
@@ -123,7 +228,7 @@ export function filterAndSortFilms(
     if (filters.hasTrailerOnly && !film.trailer) {
       return false;
     }
-    if (filters.matineeOnly && !film.hasMatinee) {
+    if (!filmMatchesSchedule(film, filters.schedule, filters.day)) {
       return false;
     }
 

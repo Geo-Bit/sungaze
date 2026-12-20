@@ -31,6 +31,17 @@ const mockProgram: EnrichedProgram = {
       language: "English",
       year: "2026",
       availableOnline: false,
+      hasMatinee: false,
+      screeningSlots: [
+        {
+          date: "2027-01-22",
+          dayLabel: "Fri, Jan 22",
+          timeLabel: "7:30 PM",
+          hour: 19,
+          venue: "Boulder Theater",
+          isMatineePass: false,
+        },
+      ],
       creatorRole: "Director",
       directors: [
         {
@@ -79,6 +90,17 @@ const mockProgram: EnrichedProgram = {
       language: "English",
       year: "2027",
       availableOnline: true,
+      hasMatinee: true,
+      screeningSlots: [
+        {
+          date: "2027-01-27",
+          dayLabel: "Wed, Jan 27",
+          timeLabel: "2:00 PM",
+          hour: 14,
+          venue: "Roe Green Theatre",
+          isMatineePass: true,
+        },
+      ],
       creatorRole: "Director",
       directors: [{ name: "Indie Auteur", previousWorks: [{ title: "Past Gem", year: "2022" }] }],
       cast: ["Lead Star"],
@@ -239,5 +261,28 @@ describe("Sungaze App integration", () => {
     const saved = JSON.parse(window.localStorage.getItem(STORAGE_KEY) || "{}");
     expect(saved.reviews["film-dennis"].status).toBe("must_see");
     expect(saved.reviews["film-dennis"].note).toBe("Imported note");
+  });
+
+  it("toggles Matinee Pass quick filter via TopBar button / M hotkey and filters by festival day in Queue drawer", async () => {
+    const user = userEvent.setup();
+    render(<App initialProgram={mockProgram} />);
+
+    // Initially on Dennis (evening only), Boulder Showtimes chip renders
+    expect(screen.getByRole("heading", { name: "Dennis" })).toBeInTheDocument();
+    expect(screen.getByText(/Fri, Jan 22 · 7:30 PM/)).toBeInTheDocument();
+
+    // Toggle Matinee Pass via TopBar button -> filters immediately to Second Feature (1 / 1)
+    const matineeBtn = screen.getByRole("button", { name: /Matinee Pass/i });
+    await user.click(matineeBtn);
+    expect(matineeBtn).toHaveAttribute("aria-pressed", "true");
+    expect(screen.getByRole("heading", { name: "Second Feature" })).toBeInTheDocument();
+    expect(screen.getByText(/Wed, Jan 27 · 2:00 PM/)).toBeInTheDocument();
+    expect(screen.getByLabelText("Queue position")).toHaveTextContent("1 / 1");
+
+    // Open Queue drawer and verify Schedule + Festival Day selectors reflect active Matinee filter
+    await user.click(screen.getByRole("button", { name: /Queue & Filters/i }));
+    expect(screen.getByLabelText("Filter by schedule")).toHaveValue("matinee_pass");
+    await user.selectOptions(screen.getByLabelText("Filter by festival day"), "2027-01-22");
+    expect(screen.getByText(/No films match the current filters/i)).toBeInTheDocument();
   });
 });

@@ -60,10 +60,12 @@ export const ScreeningStage: React.FC<ScreeningStageProps> = ({
   onSelectVideo,
 }) => {
   const [expandedSynopsis, setExpandedSynopsis] = useState(false);
+  const [expandedShowtimes, setExpandedShowtimes] = useState(false);
   const [revealedBlind, setRevealedBlind] = useState(false);
 
   useEffect(() => {
     setExpandedSynopsis(false);
+    setExpandedShowtimes(false);
     setRevealedBlind(false);
   }, [film.id]);
 
@@ -118,8 +120,21 @@ export const ScreeningStage: React.FC<ScreeningStageProps> = ({
     (c) => Boolean(c.imageUrl) || Boolean(c.knownFor),
   );
   const keyCrew = film.keyCrew ?? [];
+  const allSlots = film.screeningSlots ?? [];
+  // Prioritize Matinee Pass slots first so the group spots eligible times at a glance
+  const orderedSlots = [
+    ...allSlots.filter((s) => s.isMatineePass),
+    ...allSlots.filter((s) => !s.isMatineePass),
+  ];
+  const visibleSlots = expandedShowtimes
+    ? orderedSlots
+    : orderedSlots.slice(0, 3);
+  const hiddenSlotCount = orderedSlots.length - visibleSlots.length;
   const hasCreditsBlock =
-    film.directors.length > 0 || film.cast.length > 0 || keyCrew.length > 0;
+    film.directors.length > 0 ||
+    film.cast.length > 0 ||
+    keyCrew.length > 0 ||
+    orderedSlots.length > 0;
 
   return (
     <article className="screening-stage" key={film.id}>
@@ -250,6 +265,57 @@ export const ScreeningStage: React.FC<ScreeningStageProps> = ({
                       {item.names.join(", ")}
                     </span>
                   ))}
+                </div>
+              </div>
+            )}
+
+            {orderedSlots.length > 0 && (
+              <div className="crew-divider">
+                <div className="cast-section-label" style={{ marginBottom: 2 }}>
+                  Boulder Showtimes
+                </div>
+                <div className="showtime-chips">
+                  {visibleSlots.map((slot, idx) => (
+                    <span
+                      key={`${slot.date}-${slot.timeLabel}-${slot.venue ?? idx}`}
+                      className={`showtime-chip${slot.isMatineePass ? " matinee" : ""}`}
+                      title={
+                        slot.isMatineePass
+                          ? "Eligible for Sundance 2027 Matinee Pass (Jan 25–29, before 5 PM MT)"
+                          : "Public in-person Boulder screening"
+                      }
+                    >
+                      {slot.isMatineePass && (
+                        <span className="showtime-sun" aria-label="Matinee Pass">
+                          ☀
+                        </span>
+                      )}
+                      <strong>
+                        {slot.dayLabel} · {slot.timeLabel}
+                      </strong>
+                      {slot.venue && (
+                        <span className="showtime-venue">{slot.venue}</span>
+                      )}
+                    </span>
+                  ))}
+                  {hiddenSlotCount > 0 && (
+                    <button
+                      type="button"
+                      className="showtime-more-btn"
+                      onClick={() => setExpandedShowtimes(true)}
+                    >
+                      +{hiddenSlotCount} more
+                    </button>
+                  )}
+                  {expandedShowtimes && orderedSlots.length > 3 && (
+                    <button
+                      type="button"
+                      className="showtime-more-btn"
+                      onClick={() => setExpandedShowtimes(false)}
+                    >
+                      Show fewer
+                    </button>
+                  )}
                 </div>
               </div>
             )}

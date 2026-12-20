@@ -47,6 +47,15 @@ export interface KeyCrewCredit {
   highlight?: boolean;
 }
 
+export interface ScreeningSlot {
+  date: string;
+  dayLabel: string;
+  timeLabel: string;
+  hour: number;
+  venue?: string;
+  isMatineePass: boolean;
+}
+
 export interface PriorityBreakdown {
   section: number;
   pedigree: number;
@@ -71,6 +80,7 @@ export interface EnrichedFilm {
   availableOnline: boolean;
   hasMatinee?: boolean;
   screenings?: string[];
+  screeningSlots?: ScreeningSlot[];
   creatorRole: CreatorRole;
   directors: DirectorProfile[];
   cast: string[];

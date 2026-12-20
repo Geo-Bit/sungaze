@@ -1,6 +1,12 @@
 import React from "react";
 import type { EnrichedFilm, FilmReview } from "../types/film.ts";
-import type { FilterState, SortMode, StatusFilter } from "../lib/filters.ts";
+import type {
+  FilterFacets,
+  FilterState,
+  ScheduleFilter,
+  SortMode,
+  StatusFilter,
+} from "../lib/filters.ts";
 
 interface QueueDrawerProps {
   open: boolean;
@@ -9,7 +15,7 @@ interface QueueDrawerProps {
   reviews: Record<string, FilmReview>;
   currentFilmId: string | null;
   filters: FilterState;
-  facets: { sections: string[]; genres: string[]; hasAnyMatinee: boolean };
+  facets: FilterFacets;
   onChangeFilters: (next: FilterState) => void;
   onResetFilters: () => void;
   onSelectFilm: (filmId: string) => void;
@@ -160,6 +166,50 @@ export const QueueDrawer: React.FC<QueueDrawerProps> = ({
               <option value="runtime_asc">Sort: Shortest Runtime</option>
               <option value="title_asc">Sort: Title (A–Z)</option>
             </select>
+
+            {(facets.hasAnyMatinee || facets.hasAnySchedule || facets.hasAnyOnline) && (
+              <select
+                className="control-select"
+                value={filters.schedule}
+                onChange={(e) =>
+                  update("schedule", e.target.value as ScheduleFilter)
+                }
+                aria-label="Filter by schedule"
+              >
+                <option value="all">All Screening Times</option>
+                {facets.hasAnyMatinee && (
+                  <option value="matinee_pass">
+                    ☀ Matinee Pass (Jan 25–29, &lt;5 PM)
+                  </option>
+                )}
+                {facets.hasAnySchedule && (
+                  <>
+                    <option value="morning">Morning (Before 12 PM)</option>
+                    <option value="afternoon">Afternoon (12–5 PM)</option>
+                    <option value="evening">Evening (5 PM+)</option>
+                  </>
+                )}
+                {facets.hasAnyOnline && (
+                  <option value="online">Available Online</option>
+                )}
+              </select>
+            )}
+
+            {facets.days.length > 0 && (
+              <select
+                className="control-select"
+                value={filters.day}
+                onChange={(e) => update("day", e.target.value)}
+                aria-label="Filter by festival day"
+              >
+                <option value="all">All Festival Days</option>
+                {facets.days.map((d) => (
+                  <option key={d.date} value={d.date}>
+                    {d.isMatineeWindow ? `☀ ${d.label}` : d.label}
+                  </option>
+                ))}
+              </select>
+            )}
           </div>
 
           <div className="checkbox-row">
@@ -172,17 +222,6 @@ export const QueueDrawer: React.FC<QueueDrawerProps> = ({
                 />
                 Has trailer only
               </label>
-
-              {facets.hasAnyMatinee && (
-                <label className="checkbox-label">
-                  <input
-                    type="checkbox"
-                    checked={filters.matineeOnly}
-                    onChange={(e) => update("matineeOnly", e.target.checked)}
-                  />
-                  Matinee screenings
-                </label>
-              )}
             </div>
 
             <button
@@ -232,6 +271,14 @@ export const QueueDrawer: React.FC<QueueDrawerProps> = ({
                     </div>
                   </div>
                   <div className="queue-row-badges">
+                    {film.hasMatinee && (
+                      <span
+                        title="Matinee Pass eligible (Jan 25–29, <5 PM MT)"
+                        style={{ color: "var(--mint)" }}
+                      >
+                        ☀
+                      </span>
+                    )}
                     {!isBlind && film.trailer && (
                       <span title="Official trailer available" style={{ color: "var(--amber-soft)" }}>
                         ▶

@@ -1,5 +1,5 @@
 import fs from "node:fs";
-import type { TrailerInfo } from "../../src/types/film.ts";
+import type { ScreeningSlot, TrailerInfo } from "../../src/types/film.ts";
 import type { RawFilm, RawProgramFile } from "./types.ts";
 
 export function parseTrailerUrl(
@@ -76,6 +76,8 @@ export interface EventiveEventRecord {
 
 function getBoulderDateParts(isoTime: string): {
   dateStr: string;
+  dayLabel: string;
+  timeLabel: string;
   hour24: number;
   label: string;
 } | null {
@@ -96,16 +98,20 @@ function getBoulderDateParts(isoTime: string): {
   const dateStr = `${map.year}-${map.month}-${map.day}`;
   const hour24 = Number(map.hour) % 24;
 
-  const label = new Intl.DateTimeFormat("en-US", {
+  const dayLabel = new Intl.DateTimeFormat("en-US", {
     timeZone: "America/Denver",
     weekday: "short",
     month: "short",
     day: "numeric",
+  }).format(dt);
+
+  const timeLabel = new Intl.DateTimeFormat("en-US", {
+    timeZone: "America/Denver",
     hour: "numeric",
     minute: "2-digit",
   }).format(dt);
 
-  return { dateStr, hour24, label };
+  return { dateStr, dayLabel, timeLabel, hour24, label: `${dayLabel}, ${timeLabel}` };
 }
 
 /**
@@ -182,18 +188,27 @@ export function mergeEventiveData(
   // Group public in-person Jan 2027 Boulder screenings per film ID
   const screeningsByFilm = new Map<
     string,
-    Array<{ iso: string; label: string; matinee: boolean }>
+    Array<{ iso: string; label: string; slot: ScreeningSlot }>
   >();
 
   for (const ev of evEvents) {
     if (!isPublicInPersonScreening(ev) || !ev.start_time) continue;
     const parts = getBoulderDateParts(ev.start_time);
     if (!parts) continue;
-    const venue = ev.venue?.name ? ` · ${ev.venue.name}` : "";
+    const venueName = ev.venue?.name?.trim() || undefined;
+    const isMatineePass = isBoulderMatineeScreening(ev.start_time);
+    const slot: ScreeningSlot = {
+      date: parts.dateStr,
+      dayLabel: parts.dayLabel,
+      timeLabel: parts.timeLabel,
+      hour: parts.hour24,
+      ...(venueName ? { venue: venueName } : {}),
+      isMatineePass,
+    };
     const entry = {
       iso: ev.start_time,
-      label: `${parts.label}${venue}`,
-      matinee: isBoulderMatineeScreening(ev.start_time),
+      label: `${parts.label}${venueName ? ` · ${venueName}` : ""}`,
+      slot,
     };
 
     for (const ref of ev.films ?? []) {
@@ -226,19 +241,30 @@ export function mergeEventiveData(
     const filmScreenings = (screeningsByFilm.get(film.id) ?? []).sort((a, b) =>
       a.iso.localeCompare(b.iso),
     );
-    const matineeLabels = filmScreenings
-      .filter((s) => s.matinee)
+
+    // Deduplicate identical date+time+venue slots
+    const seenSlots = new Set<string>();
+    const uniqueScreenings = filmScreenings.filter((s) => {
+      const k = `${s.slot.date}|${s.slot.timeLabel}|${s.slot.venue ?? ""}`;
+      if (seenSlots.has(k)) return false;
+      seenSlots.add(k);
+      return true;
+    });
+
+    const screeningSlots = uniqueScreenings.map((s) => s.slot);
+    const matineeLabels = uniqueScreenings
+      .filter((s) => s.slot.isMatineePass)
       .map((s) => s.label);
     const hasMatinee =
-      filmScreenings.length > 0 ? matineeLabels.length > 0 : film.hasMatinee;
+      uniqueScreenings.length > 0 ? matineeLabels.length > 0 : film.hasMatinee;
     const screenings =
       matineeLabels.length > 0
         ? matineeLabels
-        : filmScreenings.length > 0
-          ? filmScreenings.slice(0, 4).map((s) => s.label)
+        : uniqueScreenings.length > 0
+          ? uniqueScreenings.slice(0, 4).map((s) => s.label)
           : film.screenings;
 
-    if (liveTrailer || filmScreenings.length > 0 || stillImages.length > 1) {
+    if (liveTrailer || uniqueScreenings.length > 0 || stillImages.length > 1) {
       updatedAny = true;
     }
 
@@ -247,6 +273,7 @@ export function mergeEventiveData(
       trailerUrl: liveTrailer || film.trailerUrl,
       stillImages,
       ...(screenings?.length ? { screenings } : {}),
+      ...(screeningSlots.length ? { screeningSlots } : {}),
       ...(hasMatinee !== undefined ? { hasMatinee } : {}),
     };
   });

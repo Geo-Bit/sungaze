@@ -13,6 +13,9 @@ interface TopBarProps {
   totalCatalog: number;
   counts: ReviewCounts;
   activeFilterLabel: string | null;
+  hasAnyMatinee: boolean;
+  matineeActive: boolean;
+  onToggleMatinee: () => void;
   onOpenQueue: () => void;
   onOpenRoulette: () => void;
   onOpenSession: () => void;
@@ -24,6 +27,9 @@ export const TopBar: React.FC<TopBarProps> = ({
   totalCatalog,
   counts,
   activeFilterLabel,
+  hasAnyMatinee,
+  matineeActive,
+  onToggleMatinee,
   onOpenQueue,
   onOpenRoulette,
   onOpenSession,
@@ -58,6 +64,18 @@ export const TopBar: React.FC<TopBarProps> = ({
             🎲 {counts.roulette}
           </span>
         </div>
+
+        {hasAnyMatinee && (
+          <button
+            type="button"
+            className={`nav-btn accent-mint${matineeActive ? " active" : ""}`}
+            aria-pressed={matineeActive}
+            onClick={onToggleMatinee}
+            title="Filter to Sundance 2027 Matinee Pass screenings (Jan 25–29, before 5 PM MT)"
+          >
+            ☀ Matinee Pass <span className="kbd-hint">M</span>
+          </button>
+        )}
 
         <button
           type="button"

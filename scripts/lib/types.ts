@@ -4,6 +4,7 @@ import type {
   FilmCategory,
   KeyCrewCredit,
   MeetTheArtistVideo,
+  ScreeningSlot,
   TrailerInfo,
 } from "../../src/types/film.ts";
 
@@ -31,6 +32,7 @@ export interface RawFilm {
   trailerUrl: string;
   hasMatinee?: boolean;
   screenings?: string[];
+  screeningSlots?: ScreeningSlot[];
 }
 
 export interface RawProgramFile {
@@ -55,6 +57,7 @@ export interface NormalizedFilm {
   availableOnline: boolean;
   hasMatinee?: boolean;
   screenings?: string[];
+  screeningSlots?: ScreeningSlot[];
   creatorRole: CreatorRole;
   creatorNames: string[];
   cast: string[];

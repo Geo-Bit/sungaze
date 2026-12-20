@@ -6,6 +6,8 @@ interface RouletteModalProps {
   open: boolean;
   films: EnrichedFilm[];
   reviews: Record<string, FilmReview>;
+  hasAnyMatinee: boolean;
+  defaultMatineeOnly: boolean;
   onLockPick: (filmId: string) => void;
   onUnlockPick: (filmId: string) => void;
   onClose: () => void;
@@ -15,17 +17,26 @@ export const RouletteModal: React.FC<RouletteModalProps> = ({
   open,
   films,
   reviews,
+  hasAnyMatinee,
+  defaultMatineeOnly,
   onLockPick,
   onUnlockPick,
   onClose,
 }) => {
   const [includeNonFeatures, setIncludeNonFeatures] = useState(false);
+  const [matineeOnly, setMatineeOnly] = useState(defaultMatineeOnly);
   const [candidateId, setCandidateId] = useState<string | null>(null);
   const [peeked, setPeeked] = useState(false);
 
+  useEffect(() => {
+    if (open) {
+      setMatineeOnly(defaultMatineeOnly);
+    }
+  }, [open, defaultMatineeOnly]);
+
   const pool = useMemo(
-    () => getRoulettePool(films, reviews, includeNonFeatures),
-    [films, reviews, includeNonFeatures],
+    () => getRoulettePool(films, reviews, includeNonFeatures, matineeOnly),
+    [films, reviews, includeNonFeatures, matineeOnly],
   );
 
   const lockedPicks = useMemo(
@@ -97,14 +108,26 @@ export const RouletteModal: React.FC<RouletteModalProps> = ({
             <span className="pill pill-status-roulette">
               {lockedPicks.length} of ~2 Blind Wildcards Locked
             </span>
-            <label className="checkbox-label">
-              <input
-                type="checkbox"
-                checked={includeNonFeatures}
-                onChange={(e) => setIncludeNonFeatures(e.target.checked)}
-              />
-              Include Episodic, Shorts &amp; New Frontier ({pool.length} left)
-            </label>
+            <div style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
+              {hasAnyMatinee && (
+                <label className="checkbox-label">
+                  <input
+                    type="checkbox"
+                    checked={matineeOnly}
+                    onChange={(e) => setMatineeOnly(e.target.checked)}
+                  />
+                  ☀ Matinee Pass only
+                </label>
+              )}
+              <label className="checkbox-label">
+                <input
+                  type="checkbox"
+                  checked={includeNonFeatures}
+                  onChange={(e) => setIncludeNonFeatures(e.target.checked)}
+                />
+                Include non-features ({pool.length} left)
+              </label>
+            </div>
           </div>
 
           {candidate ? (
@@ -113,6 +136,9 @@ export const RouletteModal: React.FC<RouletteModalProps> = ({
                 <span className="pill pill-section">
                   {candidate.sections.join(" · ")}
                 </span>
+                {candidate.hasMatinee && (
+                  <span className="pill pill-online">☀ Matinee Pass</span>
+                )}
                 {candidate.runtime > 0 && (
                   <span className="pill pill-meta">{candidate.runtime} min</span>
                 )}

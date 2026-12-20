@@ -374,6 +374,9 @@ export async function enrichProgram(
       availableOnline: film.availableOnline,
       ...(film.hasMatinee !== undefined ? { hasMatinee: film.hasMatinee } : {}),
       ...(film.screenings?.length ? { screenings: film.screenings } : {}),
+      ...(film.screeningSlots?.length
+        ? { screeningSlots: film.screeningSlots }
+        : {}),
       creatorRole: film.creatorRole,
       directors,
       cast: film.cast,
