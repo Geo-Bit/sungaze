@@ -1,4 +1,10 @@
-import type { FilmReview, ReviewStatus, SessionSnapshot } from "../types/film.ts";
+import type {
+  FilmReview,
+  PlannerConfig,
+  ReviewStatus,
+  SessionSnapshot,
+} from "../types/film.ts";
+import { normalizePlannerConfig } from "./scheduler.ts";
 
 export const STORAGE_KEY = "sungaze:sundance-2027:v1";
 
@@ -55,6 +61,10 @@ export function loadLocalSession(validIds?: Set<string>): SessionSnapshot {
         ? parsed.currentFilmId
         : null;
 
+    const planner: PlannerConfig | undefined = parsed.planner
+      ? normalizePlannerConfig(parsed.planner, [], validIds)
+      : undefined;
+
     return {
       version: 1,
       exportedAt:
@@ -63,6 +73,7 @@ export function loadLocalSession(validIds?: Set<string>): SessionSnapshot {
           : new Date().toISOString(),
       currentFilmId,
       reviews,
+      ...(planner ? { planner } : {}),
     };
   } catch {
     return createEmptySnapshot();

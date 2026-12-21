@@ -123,9 +123,32 @@ export interface FilmReview {
   updatedAt: string;
 }
 
+export type TimeBoundaryMode = "finish_by" | "start_before";
+
+export interface DayTimeWindow {
+  startMin: number;
+  endMin: number;
+}
+
+export interface PlannerConfig {
+  selectedDays: string[];
+  defaultWindow: DayTimeWindow;
+  dayOverrides: Record<string, DayTimeWindow>;
+  timeMode: TimeBoundaryMode;
+  bufferMinutes: number;
+  matineePassOnly: boolean;
+  maxTotalTickets: number | null;
+  maxPerDay: number | null;
+  includeInterested: boolean;
+  includeRoulette: boolean;
+  pinnedSlots: Record<string, string>;
+  excludedFilmIds: string[];
+}
+
 export interface SessionSnapshot {
   version: 1;
   exportedAt: string;
   currentFilmId: string | null;
   reviews: Record<string, FilmReview>;
+  planner?: PlannerConfig;
 }

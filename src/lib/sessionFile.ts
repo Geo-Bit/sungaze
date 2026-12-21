@@ -1,4 +1,5 @@
-import type { FilmReview, SessionSnapshot } from "../types/film.ts";
+import type { FilmReview, PlannerConfig, SessionSnapshot } from "../types/film.ts";
+import { normalizePlannerConfig } from "./scheduler.ts";
 import { isValidStatus } from "./storage.ts";
 
 export type ParseSessionResult =
@@ -13,12 +14,14 @@ export function buildExportFilename(date: Date = new Date()): string {
 export function serializeSessionFile(
   reviews: Record<string, FilmReview>,
   currentFilmId: string | null,
+  planner?: PlannerConfig,
 ): string {
   const snapshot: SessionSnapshot = {
     version: 1,
     exportedAt: new Date().toISOString(),
     currentFilmId,
     reviews,
+    ...(planner ? { planner } : {}),
   };
   return `${JSON.stringify(snapshot, null, 2)}\n`;
 }
@@ -90,6 +93,11 @@ export function parseSessionFile(
   const currentFilmId =
     typeof rawCursor === "string" && validFilmIds.has(rawCursor) ? rawCursor : null;
 
+  const planner =
+    record.planner && typeof record.planner === "object"
+      ? normalizePlannerConfig(record.planner, [], validFilmIds)
+      : undefined;
+
   return {
     ok: true,
     ignoredCount,
@@ -101,6 +109,7 @@ export function parseSessionFile(
           : new Date().toISOString(),
       currentFilmId,
       reviews,
+      ...(planner ? { planner } : {}),
     },
   };
 }

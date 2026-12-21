@@ -87,4 +87,33 @@ describe("flat-file JSON session export/import", () => {
       "sungaze-2027-2026-12-14.json",
     );
   });
+
+  it("round-trips optional planner configuration and strips unknown pinned film IDs", () => {
+    const reviews: Record<string, FilmReview> = {
+      f1: { status: "must_see", updatedAt: "2026-12-21T08:00:00.000Z" },
+    };
+    const json = serializeSessionFile(reviews, "f1", {
+      selectedDays: ["2027-01-25", "2027-01-26"],
+      defaultWindow: { startMin: 660, endMin: 960 },
+      dayOverrides: { "2027-01-26": { startMin: 720, endMin: 1020 } },
+      timeMode: "finish_by",
+      bufferMinutes: 30,
+      matineePassOnly: true,
+      maxTotalTickets: 10,
+      maxPerDay: 2,
+      includeInterested: true,
+      includeRoulette: true,
+      pinnedSlots: { f1: "f1|2027-01-25|720", ghost: "ghost|2027-01-25|720" },
+      excludedFilmIds: ["f2", "ghost"],
+    });
+
+    const parsed = parseSessionFile(json, validIds);
+    expect(parsed.ok).toBe(true);
+    if (parsed.ok) {
+      expect(parsed.snapshot.planner?.selectedDays).toEqual(["2027-01-25", "2027-01-26"]);
+      expect(parsed.snapshot.planner?.maxTotalTickets).toBe(10);
+      expect(parsed.snapshot.planner?.pinnedSlots).toEqual({ f1: "f1|2027-01-25|720" });
+      expect(parsed.snapshot.planner?.excludedFilmIds).toEqual(["f2"]);
+    }
+  });
 });
