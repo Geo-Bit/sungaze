@@ -1,5 +1,10 @@
 import React, { useMemo, useRef, useState } from "react";
-import type { EnrichedFilm, FilmReview, SessionSnapshot } from "../types/film.ts";
+import type {
+  EnrichedFilm,
+  FilmReview,
+  PlannerConfig,
+  SessionSnapshot,
+} from "../types/film.ts";
 import {
   buildExportFilename,
   parseSessionFile,
@@ -12,6 +17,7 @@ interface SessionModalProps {
   films: EnrichedFilm[];
   reviews: Record<string, FilmReview>;
   currentFilmId: string | null;
+  plannerConfig?: PlannerConfig;
   onImportSession: (
     snapshot: SessionSnapshot,
     mode: "merge" | "replace",
@@ -25,6 +31,7 @@ export const SessionModal: React.FC<SessionModalProps> = ({
   films,
   reviews,
   currentFilmId,
+  plannerConfig,
   onImportSession,
   onClearAll,
   onClose,
@@ -51,7 +58,7 @@ export const SessionModal: React.FC<SessionModalProps> = ({
   if (!open) return null;
 
   const handleDownloadJson = () => {
-    const content = serializeSessionFile(reviews, currentFilmId);
+    const content = serializeSessionFile(reviews, currentFilmId, plannerConfig);
     const blob = new Blob([content], { type: "application/json" });
     const url = URL.createObjectURL(blob);
     const anchor = document.createElement("a");

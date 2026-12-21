@@ -285,4 +285,39 @@ describe("Sungaze App integration", () => {
     await user.selectOptions(screen.getByLabelText("Filter by festival day"), "2027-01-22");
     expect(screen.getByText(/No films match the current filters/i)).toBeInTheDocument();
   });
+
+  it("opens Schedule Planner, schedules Must See + Interested picks, applies availability constraints, and pins/removes slots", async () => {
+    const user = userEvent.setup();
+    render(<App initialProgram={mockProgram} />);
+
+    // Flag Dennis as Must See (Fri Jan 22, 7:30 PM) and Second Feature as Interested (Wed Jan 27, 2:00 PM)
+    fireEvent.keyDown(window, { key: "1" });
+    fireEvent.keyDown(window, { key: "2" });
+
+    // Switch to Planner mode via P hotkey
+    fireEvent.keyDown(window, { key: "p" });
+
+    // Both films appear scheduled on the calendar initially (default All Days, 8 AM - 11 PM)
+    expect(screen.getByRole("region", { name: "Schedule planner constraints" })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /Dennis/i })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /Second Feature/i })).toBeInTheDocument();
+
+    // Narrow default end time to 4:00 PM (960) -> Dennis (7:30 PM) moves to Unscheduled ("Outside Window") while Second Feature (2:00 PM - 3:39 PM) stays scheduled!
+    await user.selectOptions(screen.getByLabelText("Default available end time"), "960");
+    expect(screen.getByText("Outside Window")).toBeInTheDocument();
+
+    // Click Second Feature block -> opens Slot Inspector -> Pin it, then Remove it
+    await user.click(screen.getByRole("button", { name: /Second Feature/i }));
+    const inspector = screen.getByRole("region", { name: "Inspect Second Feature" });
+    expect(inspector).toBeInTheDocument();
+    await user.click(screen.getByRole("button", { name: /Pin Showing/i }));
+    expect(screen.getByRole("button", { name: /Unpin Showing/i })).toBeInTheDocument();
+
+    await user.click(screen.getByRole("button", { name: "Remove" }));
+    expect(screen.getByText("Removed")).toBeInTheDocument();
+
+    // Restore Second Feature from Unscheduled sidebar
+    await user.click(screen.getByRole("button", { name: /\+ Restore to Schedule/i }));
+    expect(screen.queryByText("Removed")).not.toBeInTheDocument();
+  });
 });

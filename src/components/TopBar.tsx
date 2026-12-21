@@ -7,7 +7,11 @@ export interface ReviewCounts {
   pass: number;
 }
 
+export type ViewMode = "screening" | "planner";
+
 interface TopBarProps {
+  viewMode: ViewMode;
+  onChangeViewMode: (mode: ViewMode) => void;
   positionIndex: number;
   totalInQueue: number;
   totalCatalog: number;
@@ -22,6 +26,8 @@ interface TopBarProps {
 }
 
 export const TopBar: React.FC<TopBarProps> = ({
+  viewMode,
+  onChangeViewMode,
   positionIndex,
   totalInQueue,
   totalCatalog,
@@ -36,6 +42,7 @@ export const TopBar: React.FC<TopBarProps> = ({
 }) => {
   const positionText =
     totalInQueue > 0 ? `${positionIndex + 1} / ${totalInQueue}` : `0 / ${totalCatalog}`;
+  const shortlistCount = counts.mustSee + counts.interested + counts.roulette;
 
   return (
     <header className="topbar">
@@ -44,11 +51,38 @@ export const TopBar: React.FC<TopBarProps> = ({
           <span>✦ SUNGAZE</span>
           <span className="brand-sub">BOULDER ’27</span>
         </div>
-        <span className="queue-counter" aria-label="Queue position">
-          {positionText}
-        </span>
-        {activeFilterLabel && (
-          <span className="filter-tag">{activeFilterLabel}</span>
+
+        <div className="mode-switcher" role="tablist" aria-label="App view mode">
+          <button
+            type="button"
+            role="tab"
+            aria-selected={viewMode === "screening"}
+            className={`mode-tab${viewMode === "screening" ? " active" : ""}`}
+            onClick={() => onChangeViewMode("screening")}
+          >
+            🎬 Screening
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={viewMode === "planner"}
+            className={`mode-tab${viewMode === "planner" ? " active" : ""}`}
+            onClick={() => onChangeViewMode("planner")}
+          >
+            📅 Planner{shortlistCount > 0 ? ` (${shortlistCount})` : ""}{" "}
+            <span className="kbd-hint">P</span>
+          </button>
+        </div>
+
+        {viewMode === "screening" && (
+          <>
+            <span className="queue-counter" aria-label="Queue position">
+              {positionText}
+            </span>
+            {activeFilterLabel && (
+              <span className="filter-tag">{activeFilterLabel}</span>
+            )}
+          </>
         )}
       </div>
 
@@ -65,7 +99,7 @@ export const TopBar: React.FC<TopBarProps> = ({
           </span>
         </div>
 
-        {hasAnyMatinee && (
+        {viewMode === "screening" && hasAnyMatinee && (
           <button
             type="button"
             className={`nav-btn accent-mint${matineeActive ? " active" : ""}`}
@@ -85,9 +119,11 @@ export const TopBar: React.FC<TopBarProps> = ({
           🎲 Blind Roulette <span className="kbd-hint">R</span>
         </button>
 
-        <button type="button" className="nav-btn" onClick={onOpenQueue}>
-          ☰ Queue &amp; Filters <span className="kbd-hint">Q</span>
-        </button>
+        {viewMode === "screening" && (
+          <button type="button" className="nav-btn" onClick={onOpenQueue}>
+            ☰ Queue &amp; Filters <span className="kbd-hint">Q</span>
+          </button>
+        )}
 
         <button
           type="button"

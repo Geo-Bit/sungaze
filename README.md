@@ -10,6 +10,7 @@ An **Alpine Dusk Cinema** static web app for exploring, watching trailers, and t
   - **Sundance "Meet the Artist 2027"**: Automatically detects and embeds official Sundance Institute filmmaker intro videos.
   - **Cast Portrait Strip + "Known For"**: Circular actor headshots with a recognizable credit (via TMDB when configured, or batched Wikipedia/Wikidata zero-key fallback).
   - **Multi-Still Switcher & Behind the Camera**: Cycles through multiple stills when available and highlights Studios, Executive Producers, Cinematographers, Composers, and Writers from the festival credits.
+- **Interactive Schedule Planner (`P`)**: Turns your ★ Must See, 🎲 Blind Roulette, and ✓ Interested picks into an optimal conflict-free Boulder calendar using a Branch-and-Bound solver. Toggle attending festival days (`Jan 21–31`), set daily availability windows (e.g., `11:00 AM – 4:00 PM MT`) with optional per-day overrides, choose `Finish by end` vs `Start before end`, configure transit/Q&A buffer & ticket caps (e.g. `10` Matinee tickets), click any block to Pin/Swap/Remove showings, inspect conflict reasons in the Unscheduled sidebar, and export directly to **`.ics` (Apple/Google Calendar)** or text.
 - **Smart Festival Priority Ranking**: Surfaces Premieres and major Competitions first, boosted by director/cast pedigree, buzz, and media readiness — while keeping Episodic, Shorts, and New Frontier filterable below.
 - **Couch-Ready Keyboard Flow**:
   - `1` / `2` / `3` — Flag **★ Must See**, **✓ Interested**, or **✕ Pass** and advance
@@ -17,9 +18,10 @@ An **Alpine Dusk Cinema** static web app for exploring, watching trailers, and t
   - `Space` — Toggle inline trailer / clip player
   - `N` — Focus 1-line note field
   - `M` — Toggle **☀ Matinee Pass** filter (Jan 25–29, before 5 PM MT)
+  - `P` — Switch between **Screening Room** and **📅 Schedule Planner**
   - `Q` — Open Queue, Scheduling & Filters drawer (filter by Time of Day, Festival Day, Section, Genre, Format, or Online)
   - `R` — Open **🎲 Blind Roulette** (spoiler-free wildcard picker, with optional Matinee Pass filter)
-  - `S` — Open **Save / Load / Share** modal
+  - `S` — Open **Save / Load / Share** modal (includes `.json` persistence for votes + planner pins & availability)
   - `Z` — Undo last vote
 - **Multi-Session Persistence & Portability**:
   - Auto-saves in `localStorage`.

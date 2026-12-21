@@ -3,6 +3,7 @@ import type {
   EnrichedFilm,
   EnrichedProgram,
   FilmReview,
+  PlannerConfig,
   ReviewStatus,
   SessionSnapshot,
 } from "./types/film.ts";
@@ -13,16 +14,21 @@ import {
   filterAndSortFilms,
   type FilterState,
 } from "./lib/filters.ts";
+import {
+  createDefaultPlannerConfig,
+  normalizePlannerConfig,
+} from "./lib/scheduler.ts";
 import { mergeReviews } from "./lib/sessionFile.ts";
 import { decodeShareHash } from "./lib/shareLink.ts";
 import { loadLocalSession, saveLocalSession } from "./lib/storage.ts";
-import { TopBar, type ReviewCounts } from "./components/TopBar.tsx";
+import { TopBar, type ReviewCounts, type ViewMode } from "./components/TopBar.tsx";
 import { ScreeningStage } from "./components/ScreeningStage.tsx";
 import type { ActiveVideoMode } from "./components/MediaPlayer.tsx";
 import { TriageBar } from "./components/TriageBar.tsx";
 import { QueueDrawer } from "./components/QueueDrawer.tsx";
 import { RouletteModal } from "./components/RouletteModal.tsx";
 import { SessionModal } from "./components/SessionModal.tsx";
+import { SchedulePlanner } from "./components/SchedulePlanner.tsx";
 
 interface UndoEntry {
   reviews: Record<string, FilmReview>;
@@ -54,6 +60,10 @@ export const App: React.FC<AppProps> = ({ initialProgram }) => {
   const [draftNotes, setDraftNotes] = useState<Record<string, string>>({});
   const [currentFilmId, setCurrentFilmId] = useState<string | null>(null);
   const [filters, setFilters] = useState<FilterState>(DEFAULT_FILTERS);
+  const [viewMode, setViewMode] = useState<ViewMode>("screening");
+  const [plannerConfig, setPlannerConfig] = useState<PlannerConfig>(() =>
+    createDefaultPlannerConfig([]),
+  );
   const [activeVideo, setActiveVideo] = useState<ActiveVideoMode>("none");
 
   const [queueOpen, setQueueOpen] = useState(false);
@@ -73,9 +83,17 @@ export const App: React.FC<AppProps> = ({ initialProgram }) => {
 
   const hydrateFromProgram = useCallback((loaded: EnrichedProgram) => {
     const validIds = new Set(loaded.films.map((f) => f.id));
+    const availableDays = extractFilterFacets(loaded.films).days.map(
+      (d) => d.date,
+    );
     const local = loadLocalSession(validIds);
     setReviews(local.reviews);
     setCurrentFilmId(local.currentFilmId ?? loaded.films[0]?.id ?? null);
+    setPlannerConfig(
+      local.planner
+        ? normalizePlannerConfig(local.planner, availableDays, validIds)
+        : createDefaultPlannerConfig(availableDays),
+    );
     hydratedRef.current = true;
 
     const incoming = decodeShareHash(window.location.hash, validIds);
@@ -121,8 +139,9 @@ export const App: React.FC<AppProps> = ({ initialProgram }) => {
       exportedAt: new Date().toISOString(),
       currentFilmId,
       reviews,
+      planner: plannerConfig,
     });
-  }, [reviews, currentFilmId]);
+  }, [reviews, currentFilmId, plannerConfig]);
 
   const allFilms = program?.films ?? [];
   const facets = useMemo(() => extractFilterFacets(allFilms), [allFilms]);
@@ -299,8 +318,15 @@ export const App: React.FC<AppProps> = ({ initialProgram }) => {
       if (snapshot.currentFilmId) {
         setCurrentFilmId(snapshot.currentFilmId);
       }
+      if (snapshot.planner) {
+        const availableDays = facets.days.map((d) => d.date);
+        const validIds = new Set(allFilms.map((f) => f.id));
+        setPlannerConfig(
+          normalizePlannerConfig(snapshot.planner, availableDays, validIds),
+        );
+      }
     },
-    [],
+    [facets.days, allFilms],
   );
 
   const handleApplySharedImport = (mode: "merge" | "replace") => {
@@ -330,6 +356,26 @@ export const App: React.FC<AppProps> = ({ initialProgram }) => {
       if (queueOpen || rouletteOpen || sessionOpen) return;
 
       const key = e.key.toLowerCase();
+
+      if (key === "p") {
+        e.preventDefault();
+        setViewMode((m) => (m === "screening" ? "planner" : "screening"));
+        return;
+      }
+      if (key === "r") {
+        e.preventDefault();
+        setRouletteOpen(true);
+        return;
+      }
+      if (key === "s") {
+        e.preventDefault();
+        setSessionOpen(true);
+        return;
+      }
+
+      // Screening Room triage/navigation shortcuts only active in Screening Room mode
+      if (viewMode !== "screening") return;
+
       if (key === "1") {
         e.preventDefault();
         handleVote("must_see");
@@ -369,12 +415,6 @@ export const App: React.FC<AppProps> = ({ initialProgram }) => {
           ...prev,
           schedule: prev.schedule === "matinee_pass" ? "all" : "matinee_pass",
         }));
-      } else if (key === "r") {
-        e.preventDefault();
-        setRouletteOpen(true);
-      } else if (key === "s") {
-        e.preventDefault();
-        setSessionOpen(true);
       } else if (key === "z" && undoStack.length > 0) {
         e.preventDefault();
         handleUndo();
@@ -388,6 +428,7 @@ export const App: React.FC<AppProps> = ({ initialProgram }) => {
     rouletteOpen,
     sessionOpen,
     activeVideo,
+    viewMode,
     currentFilm,
     handleVote,
     goPrev,
@@ -497,6 +538,8 @@ export const App: React.FC<AppProps> = ({ initialProgram }) => {
       )}
 
       <TopBar
+        viewMode={viewMode}
+        onChangeViewMode={setViewMode}
         positionIndex={currentIndex}
         totalInQueue={queueFilms.length}
         totalCatalog={allFilms.length}
@@ -515,45 +558,63 @@ export const App: React.FC<AppProps> = ({ initialProgram }) => {
         onOpenSession={() => setSessionOpen(true)}
       />
 
-      <main className="stage-main">
-        {currentFilm ? (
-          <ScreeningStage
-            film={currentFilm}
-            review={savedReview}
-            activeVideo={activeVideo}
-            onSelectVideo={setActiveVideo}
-          />
-        ) : (
-          <div className="empty-stage">
-            <h2>No films in this view</h2>
-            <p>
-              You&apos;ve reached the end of this filter, or no titles match your
-              current criteria.
-            </p>
-            <button
-              type="button"
-              className="nav-btn primary"
-              onClick={() => setFilters(DEFAULT_FILTERS)}
-            >
-              Show All {allFilms.length} Films
-            </button>
-          </div>
-        )}
-      </main>
+      {viewMode === "planner" ? (
+        <SchedulePlanner
+          films={allFilms}
+          reviews={reviews}
+          availableDays={facets.days}
+          config={plannerConfig}
+          onChangeConfig={setPlannerConfig}
+          onOpenFilmInScreeningRoom={(filmId) => {
+            setFilters(DEFAULT_FILTERS);
+            setCurrentFilmId(filmId);
+            setViewMode("screening");
+          }}
+          onBackToScreeningRoom={() => setViewMode("screening")}
+        />
+      ) : (
+        <>
+          <main className="stage-main">
+            {currentFilm ? (
+              <ScreeningStage
+                film={currentFilm}
+                review={savedReview}
+                activeVideo={activeVideo}
+                onSelectVideo={setActiveVideo}
+              />
+            ) : (
+              <div className="empty-stage">
+                <h2>No films in this view</h2>
+                <p>
+                  You&apos;ve reached the end of this filter, or no titles match your
+                  current criteria.
+                </p>
+                <button
+                  type="button"
+                  className="nav-btn primary"
+                  onClick={() => setFilters(DEFAULT_FILTERS)}
+                >
+                  Show All {allFilms.length} Films
+                </button>
+              </div>
+            )}
+          </main>
 
-      <TriageBar
-        currentReview={displayReviewForBar}
-        canPrev={currentIndex > 0}
-        canNext={currentIndex >= 0 && currentIndex < queueFilms.length - 1}
-        disabled={!currentFilm}
-        noteInputRef={noteInputRef}
-        onVote={handleVote}
-        onNoteChange={handleNoteChange}
-        onPrev={goPrev}
-        onNext={goNext}
-        undoMessage={undoMessage}
-        onUndo={handleUndo}
-      />
+          <TriageBar
+            currentReview={displayReviewForBar}
+            canPrev={currentIndex > 0}
+            canNext={currentIndex >= 0 && currentIndex < queueFilms.length - 1}
+            disabled={!currentFilm}
+            noteInputRef={noteInputRef}
+            onVote={handleVote}
+            onNoteChange={handleNoteChange}
+            onPrev={goPrev}
+            onNext={goNext}
+            undoMessage={undoMessage}
+            onUndo={handleUndo}
+          />
+        </>
+      )}
 
       <QueueDrawer
         open={queueOpen}
@@ -565,7 +626,10 @@ export const App: React.FC<AppProps> = ({ initialProgram }) => {
         facets={facets}
         onChangeFilters={setFilters}
         onResetFilters={() => setFilters(DEFAULT_FILTERS)}
-        onSelectFilm={(id) => setCurrentFilmId(id)}
+        onSelectFilm={(id) => {
+          setCurrentFilmId(id);
+          setViewMode("screening");
+        }}
         onClose={() => setQueueOpen(false)}
       />
 
@@ -574,7 +638,11 @@ export const App: React.FC<AppProps> = ({ initialProgram }) => {
         films={allFilms}
         reviews={reviews}
         hasAnyMatinee={facets.hasAnyMatinee}
-        defaultMatineeOnly={filters.schedule === "matinee_pass"}
+        defaultMatineeOnly={
+          viewMode === "planner"
+            ? plannerConfig.matineePassOnly
+            : filters.schedule === "matinee_pass"
+        }
         onLockPick={handleLockRoulette}
         onUnlockPick={handleUnlockRoulette}
         onClose={() => setRouletteOpen(false)}
@@ -585,11 +653,15 @@ export const App: React.FC<AppProps> = ({ initialProgram }) => {
         films={allFilms}
         reviews={reviews}
         currentFilmId={currentFilm?.id ?? null}
+        plannerConfig={plannerConfig}
         onImportSession={handleImportSession}
         onClearAll={() => {
           setReviews({});
           setDraftNotes({});
           setUndoStack([]);
+          setPlannerConfig(
+            createDefaultPlannerConfig(facets.days.map((d) => d.date)),
+          );
           setCurrentFilmId(allFilms[0]?.id ?? null);
         }}
         onClose={() => setSessionOpen(false)}

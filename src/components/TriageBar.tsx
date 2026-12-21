@@ -127,6 +127,9 @@ export const TriageBar: React.FC<TriageBarProps> = ({
             <span className="kbd-hint">M</span> Matinee Pass
           </span>
           <span>
+            <span className="kbd-hint">P</span> Planner
+          </span>
+          <span>
             <span className="kbd-hint">R</span> Blind Roulette
           </span>
           <span>
