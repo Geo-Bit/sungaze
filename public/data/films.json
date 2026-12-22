@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-20T23:33:34.720Z",
+  "generatedAt": "2026-12-22T16:28:19.257Z",
   "festival": "Sundance 2027",
   "sourceStats": {
     "rawCount": 142,
     "filteredCount": 136,
     "withTrailer": 11,
-    "withDirectorVibe": 22,
+    "withDirectorVibe": 26,
     "withMeetTheArtist": 44,
     "withCastPortraits": 55,
-    "withDirectorHistory": 47,
+    "withDirectorHistory": 58,
     "tmdbEnabled": false
   },
   "films": [
@@ -2734,6 +2734,160 @@
       "priorityRank": 16
     },
     {
+      "id": "6b12d92fa25aab244851ec80",
+      "name": "Winnie and Nelson: Portrait of a Political Marriage",
+      "url": "https://festival.sundance.org/program/film/6b12d92fa25aab244851ec80",
+      "sections": [
+        "Premieres"
+      ],
+      "category": "feature",
+      "formats": [
+        "Film",
+        "Feature"
+      ],
+      "genres": [
+        "Romance",
+        "Thriller",
+        "Animation",
+        "Nonfiction"
+      ],
+      "interests": [
+        "Women-Centered Stories",
+        "BIPOC Stories",
+        "All Features",
+        "Biography",
+        "International"
+      ],
+      "accessibility": [
+        "Closed Caption",
+        "Photosensitivity",
+        "Open Caption"
+      ],
+      "runtime": 99,
+      "country": "United States",
+      "language": "English",
+      "year": "2026",
+      "availableOnline": false,
+      "hasMatinee": true,
+      "screenings": [
+        "Tue, Jan 26, 1:00 PM · Boulder Theater",
+        "Fri, Jan 29, 2:45 PM · Cinemark Century - 16"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "1:00 PM",
+          "hour": 13,
+          "venue": "Boulder Theater",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "6:00 PM",
+          "hour": 18,
+          "venue": "Casey",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "2:45 PM",
+          "hour": 14,
+          "venue": "Cinemark Century - 16",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "11:00 AM",
+          "hour": 11,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "1:15 PM",
+          "hour": 13,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": false
+        }
+      ],
+      "creatorRole": "Director",
+      "directors": [
+        {
+          "name": "Dawn Porter",
+          "previousWorks": [
+            {
+              "title": "Bobby Kennedy for President"
+            },
+            {
+              "title": "The Way I See It",
+              "year": "2020"
+            },
+            {
+              "title": "Gideon's Army",
+              "year": "2013"
+            }
+          ]
+        }
+      ],
+      "cast": [],
+      "castMembers": [],
+      "additionalCast": [],
+      "keyCrew": [
+        {
+          "role": "Producer",
+          "names": [
+            "Kim Reynolds"
+          ],
+          "highlight": true
+        },
+        {
+          "role": "Cinematography",
+          "names": [
+            "Bryan Gentry"
+          ]
+        },
+        {
+          "role": "Music",
+          "names": [
+            "Philip Miller"
+          ]
+        }
+      ],
+      "shortDescription": "An exploration of the marriage of Nelson and Winnie Mandela, one of history’s most powerful and misunderstood couples. Their complex love story sparked a revolution that changed not only South Africa but the world, leaving Nelson as the victor and Winnie…",
+      "fullDescription": "An exploration of the marriage of Nelson and Winnie Mandela, one of history’s most powerful and misunderstood couples. Their complex love story sparked a revolution that changed not only South Africa but the world, leaving Nelson as the victor and Winnie as the villain.\n\nWinnie spent barely six months with Nelson before his 27-year imprisonment, during which she endured states of trauma and abuse at the hands of apartheid’s violent regime. She also centralized the potent will of Black South Africans and kept alive international press attention that enabled the reorganization of power in South Africa.\n\nDirector Dawn Porter offers this groundbreaking portrait of the Mandela marriage, and of the South African liberation movement, that draws from Jonny Steinberg’s meticulously researched book, rare personal archival material, photographs by South African apartheid-era photographers, original animation, and interviews with the couple’s intimate friends, to surface vital insights consistently obfuscated in published records of this chapter of world history. Winnie and Nelson: Portrait of a Political Marriage illuminates the living legacy inside of which South African society exists today. — SF\n\nThis film contains strobe effects.",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/5lvbwh2thWinnie_and_Nelson_Portrait_of_Political_Marriage-Still_3.jpg",
+      "stillImages": [
+        "https://d2wsrejhnxatgp.cloudfront.net/partner/5lvbwh2thWinnie_and_Nelson_Portrait_of_Political_Marriage-Still_3.jpg"
+      ],
+      "trailer": null,
+      "directorVibeTrailer": {
+        "workTitle": "The Way I See It",
+        "workYear": "2020",
+        "directorName": "Dawn Porter",
+        "trailer": {
+          "url": "https://www.youtube.com/watch?v=XUQcHBmwlWE",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/XUQcHBmwlWE?rel=0",
+          "provider": "youtube",
+          "title": "The Way I See It Trailer #1 (2020) | Movieclips Indie",
+          "source": "youtube"
+        }
+      },
+      "meetTheArtist": null,
+      "priorityScore": 66,
+      "priorityBreakdown": {
+        "section": 45,
+        "pedigree": 9,
+        "buzz": 6,
+        "readiness": 6
+      },
+      "priorityRank": 17
+    },
+    {
       "id": "6b12d8f1634435e7c2246175",
       "name": "Perfect Circle (this is not an R.E.M. documentary)",
       "url": "https://festival.sundance.org/program/film/6b12d8f1634435e7c2246175",
@@ -2848,7 +3002,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 17
+      "priorityRank": 18
     },
     {
       "id": "6b12d9308813cf10fc6b187c",
@@ -3017,7 +3171,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 18
+      "priorityRank": 19
     },
     {
       "id": "6b12d8ea63ae748b5300700a",
@@ -3152,7 +3306,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 19
+      "priorityRank": 20
     },
     {
       "id": "6b12d931148079586a187aa2",
@@ -3320,7 +3474,7 @@
         "buzz": 6,
         "readiness": 10
       },
-      "priorityRank": 20
+      "priorityRank": 21
     },
     {
       "id": "6b12d92fde13181a4496d585",
@@ -3456,7 +3610,170 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 21
+      "priorityRank": 22
+    },
+    {
+      "id": "6b12d9305d894a7396a5c32f",
+      "name": "Immaculate Conception",
+      "url": "https://festival.sundance.org/program/film/6b12d9305d894a7396a5c32f",
+      "sections": [
+        "World Cinema Dramatic Competition"
+      ],
+      "category": "feature",
+      "formats": [
+        "Film",
+        "Feature"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Fiction"
+      ],
+      "interests": [
+        "Women-Centered Stories",
+        "BIPOC Stories",
+        "Non-English Language",
+        "All Features",
+        "International"
+      ],
+      "accessibility": [
+        "English Subtitles",
+        "English SDH Subtitles"
+      ],
+      "runtime": 95,
+      "country": "Mexico",
+      "language": "Spanish",
+      "year": "2027",
+      "availableOnline": true,
+      "hasMatinee": true,
+      "screenings": [
+        "Fri, Jan 29, 4:45 PM · Cinemark Century - 13"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "12:30 PM",
+          "hour": 12,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "8:30 PM",
+          "hour": 20,
+          "venue": "eTown Hall",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "9:45 PM",
+          "hour": 21,
+          "venue": "Cinemark Century - 16",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "4:45 PM",
+          "hour": 16,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "9:00 AM",
+          "hour": 9,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": false
+        }
+      ],
+      "creatorRole": "Director",
+      "directors": [
+        {
+          "name": "Ali Jaberansari",
+          "previousWorks": [
+            {
+              "title": "Tehran: City of Love",
+              "year": "2018"
+            }
+          ]
+        }
+      ],
+      "cast": [
+        "Rocío Guzmán",
+        "Giovanna Zacarías",
+        "Ana Celeste"
+      ],
+      "castMembers": [
+        {
+          "name": "Rocío Guzmán"
+        },
+        {
+          "name": "Giovanna Zacarías"
+        },
+        {
+          "name": "Ana Celeste"
+        }
+      ],
+      "additionalCast": [],
+      "keyCrew": [
+        {
+          "role": "Exec. Producer",
+          "names": [
+            "Avelino Rodríguez"
+          ],
+          "highlight": true
+        },
+        {
+          "role": "Cinematography",
+          "names": [
+            "Melissa Nocetti"
+          ]
+        },
+        {
+          "role": "Music",
+          "names": [
+            "Mahmoud Schricker"
+          ]
+        }
+      ],
+      "shortDescription": "At 22, Teresa leaves her child behind for a better life in Acapulco. She agrees to carry a baby for an American couple through an agency selling beach holidays that end with guests taking home their newborn. Teresa is in it for the paycheck.",
+      "fullDescription": "At 22, Teresa leaves her child behind for a better life in Acapulco. She agrees to carry a baby for an American couple through an agency selling beach holidays that end with guests taking home their newborn. Teresa is in it for the paycheck.\n\nDrawn to the less visible side of commercial surrogacy — the surrogates themselves — filmmaker Ali Jaberansari (Tehran: City of Love) and script collaborators Maryam Najafi, Maria Stavenhagen, and Carolina Cavalli craft a thoughtful exploration of class, privilege, and the ethics of a largely indifferent system that commodifies babies. But Immaculate Conception remains emotionally grounded in one woman’s experience. Ambitious, self-possessed, and fallible, Teresa grapples with a shifting sense of motherhood, her performative relationship with the American couple, and the usually poignant moments of pregnancy made coldly transactional. Perfectly attuned to the story’s subtle absurdities, Jaberansari brings compassion, humor and energy to the film’s wry, observational style. Its deadpan aesthetic, defined by locked-off shots and vibrant compositions, is complemented by Rocío Guzmán’s layered, dynamic performance as Teresa. — JN",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/7xqjzw2jiImmaculate_Conception_still_1.jpg",
+      "stillImages": [
+        "https://d2wsrejhnxatgp.cloudfront.net/partner/7xqjzw2jiImmaculate_Conception_still_1.jpg"
+      ],
+      "trailer": null,
+      "directorVibeTrailer": {
+        "workTitle": "Tehran: City of Love",
+        "workYear": "2018",
+        "directorName": "Ali Jaberansari",
+        "trailer": {
+          "url": "https://www.youtube.com/watch?v=SGWB8SigTgY",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/SGWB8SigTgY?rel=0",
+          "provider": "youtube",
+          "title": "TEHRAN: CITY OF LOVE trailer | BFI London Film Festival 2018",
+          "source": "youtube"
+        }
+      },
+      "meetTheArtist": {
+        "url": "https://www.youtube.com/watch?v=6_Zvhye5YWU",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/6_Zvhye5YWU?rel=0",
+        "title": "Meet the Artist 2027: Ali Jaberansari on “Immaculate Conception”",
+        "duration": "1:52"
+      },
+      "priorityScore": 60,
+      "priorityBreakdown": {
+        "section": 40,
+        "pedigree": 8,
+        "buzz": 6,
+        "readiness": 6
+      },
+      "priorityRank": 23
     },
     {
       "id": "6b12d9305f642c542fc74710",
@@ -3623,7 +3940,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 22
+      "priorityRank": 24
     },
     {
       "id": "6b12d8f544899f1b67a49422",
@@ -3785,7 +4102,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 23
+      "priorityRank": 25
     },
     {
       "id": "6b12d93163ae748b5300a35f",
@@ -3941,7 +4258,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 24
+      "priorityRank": 26
     },
     {
       "id": "6b12d93293c2715488f0c23e",
@@ -4123,7 +4440,176 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 25
+      "priorityRank": 27
+    },
+    {
+      "id": "6b12d92f1b077b93adca4a50",
+      "name": "Girl Beast (Pigedyr)",
+      "url": "https://festival.sundance.org/program/film/6b12d92f1b077b93adca4a50",
+      "sections": [
+        "World Cinema Dramatic Competition"
+      ],
+      "category": "feature",
+      "formats": [
+        "Film",
+        "Feature"
+      ],
+      "genres": [
+        "Drama",
+        "Fiction"
+      ],
+      "interests": [
+        "Women-Centered Stories",
+        "Non-English Language",
+        "All Features",
+        "International"
+      ],
+      "accessibility": [
+        "English Subtitles",
+        "English SDH Subtitles"
+      ],
+      "runtime": 124,
+      "country": "Denmark",
+      "language": "Danish",
+      "year": "2027",
+      "availableOnline": true,
+      "hasMatinee": false,
+      "screenings": [
+        "Fri, Jan 22, 9:00 PM · Roe Green Theatre",
+        "Sat, Jan 23, 1:00 PM · eTown Hall",
+        "Sun, Jan 24, 9:00 PM · Cinemark Century - 10",
+        "Sat, Jan 30, 5:30 PM · Cinemark Century - 10"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "1:00 PM",
+          "hour": 13,
+          "venue": "eTown Hall",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "5:30 PM",
+          "hour": 17,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "3:45 PM",
+          "hour": 15,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": false
+        }
+      ],
+      "creatorRole": "Director",
+      "directors": [
+        {
+          "name": "Selma Sunniva",
+          "previousWorks": [
+            {
+              "title": "Girl Beast"
+            }
+          ]
+        }
+      ],
+      "cast": [
+        "Rebecca Ellen",
+        "Trine Dyrholm",
+        "Ila Melina Raja",
+        "Christian Tafdrup",
+        "Thure Lindhardt",
+        "Morten Burian"
+      ],
+      "castMembers": [
+        {
+          "name": "Rebecca Ellen"
+        },
+        {
+          "name": "Trine Dyrholm",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Trine_Dyrholm.jpg/250px-Trine_Dyrholm.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "knownFor": "The Celebration"
+        },
+        {
+          "name": "Ila Melina Raja"
+        },
+        {
+          "name": "Christian Tafdrup",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Christian_Tafdrup_2022_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "knownFor": "After the Wedding"
+        },
+        {
+          "name": "Thure Lindhardt",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Thure_Lindhardt_%28cropped%29.jpg/250px-Thure_Lindhardt_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "knownFor": "Into the Wild"
+        }
+      ],
+      "additionalCast": [],
+      "keyCrew": [
+        {
+          "role": "Producers",
+          "names": [
+            "Maria Møller Kjeldgaard",
+            "Ann-Sofie Grøndal"
+          ],
+          "highlight": true
+        },
+        {
+          "role": "Cinematography",
+          "names": [
+            "Stephanie Stål"
+          ]
+        },
+        {
+          "role": "Music",
+          "names": [
+            "Bruno Coulais"
+          ]
+        },
+        {
+          "role": "Writer",
+          "names": [
+            "Sissel Dalsgaard Thomsen"
+          ]
+        }
+      ],
+      "shortDescription": "Sara only feels desire if she’s desired. From age 13 to 18, she learns to weaponize her sexuality in a world ruled by the male gaze. Both victim and manipulator, she pushes the boundaries of love, power, and self-destruction, until the game she thought she…",
+      "fullDescription": "Sara only feels desire if she’s desired. From age 13 to 18, she learns to weaponize her sexuality in a world ruled by the male gaze. Both victim and manipulator, she pushes the boundaries of love, power, and self-destruction, until the game she thought she controlled threatens to consume her.\n\nSelma Sunniva’s frank, unflinching psychological drama follows sensitive 13-year-old Sara (newcomer Rebecca Ellen), whose emerging sexuality is preyed upon by a priest (Thure Lindhardt). Alienated from her parents (Morten Burian and Trine Dyrholm) and initiated into the distorted realm of adult male fantasy, Sara escapes into her fecund imagination. Girl Beast (Pigedyr), adapted from Cecilie Lind’s acclaimed novel, depicts an adolescent girl navigating years of sexual exploitation. Anchored by Ellen’s moving performance and intimate narration, the film plays like an inverted Lolita, plunging us into Sara’s inner world — a grotesque dreamscape brought to vivid and troubling life by Sunniva’s uncompromising imagery. Boldly confronting the lingering effects of childhood trauma, Girl Beast (Pigedyr) is a poetic polemic against the theft of innocence. — MC",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/ff691au4eGirl_Beast_(Pigedyr)_still_1.jpg",
+      "stillImages": [
+        "https://d2wsrejhnxatgp.cloudfront.net/partner/ff691au4eGirl_Beast_(Pigedyr)_still_1.jpg"
+      ],
+      "trailer": null,
+      "directorVibeTrailer": null,
+      "meetTheArtist": null,
+      "priorityScore": 58,
+      "priorityBreakdown": {
+        "section": 40,
+        "pedigree": 9,
+        "buzz": 6,
+        "readiness": 3
+      },
+      "priorityRank": 28
     },
     {
       "id": "6b12d92ff19a6ca369add5fd",
@@ -4287,7 +4773,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 26
+      "priorityRank": 29
     },
     {
       "id": "6b12d92fd5c76681ac35c37a",
@@ -4435,7 +4921,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 27
+      "priorityRank": 30
     },
     {
       "id": "6b12d930f4a07efd12036764",
@@ -4598,7 +5084,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 28
+      "priorityRank": 31
     },
     {
       "id": "6b12d930d5c76681ac35c85e",
@@ -4741,7 +5227,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 29
+      "priorityRank": 32
     },
     {
       "id": "6b12d92f63ae748b53009308",
@@ -4891,7 +5377,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 30
+      "priorityRank": 33
     },
     {
       "id": "6b12d93012cc2a27444aeb94",
@@ -5042,7 +5528,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 31
+      "priorityRank": 34
     },
     {
       "id": "6b12d930148079586a1875be",
@@ -5191,7 +5677,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 32
+      "priorityRank": 35
     },
     {
       "id": "6b12d92fcb1e9f43ef1a3631",
@@ -5362,7 +5848,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 33
+      "priorityRank": 36
     },
     {
       "id": "6b12d92f665d5f93c44c8f02",
@@ -5531,7 +6017,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 34
+      "priorityRank": 37
     },
     {
       "id": "6b12d930a4adb0da58670cd5",
@@ -5686,7 +6172,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 35
+      "priorityRank": 38
     },
     {
       "id": "6b12d92f5f642c542fc73d48",
@@ -5831,7 +6317,7 @@
         "buzz": 6,
         "readiness": 10
       },
-      "priorityRank": 36
+      "priorityRank": 39
     },
     {
       "id": "6b12d930a8ab5414d4983756",
@@ -5968,7 +6454,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 37
+      "priorityRank": 40
     },
     {
       "id": "6b12d92fe7fa2dd2a85a8bcb",
@@ -6154,154 +6640,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 38
-    },
-    {
-      "id": "6b12d9305d894a7396a5c32f",
-      "name": "Immaculate Conception",
-      "url": "https://festival.sundance.org/program/film/6b12d9305d894a7396a5c32f",
-      "sections": [
-        "World Cinema Dramatic Competition"
-      ],
-      "category": "feature",
-      "formats": [
-        "Film",
-        "Feature"
-      ],
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Fiction"
-      ],
-      "interests": [
-        "Women-Centered Stories",
-        "BIPOC Stories",
-        "Non-English Language",
-        "All Features",
-        "International"
-      ],
-      "accessibility": [
-        "English Subtitles",
-        "English SDH Subtitles"
-      ],
-      "runtime": 95,
-      "country": "Mexico",
-      "language": "Spanish",
-      "year": "2027",
-      "availableOnline": true,
-      "hasMatinee": true,
-      "screenings": [
-        "Fri, Jan 29, 4:45 PM · Cinemark Century - 13"
-      ],
-      "screeningSlots": [
-        {
-          "date": "2027-01-23",
-          "dayLabel": "Sat, Jan 23",
-          "timeLabel": "12:30 PM",
-          "hour": 12,
-          "venue": "Boulder Theater",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-24",
-          "dayLabel": "Sun, Jan 24",
-          "timeLabel": "8:30 PM",
-          "hour": 20,
-          "venue": "eTown Hall",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-27",
-          "dayLabel": "Wed, Jan 27",
-          "timeLabel": "9:45 PM",
-          "hour": 21,
-          "venue": "Cinemark Century - 16",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-29",
-          "dayLabel": "Fri, Jan 29",
-          "timeLabel": "4:45 PM",
-          "hour": 16,
-          "venue": "Cinemark Century - 13",
-          "isMatineePass": true
-        },
-        {
-          "date": "2027-01-31",
-          "dayLabel": "Sun, Jan 31",
-          "timeLabel": "9:00 AM",
-          "hour": 9,
-          "venue": "Cinemark Century - 9",
-          "isMatineePass": false
-        }
-      ],
-      "creatorRole": "Director",
-      "directors": [
-        {
-          "name": "Ali Jaberansari",
-          "previousWorks": []
-        }
-      ],
-      "cast": [
-        "Rocío Guzmán",
-        "Giovanna Zacarías",
-        "Ana Celeste"
-      ],
-      "castMembers": [
-        {
-          "name": "Rocío Guzmán"
-        },
-        {
-          "name": "Giovanna Zacarías"
-        },
-        {
-          "name": "Ana Celeste"
-        }
-      ],
-      "additionalCast": [],
-      "keyCrew": [
-        {
-          "role": "Exec. Producer",
-          "names": [
-            "Avelino Rodríguez"
-          ],
-          "highlight": true
-        },
-        {
-          "role": "Cinematography",
-          "names": [
-            "Melissa Nocetti"
-          ]
-        },
-        {
-          "role": "Music",
-          "names": [
-            "Mahmoud Schricker"
-          ]
-        }
-      ],
-      "shortDescription": "At 22, Teresa leaves her child behind for a better life in Acapulco. She agrees to carry a baby for an American couple through an agency selling beach holidays that end with guests taking home their newborn. Teresa is in it for the paycheck.",
-      "fullDescription": "At 22, Teresa leaves her child behind for a better life in Acapulco. She agrees to carry a baby for an American couple through an agency selling beach holidays that end with guests taking home their newborn. Teresa is in it for the paycheck.\n\nDrawn to the less visible side of commercial surrogacy — the surrogates themselves — filmmaker Ali Jaberansari (Tehran: City of Love) and script collaborators Maryam Najafi, Maria Stavenhagen, and Carolina Cavalli craft a thoughtful exploration of class, privilege, and the ethics of a largely indifferent system that commodifies babies. But Immaculate Conception remains emotionally grounded in one woman’s experience. Ambitious, self-possessed, and fallible, Teresa grapples with a shifting sense of motherhood, her performative relationship with the American couple, and the usually poignant moments of pregnancy made coldly transactional. Perfectly attuned to the story’s subtle absurdities, Jaberansari brings compassion, humor and energy to the film’s wry, observational style. Its deadpan aesthetic, defined by locked-off shots and vibrant compositions, is complemented by Rocío Guzmán’s layered, dynamic performance as Teresa. — JN",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/7xqjzw2jiImmaculate_Conception_still_1.jpg",
-      "stillImages": [
-        "https://d2wsrejhnxatgp.cloudfront.net/partner/7xqjzw2jiImmaculate_Conception_still_1.jpg"
-      ],
-      "trailer": null,
-      "directorVibeTrailer": null,
-      "meetTheArtist": {
-        "url": "https://www.youtube.com/watch?v=6_Zvhye5YWU",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/6_Zvhye5YWU?rel=0",
-        "title": "Meet the Artist 2027: Ali Jaberansari on “Immaculate Conception”",
-        "duration": "1:52"
-      },
-      "priorityScore": 57,
-      "priorityBreakdown": {
-        "section": 40,
-        "pedigree": 5,
-        "buzz": 6,
-        "readiness": 6
-      },
-      "priorityRank": 39
+      "priorityRank": 41
     },
     {
       "id": "6b12d930546229c15a554871",
@@ -6425,7 +6764,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 40
+      "priorityRank": 42
     },
     {
       "id": "6b12d92f26845e17e554501b",
@@ -6565,7 +6904,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 41
+      "priorityRank": 43
     },
     {
       "id": "6b12d9302ad3eb9c5821f279",
@@ -6712,7 +7051,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 42
+      "priorityRank": 44
     },
     {
       "id": "6b12d90ca6c9ff68f74ac231",
@@ -6864,7 +7203,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 43
+      "priorityRank": 45
     },
     {
       "id": "6b12d930d40a0048cd736701",
@@ -7017,7 +7356,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 44
+      "priorityRank": 46
     },
     {
       "id": "6b12d92f978a12d03ab3435a",
@@ -7167,172 +7506,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 45
-    },
-    {
-      "id": "6b12d92f1b077b93adca4a50",
-      "name": "Girl Beast (Pigedyr)",
-      "url": "https://festival.sundance.org/program/film/6b12d92f1b077b93adca4a50",
-      "sections": [
-        "World Cinema Dramatic Competition"
-      ],
-      "category": "feature",
-      "formats": [
-        "Film",
-        "Feature"
-      ],
-      "genres": [
-        "Drama",
-        "Fiction"
-      ],
-      "interests": [
-        "Women-Centered Stories",
-        "Non-English Language",
-        "All Features",
-        "International"
-      ],
-      "accessibility": [
-        "English Subtitles",
-        "English SDH Subtitles"
-      ],
-      "runtime": 124,
-      "country": "Denmark",
-      "language": "Danish",
-      "year": "2027",
-      "availableOnline": true,
-      "hasMatinee": false,
-      "screenings": [
-        "Fri, Jan 22, 9:00 PM · Roe Green Theatre",
-        "Sat, Jan 23, 1:00 PM · eTown Hall",
-        "Sun, Jan 24, 9:00 PM · Cinemark Century - 10",
-        "Sat, Jan 30, 5:30 PM · Cinemark Century - 10"
-      ],
-      "screeningSlots": [
-        {
-          "date": "2027-01-22",
-          "dayLabel": "Fri, Jan 22",
-          "timeLabel": "9:00 PM",
-          "hour": 21,
-          "venue": "Roe Green Theatre",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-23",
-          "dayLabel": "Sat, Jan 23",
-          "timeLabel": "1:00 PM",
-          "hour": 13,
-          "venue": "eTown Hall",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-24",
-          "dayLabel": "Sun, Jan 24",
-          "timeLabel": "9:00 PM",
-          "hour": 21,
-          "venue": "Cinemark Century - 10",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-30",
-          "dayLabel": "Sat, Jan 30",
-          "timeLabel": "5:30 PM",
-          "hour": 17,
-          "venue": "Cinemark Century - 10",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-31",
-          "dayLabel": "Sun, Jan 31",
-          "timeLabel": "3:45 PM",
-          "hour": 15,
-          "venue": "Cinemark Century - 9",
-          "isMatineePass": false
-        }
-      ],
-      "creatorRole": "Director",
-      "directors": [
-        {
-          "name": "Selma Sunniva",
-          "previousWorks": []
-        }
-      ],
-      "cast": [
-        "Rebecca Ellen",
-        "Trine Dyrholm",
-        "Ila Melina Raja",
-        "Christian Tafdrup",
-        "Thure Lindhardt",
-        "Morten Burian"
-      ],
-      "castMembers": [
-        {
-          "name": "Rebecca Ellen"
-        },
-        {
-          "name": "Trine Dyrholm",
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Trine_Dyrholm.jpg/250px-Trine_Dyrholm.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "knownFor": "The Celebration"
-        },
-        {
-          "name": "Ila Melina Raja"
-        },
-        {
-          "name": "Christian Tafdrup",
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Christian_Tafdrup_2022_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-          "knownFor": "After the Wedding"
-        },
-        {
-          "name": "Thure Lindhardt",
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Thure_Lindhardt_%28cropped%29.jpg/250px-Thure_Lindhardt_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "knownFor": "Into the Wild"
-        }
-      ],
-      "additionalCast": [],
-      "keyCrew": [
-        {
-          "role": "Producers",
-          "names": [
-            "Maria Møller Kjeldgaard",
-            "Ann-Sofie Grøndal"
-          ],
-          "highlight": true
-        },
-        {
-          "role": "Cinematography",
-          "names": [
-            "Stephanie Stål"
-          ]
-        },
-        {
-          "role": "Music",
-          "names": [
-            "Bruno Coulais"
-          ]
-        },
-        {
-          "role": "Writer",
-          "names": [
-            "Sissel Dalsgaard Thomsen"
-          ]
-        }
-      ],
-      "shortDescription": "Sara only feels desire if she’s desired. From age 13 to 18, she learns to weaponize her sexuality in a world ruled by the male gaze. Both victim and manipulator, she pushes the boundaries of love, power, and self-destruction, until the game she thought she…",
-      "fullDescription": "Sara only feels desire if she’s desired. From age 13 to 18, she learns to weaponize her sexuality in a world ruled by the male gaze. Both victim and manipulator, she pushes the boundaries of love, power, and self-destruction, until the game she thought she controlled threatens to consume her.\n\nSelma Sunniva’s frank, unflinching psychological drama follows sensitive 13-year-old Sara (newcomer Rebecca Ellen), whose emerging sexuality is preyed upon by a priest (Thure Lindhardt). Alienated from her parents (Morten Burian and Trine Dyrholm) and initiated into the distorted realm of adult male fantasy, Sara escapes into her fecund imagination. Girl Beast (Pigedyr), adapted from Cecilie Lind’s acclaimed novel, depicts an adolescent girl navigating years of sexual exploitation. Anchored by Ellen’s moving performance and intimate narration, the film plays like an inverted Lolita, plunging us into Sara’s inner world — a grotesque dreamscape brought to vivid and troubling life by Sunniva’s uncompromising imagery. Boldly confronting the lingering effects of childhood trauma, Girl Beast (Pigedyr) is a poetic polemic against the theft of innocence. — MC",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/ff691au4eGirl_Beast_(Pigedyr)_still_1.jpg",
-      "stillImages": [
-        "https://d2wsrejhnxatgp.cloudfront.net/partner/ff691au4eGirl_Beast_(Pigedyr)_still_1.jpg"
-      ],
-      "trailer": null,
-      "directorVibeTrailer": null,
-      "meetTheArtist": null,
-      "priorityScore": 55,
-      "priorityBreakdown": {
-        "section": 40,
-        "pedigree": 6,
-        "buzz": 6,
-        "readiness": 3
-      },
-      "priorityRank": 46
+      "priorityRank": 47
     },
     {
       "id": "6b12d9305f642c542fc7422c",
@@ -7473,7 +7647,162 @@
         "buzz": 6,
         "readiness": 10
       },
-      "priorityRank": 47
+      "priorityRank": 48
+    },
+    {
+      "id": "6b12d93096a8166091fc035e",
+      "name": "Memorial",
+      "url": "https://festival.sundance.org/program/film/6b12d93096a8166091fc035e",
+      "sections": [
+        "World Cinema Dramatic Competition"
+      ],
+      "category": "feature",
+      "formats": [
+        "Film",
+        "Feature"
+      ],
+      "genres": [
+        "Drama",
+        "Fiction"
+      ],
+      "interests": [
+        "LGBTQ+ Stories",
+        "Non-English Language",
+        "All Features",
+        "International"
+      ],
+      "accessibility": [
+        "English Subtitles",
+        "English SDH Subtitles"
+      ],
+      "runtime": 110,
+      "country": "Spain",
+      "language": "Catalan",
+      "year": "2027",
+      "availableOnline": true,
+      "hasMatinee": true,
+      "screenings": [
+        "Mon, Jan 25, 3:45 PM · Boulder Theater",
+        "Tue, Jan 26, 10:30 AM · Cinemark Century - 10"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "3:45 PM",
+          "hour": 15,
+          "venue": "Boulder Theater",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "10:30 AM",
+          "hour": 10,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "6:15 PM",
+          "hour": 18,
+          "venue": "Cinemark Century - 16",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "12:00 PM",
+          "hour": 12,
+          "venue": "Cinemark Century - 12",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "2:00 PM",
+          "hour": 14,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": false
+        }
+      ],
+      "creatorRole": "Director",
+      "directors": [
+        {
+          "name": "Sergi Pérez",
+          "previousWorks": [
+            {
+              "title": "The Long Way Home",
+              "year": "2014"
+            }
+          ]
+        }
+      ],
+      "cast": [
+        "Sergi López",
+        "Iria Del Río"
+      ],
+      "castMembers": [
+        {
+          "name": "Sergi López"
+        },
+        {
+          "name": "Iria Del Río"
+        }
+      ],
+      "additionalCast": [
+        "Anna Alarcón",
+        "Borja Espinosa",
+        "Ramón Pujol"
+      ],
+      "keyCrew": [
+        {
+          "role": "Exec. Producers",
+          "names": [
+            "Carla Sospedra",
+            "Jofre Farré",
+            "Alex Lafuente"
+          ],
+          "highlight": true
+        },
+        {
+          "role": "Cinematography",
+          "names": [
+            "Neus Ollé",
+            "(AEC"
+          ]
+        },
+        {
+          "role": "Music",
+          "names": [
+            "Nara is Neus"
+          ]
+        },
+        {
+          "role": "Writer",
+          "names": [
+            "Anna Cammany"
+          ]
+        }
+      ],
+      "shortDescription": "While transporting a cherished painting to Belgium, a grieving art curator named Manel is forced to confront the death of his husband and the family secrets his daughter has uncovered, setting him on a journey through memory, loss, and identity.",
+      "fullDescription": "While transporting a cherished painting to Belgium, a grieving art curator named Manel is forced to confront the death of his husband and the family secrets his daughter has uncovered, setting him on a journey through memory, loss, and identity.\n\nWhen it comes to honoring the memory of someone we love, is it possible to go too far? For director Sergi Pérez, the answer lies somewhere between grief and the enduring power of art. Elegantly constructed and emotionally resonant, Memorial centers on a strained father-daughter relationship. The film follows museum curator Manel (Sergi López), who is tasked with transporting a treasured painting to Belgium. Still mourning the loss of his husband, Manel struggles with the prospect of parting with the artwork, while his daughter Laia (Iria del Río) uncovers long-buried family secrets. For Pérez, curation is an act of devotion, one that raises questions about the ways we preserve, protect, and sometimes become consumed by memory. Anchored by exceptional performances and artful editing, Memorial invites us to hold several truths at once. — ZD",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/bi8oyt9haMemorial_still_3.jpg",
+      "stillImages": [
+        "https://d2wsrejhnxatgp.cloudfront.net/partner/bi8oyt9haMemorial_still_3.jpg"
+      ],
+      "trailer": null,
+      "directorVibeTrailer": null,
+      "meetTheArtist": null,
+      "priorityScore": 55,
+      "priorityBreakdown": {
+        "section": 40,
+        "pedigree": 6,
+        "buzz": 6,
+        "readiness": 3
+      },
+      "priorityRank": 49
     },
     {
       "id": "6b12d92f5d894a7396a5b631",
@@ -7633,7 +7962,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 48
+      "priorityRank": 50
     },
     {
       "id": "6b12d92f5bdd39b3bcd6f130",
@@ -7763,7 +8092,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 49
+      "priorityRank": 51
     },
     {
       "id": "6b12d92f10f49165d420e7ec",
@@ -7907,7 +8236,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 50
+      "priorityRank": 52
     },
     {
       "id": "6b12d8dbd40a0048cd735741",
@@ -8066,7 +8395,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 51
+      "priorityRank": 53
     },
     {
       "id": "6b12d93047f4421541470a66",
@@ -8198,7 +8527,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 52
+      "priorityRank": 54
     },
     {
       "id": "6b12d93093bd22c7e7679095",
@@ -8358,7 +8687,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 53
+      "priorityRank": 55
     },
     {
       "id": "6b12d92f6ec7b3dc13dc6f3f",
@@ -8491,7 +8820,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 54
+      "priorityRank": 56
     },
     {
       "id": "6b12d930796d55a51f4af55d",
@@ -8605,7 +8934,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 55
+      "priorityRank": 57
     },
     {
       "id": "6b12d9318813cf10fc6b1d60",
@@ -8733,7 +9062,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 56
+      "priorityRank": 58
     },
     {
       "id": "6b12d92f22f0fe63bb392a01",
@@ -8914,7 +9243,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 57
+      "priorityRank": 59
     },
     {
       "id": "6b12d92fa4adb0da586707f1",
@@ -9039,138 +9368,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 58
-    },
-    {
-      "id": "6b12d92fa25aab244851ec80",
-      "name": "Winnie and Nelson: Portrait of a Political Marriage",
-      "url": "https://festival.sundance.org/program/film/6b12d92fa25aab244851ec80",
-      "sections": [
-        "Premieres"
-      ],
-      "category": "feature",
-      "formats": [
-        "Film",
-        "Feature"
-      ],
-      "genres": [
-        "Romance",
-        "Thriller",
-        "Animation",
-        "Nonfiction"
-      ],
-      "interests": [
-        "Women-Centered Stories",
-        "BIPOC Stories",
-        "All Features",
-        "Biography",
-        "International"
-      ],
-      "accessibility": [
-        "Closed Caption",
-        "Photosensitivity",
-        "Open Caption"
-      ],
-      "runtime": 99,
-      "country": "United States",
-      "language": "English",
-      "year": "2026",
-      "availableOnline": false,
-      "hasMatinee": true,
-      "screenings": [
-        "Tue, Jan 26, 1:00 PM · Boulder Theater",
-        "Fri, Jan 29, 2:45 PM · Cinemark Century - 16"
-      ],
-      "screeningSlots": [
-        {
-          "date": "2027-01-26",
-          "dayLabel": "Tue, Jan 26",
-          "timeLabel": "1:00 PM",
-          "hour": 13,
-          "venue": "Boulder Theater",
-          "isMatineePass": true
-        },
-        {
-          "date": "2027-01-27",
-          "dayLabel": "Wed, Jan 27",
-          "timeLabel": "6:00 PM",
-          "hour": 18,
-          "venue": "Casey",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-29",
-          "dayLabel": "Fri, Jan 29",
-          "timeLabel": "2:45 PM",
-          "hour": 14,
-          "venue": "Cinemark Century - 16",
-          "isMatineePass": true
-        },
-        {
-          "date": "2027-01-30",
-          "dayLabel": "Sat, Jan 30",
-          "timeLabel": "11:00 AM",
-          "hour": 11,
-          "venue": "Roe Green Theatre",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-31",
-          "dayLabel": "Sun, Jan 31",
-          "timeLabel": "1:15 PM",
-          "hour": 13,
-          "venue": "Cinemark Century - 13",
-          "isMatineePass": false
-        }
-      ],
-      "creatorRole": "Director",
-      "directors": [
-        {
-          "name": "Dawn Porter",
-          "previousWorks": []
-        }
-      ],
-      "cast": [],
-      "castMembers": [],
-      "additionalCast": [],
-      "keyCrew": [
-        {
-          "role": "Producer",
-          "names": [
-            "Kim Reynolds"
-          ],
-          "highlight": true
-        },
-        {
-          "role": "Cinematography",
-          "names": [
-            "Bryan Gentry"
-          ]
-        },
-        {
-          "role": "Music",
-          "names": [
-            "Philip Miller"
-          ]
-        }
-      ],
-      "shortDescription": "An exploration of the marriage of Nelson and Winnie Mandela, one of history’s most powerful and misunderstood couples. Their complex love story sparked a revolution that changed not only South Africa but the world, leaving Nelson as the victor and Winnie…",
-      "fullDescription": "An exploration of the marriage of Nelson and Winnie Mandela, one of history’s most powerful and misunderstood couples. Their complex love story sparked a revolution that changed not only South Africa but the world, leaving Nelson as the victor and Winnie as the villain.\n\nWinnie spent barely six months with Nelson before his 27-year imprisonment, during which she endured states of trauma and abuse at the hands of apartheid’s violent regime. She also centralized the potent will of Black South Africans and kept alive international press attention that enabled the reorganization of power in South Africa.\n\nDirector Dawn Porter offers this groundbreaking portrait of the Mandela marriage, and of the South African liberation movement, that draws from Jonny Steinberg’s meticulously researched book, rare personal archival material, photographs by South African apartheid-era photographers, original animation, and interviews with the couple’s intimate friends, to surface vital insights consistently obfuscated in published records of this chapter of world history. Winnie and Nelson: Portrait of a Political Marriage illuminates the living legacy inside of which South African society exists today. — SF\n\nThis film contains strobe effects.",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/5lvbwh2thWinnie_and_Nelson_Portrait_of_Political_Marriage-Still_3.jpg",
-      "stillImages": [
-        "https://d2wsrejhnxatgp.cloudfront.net/partner/5lvbwh2thWinnie_and_Nelson_Portrait_of_Political_Marriage-Still_3.jpg"
-      ],
-      "trailer": null,
-      "directorVibeTrailer": null,
-      "meetTheArtist": null,
-      "priorityScore": 54,
-      "priorityBreakdown": {
-        "section": 45,
-        "pedigree": 0,
-        "buzz": 6,
-        "readiness": 3
-      },
-      "priorityRank": 59
+      "priorityRank": 60
     },
     {
       "id": "6b12d930225e837285cf7d8e",
@@ -9349,7 +9547,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 60
+      "priorityRank": 61
     },
     {
       "id": "6b12d930a25aab244851f164",
@@ -9517,7 +9715,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 61
+      "priorityRank": 62
     },
     {
       "id": "6b12d9307d800adfcfcb1bc9",
@@ -9656,7 +9854,7 @@
         "buzz": 6,
         "readiness": 10
       },
-      "priorityRank": 62
+      "priorityRank": 63
     },
     {
       "id": "6b12d92fa8ab5414d4983272",
@@ -9781,156 +9979,6 @@
       "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/a06ktee7hFull_Moon-Still_1.jpg",
       "stillImages": [
         "https://d2wsrejhnxatgp.cloudfront.net/partner/a06ktee7hFull_Moon-Still_1.jpg"
-      ],
-      "trailer": null,
-      "directorVibeTrailer": null,
-      "meetTheArtist": null,
-      "priorityScore": 52,
-      "priorityBreakdown": {
-        "section": 40,
-        "pedigree": 3,
-        "buzz": 6,
-        "readiness": 3
-      },
-      "priorityRank": 63
-    },
-    {
-      "id": "6b12d93096a8166091fc035e",
-      "name": "Memorial",
-      "url": "https://festival.sundance.org/program/film/6b12d93096a8166091fc035e",
-      "sections": [
-        "World Cinema Dramatic Competition"
-      ],
-      "category": "feature",
-      "formats": [
-        "Film",
-        "Feature"
-      ],
-      "genres": [
-        "Drama",
-        "Fiction"
-      ],
-      "interests": [
-        "LGBTQ+ Stories",
-        "Non-English Language",
-        "All Features",
-        "International"
-      ],
-      "accessibility": [
-        "English Subtitles",
-        "English SDH Subtitles"
-      ],
-      "runtime": 110,
-      "country": "Spain",
-      "language": "Catalan",
-      "year": "2027",
-      "availableOnline": true,
-      "hasMatinee": true,
-      "screenings": [
-        "Mon, Jan 25, 3:45 PM · Boulder Theater",
-        "Tue, Jan 26, 10:30 AM · Cinemark Century - 10"
-      ],
-      "screeningSlots": [
-        {
-          "date": "2027-01-25",
-          "dayLabel": "Mon, Jan 25",
-          "timeLabel": "3:45 PM",
-          "hour": 15,
-          "venue": "Boulder Theater",
-          "isMatineePass": true
-        },
-        {
-          "date": "2027-01-26",
-          "dayLabel": "Tue, Jan 26",
-          "timeLabel": "10:30 AM",
-          "hour": 10,
-          "venue": "Cinemark Century - 10",
-          "isMatineePass": true
-        },
-        {
-          "date": "2027-01-28",
-          "dayLabel": "Thu, Jan 28",
-          "timeLabel": "6:15 PM",
-          "hour": 18,
-          "venue": "Cinemark Century - 16",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-30",
-          "dayLabel": "Sat, Jan 30",
-          "timeLabel": "12:00 PM",
-          "hour": 12,
-          "venue": "Cinemark Century - 12",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-31",
-          "dayLabel": "Sun, Jan 31",
-          "timeLabel": "2:00 PM",
-          "hour": 14,
-          "venue": "Gordon Gamm, The Dairy",
-          "isMatineePass": false
-        }
-      ],
-      "creatorRole": "Director",
-      "directors": [
-        {
-          "name": "Sergi Pérez",
-          "previousWorks": []
-        }
-      ],
-      "cast": [
-        "Sergi López",
-        "Iria Del Río"
-      ],
-      "castMembers": [
-        {
-          "name": "Sergi López"
-        },
-        {
-          "name": "Iria Del Río"
-        }
-      ],
-      "additionalCast": [
-        "Anna Alarcón",
-        "Borja Espinosa",
-        "Ramón Pujol"
-      ],
-      "keyCrew": [
-        {
-          "role": "Exec. Producers",
-          "names": [
-            "Carla Sospedra",
-            "Jofre Farré",
-            "Alex Lafuente"
-          ],
-          "highlight": true
-        },
-        {
-          "role": "Cinematography",
-          "names": [
-            "Neus Ollé",
-            "(AEC"
-          ]
-        },
-        {
-          "role": "Music",
-          "names": [
-            "Nara is Neus"
-          ]
-        },
-        {
-          "role": "Writer",
-          "names": [
-            "Anna Cammany"
-          ]
-        }
-      ],
-      "shortDescription": "While transporting a cherished painting to Belgium, a grieving art curator named Manel is forced to confront the death of his husband and the family secrets his daughter has uncovered, setting him on a journey through memory, loss, and identity.",
-      "fullDescription": "While transporting a cherished painting to Belgium, a grieving art curator named Manel is forced to confront the death of his husband and the family secrets his daughter has uncovered, setting him on a journey through memory, loss, and identity.\n\nWhen it comes to honoring the memory of someone we love, is it possible to go too far? For director Sergi Pérez, the answer lies somewhere between grief and the enduring power of art. Elegantly constructed and emotionally resonant, Memorial centers on a strained father-daughter relationship. The film follows museum curator Manel (Sergi López), who is tasked with transporting a treasured painting to Belgium. Still mourning the loss of his husband, Manel struggles with the prospect of parting with the artwork, while his daughter Laia (Iria del Río) uncovers long-buried family secrets. For Pérez, curation is an act of devotion, one that raises questions about the ways we preserve, protect, and sometimes become consumed by memory. Anchored by exceptional performances and artful editing, Memorial invites us to hold several truths at once. — ZD",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/bi8oyt9haMemorial_still_3.jpg",
-      "stillImages": [
-        "https://d2wsrejhnxatgp.cloudfront.net/partner/bi8oyt9haMemorial_still_3.jpg"
       ],
       "trailer": null,
       "directorVibeTrailer": null,
@@ -10767,6 +10815,151 @@
       "priorityRank": 70
     },
     {
+      "id": "6b12d9309ac31e9bbec5eecb",
+      "name": "The Storyteller",
+      "url": "https://festival.sundance.org/program/film/6b12d9309ac31e9bbec5eecb",
+      "sections": [
+        "World Cinema Documentary Competition"
+      ],
+      "category": "feature",
+      "formats": [
+        "Film",
+        "Feature"
+      ],
+      "genres": [
+        "Nonfiction"
+      ],
+      "interests": [
+        "First-Time Features",
+        "BIPOC Stories",
+        "Non-English Language",
+        "All Features",
+        "International"
+      ],
+      "accessibility": [
+        "English Subtitles",
+        "English SDH Subtitles"
+      ],
+      "runtime": 90,
+      "country": "Palestine/United States",
+      "language": "Arabic",
+      "year": "2027",
+      "availableOnline": true,
+      "hasMatinee": true,
+      "screenings": [
+        "Wed, Jan 27, 10:30 AM · Cinemark Century - 10",
+        "Fri, Jan 29, 1:15 PM · Cinemark Century - 13"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "3:45 PM",
+          "hour": 15,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "10:00 AM",
+          "hour": 10,
+          "venue": "Casey",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "10:30 AM",
+          "hour": 10,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "1:15 PM",
+          "hour": 13,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "9:45 AM",
+          "hour": 9,
+          "venue": "Cinemark Century - 13",
+          "isMatineePass": false
+        }
+      ],
+      "creatorRole": "Director",
+      "directors": [
+        {
+          "name": "Bisan Owda",
+          "previousWorks": [
+            {
+              "title": "It's Bisan from Gaza and I'm Still Alive"
+            }
+          ]
+        }
+      ],
+      "cast": [],
+      "castMembers": [],
+      "additionalCast": [],
+      "keyCrew": [
+        {
+          "role": "Exec. Producers",
+          "names": [
+            "Malik Ali",
+            "Laura Poitras",
+            "Jess Devaney"
+          ],
+          "highlight": true
+        },
+        {
+          "role": "Cinematography",
+          "names": [
+            "Dahman Eyad"
+          ]
+        },
+        {
+          "role": "Music",
+          "names": [
+            "William Ryan Fritch",
+            "Suad Bushnaq"
+          ]
+        },
+        {
+          "role": "Writer",
+          "names": [
+            "Rabab Haj Yahya"
+          ]
+        }
+      ],
+      "shortDescription": "As genocide unfolds in Gaza, 25-year-old Bisan Owda chooses to stay in her homeland to document the stories, culture, and struggles of her people. With her crew of friends and family, she brings light to life beyond the headlines and memories of a world…",
+      "fullDescription": "As genocide unfolds in Gaza, 25-year-old Bisan Owda chooses to stay in her homeland to document the stories, culture, and struggles of her people. With her crew of friends and family, she brings light to life beyond the headlines and memories of a world shattered, but not lost.\n\nBisan Owda’s award-winning reporting from the ground in Gaza has brought the suffering around her to millions of viewers worldwide. Before the war, though, her work told a different story about Palestine: one of natural beauty and of a rich culture that has experienced great hardship but has not been defined by it. Now, Owda makes her feature directorial debut with a film that shows what the horrors since 2023 have felt like for those living through them, while also remembering what has been lost. With moments of profound joy and sorrow, The Storyteller is a powerful cinematic expression of Palestinian identity and its endurance. — SS",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/luwckx5siThe_Storyteller_still_1.jpg",
+      "stillImages": [
+        "https://d2wsrejhnxatgp.cloudfront.net/partner/luwckx5siThe_Storyteller_still_1.jpg"
+      ],
+      "trailer": null,
+      "directorVibeTrailer": null,
+      "meetTheArtist": {
+        "url": "https://www.youtube.com/watch?v=MhIxlcq-nq0",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/MhIxlcq-nq0?rel=0",
+        "title": "Meet the Artist 2027: Bisan Owda on “The Storyteller”",
+        "duration": "1:39"
+      },
+      "priorityScore": 51,
+      "priorityBreakdown": {
+        "section": 36,
+        "pedigree": 3,
+        "buzz": 6,
+        "readiness": 6
+      },
+      "priorityRank": 71
+    },
+    {
       "id": "6b12d932546229c15a554d55",
       "name": "Crashout",
       "url": "https://festival.sundance.org/program/film/6b12d932546229c15a554d55",
@@ -10912,7 +11105,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 71
+      "priorityRank": 72
     },
     {
       "id": "6b12d92fecdd0a0fce6ecb3e",
@@ -11045,7 +11238,7 @@
         "buzz": 6,
         "readiness": 10
       },
-      "priorityRank": 72
+      "priorityRank": 73
     },
     {
       "id": "6b12d9301b077b93adca4f34",
@@ -11197,7 +11390,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 73
+      "priorityRank": 74
     },
     {
       "id": "6b12d9304f768d7e52c6d8cb",
@@ -11331,7 +11524,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 74
+      "priorityRank": 75
     },
     {
       "id": "6b12d9303440da8c1ca669b4",
@@ -11458,7 +11651,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 75
+      "priorityRank": 76
     },
     {
       "id": "6b12d93097d21f787fe6ee51",
@@ -11616,7 +11809,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 76
+      "priorityRank": 77
     },
     {
       "id": "6b12d932e45747483b19871c",
@@ -11759,7 +11952,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 77
+      "priorityRank": 78
     },
     {
       "id": "6b12d9306ec7b3dc13dc742d",
@@ -11878,7 +12071,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 78
+      "priorityRank": 79
     },
     {
       "id": "6b12d9300a04aab21560c187",
@@ -12030,12 +12223,12 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 79
+      "priorityRank": 80
     },
     {
-      "id": "6b12d9309ac31e9bbec5eecb",
-      "name": "The Storyteller",
-      "url": "https://festival.sundance.org/program/film/6b12d9309ac31e9bbec5eecb",
+      "id": "6b12d9301f9cbbf43651e89a",
+      "name": "Sidelines",
+      "url": "https://festival.sundance.org/program/film/6b12d9301f9cbbf43651e89a",
       "sections": [
         "World Cinema Documentary Competition"
       ],
@@ -12048,73 +12241,80 @@
         "Nonfiction"
       ],
       "interests": [
-        "First-Time Features",
+        "Women-Centered Stories",
         "BIPOC Stories",
         "Non-English Language",
-        "All Features",
         "International"
       ],
       "accessibility": [
         "English Subtitles",
         "English SDH Subtitles"
       ],
-      "runtime": 90,
-      "country": "Palestine/United States",
-      "language": "Arabic",
+      "runtime": 80,
+      "country": "United Kingdom",
+      "language": "French",
       "year": "2027",
       "availableOnline": true,
       "hasMatinee": true,
       "screenings": [
-        "Wed, Jan 27, 10:30 AM · Cinemark Century - 10",
-        "Fri, Jan 29, 1:15 PM · Cinemark Century - 13"
+        "Thu, Jan 28, 4:45 PM · Cinemark Century - 13"
       ],
       "screeningSlots": [
         {
-          "date": "2027-01-22",
-          "dayLabel": "Fri, Jan 22",
-          "timeLabel": "3:45 PM",
-          "hour": 15,
-          "venue": "BHS Theater",
-          "isMatineePass": false
-        },
-        {
           "date": "2027-01-23",
           "dayLabel": "Sat, Jan 23",
-          "timeLabel": "10:00 AM",
-          "hour": 10,
-          "venue": "Casey",
+          "timeLabel": "4:30 PM",
+          "hour": 16,
+          "venue": "Gordon Gamm, The Dairy",
           "isMatineePass": false
         },
         {
-          "date": "2027-01-27",
-          "dayLabel": "Wed, Jan 27",
-          "timeLabel": "10:30 AM",
-          "hour": 10,
-          "venue": "Cinemark Century - 10",
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "12:00 PM",
+          "hour": 12,
+          "venue": "Cinemark Century - 12",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "4:45 PM",
+          "hour": 16,
+          "venue": "Cinemark Century - 13",
           "isMatineePass": true
         },
         {
           "date": "2027-01-29",
           "dayLabel": "Fri, Jan 29",
-          "timeLabel": "1:15 PM",
-          "hour": 13,
-          "venue": "Cinemark Century - 13",
-          "isMatineePass": true
+          "timeLabel": "6:15 PM",
+          "hour": 18,
+          "venue": "Cinemark Century - 16",
+          "isMatineePass": false
         },
         {
           "date": "2027-01-30",
           "dayLabel": "Sat, Jan 30",
-          "timeLabel": "9:45 AM",
-          "hour": 9,
-          "venue": "Cinemark Century - 13",
+          "timeLabel": "1:30 PM",
+          "hour": 13,
+          "venue": "eTown Hall",
           "isMatineePass": false
         }
       ],
       "creatorRole": "Director",
       "directors": [
         {
-          "name": "Bisan Owda",
+          "name": "Erin Sayder",
           "previousWorks": []
+        },
+        {
+          "name": "Rita Baghdadi",
+          "previousWorks": [
+            {
+              "title": "Sirens",
+              "year": "2022"
+            }
+          ]
         }
       ],
       "cast": [],
@@ -12122,56 +12322,45 @@
       "additionalCast": [],
       "keyCrew": [
         {
-          "role": "Exec. Producers",
+          "role": "Studio",
           "names": [
-            "Malik Ali",
-            "Laura Poitras",
-            "Jess Devaney"
+            "Lady and Bird Films"
           ],
           "highlight": true
         },
         {
-          "role": "Cinematography",
+          "role": "Exec. Producers",
           "names": [
-            "Dahman Eyad"
-          ]
+            "Hannah Bush Bailey",
+            "Rasha Mansouri",
+            "Hassan Elmasry"
+          ],
+          "highlight": true
         },
         {
           "role": "Music",
           "names": [
-            "William Ryan Fritch",
-            "Suad Bushnaq"
-          ]
-        },
-        {
-          "role": "Writer",
-          "names": [
-            "Rabab Haj Yahya"
+            "Jeremiah Hammerling"
           ]
         }
       ],
-      "shortDescription": "As genocide unfolds in Gaza, 25-year-old Bisan Owda chooses to stay in her homeland to document the stories, culture, and struggles of her people. With her crew of friends and family, she brings light to life beyond the headlines and memories of a world…",
-      "fullDescription": "As genocide unfolds in Gaza, 25-year-old Bisan Owda chooses to stay in her homeland to document the stories, culture, and struggles of her people. With her crew of friends and family, she brings light to life beyond the headlines and memories of a world shattered, but not lost.\n\nBisan Owda’s award-winning reporting from the ground in Gaza has brought the suffering around her to millions of viewers worldwide. Before the war, though, her work told a different story about Palestine: one of natural beauty and of a rich culture that has experienced great hardship but has not been defined by it. Now, Owda makes her feature directorial debut with a film that shows what the horrors since 2023 have felt like for those living through them, while also remembering what has been lost. With moments of profound joy and sorrow, The Storyteller is a powerful cinematic expression of Palestinian identity and its endurance. — SS",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/luwckx5siThe_Storyteller_still_1.jpg",
+      "shortDescription": "On the outskirts of Paris, a collective of young Muslim women fights for the right to play competitive soccer while wearing hijabs. As their case escalates, they must decide what sacrifices they’re willing to make in a struggle that grows far bigger than…",
+      "fullDescription": "On the outskirts of Paris, a collective of young Muslim women fights for the right to play competitive soccer while wearing hijabs. As their case escalates, they must decide what sacrifices they’re willing to make in a struggle that grows far bigger than the soccer field. \n\nWhen the French Football Federation banned hijabs during official soccer games, the women athletes of Les Hijabeuses entered a high-stakes legal match asserting their right to represent their religious and cultural identities. Rita Baghdadi (Sirens, 2022 Sundance Film Festival) returns to the Festival alongside co-director Erin Sayder with Sidelines.\n\nEmbedded with the group during its years-long campaign, the filmmakers capture an unbreakable sisterhood of smart, passionate advocates united by their love of soccer — and the shared experience of being sidelined game after game. A dynamic portrait of a burgeoning movement, featuring a vibrant ensemble of emerging leaders, crafty coaches, sharp lawyers, and loyal family, Sidelines offers a critical analysis of discriminatory policies, exposing the barriers to representation and highlighting the soulful fortitude needed to resist. — QS",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/e2bhqy7o7Sidelines_still_3.jpg",
       "stillImages": [
-        "https://d2wsrejhnxatgp.cloudfront.net/partner/luwckx5siThe_Storyteller_still_1.jpg"
+        "https://d2wsrejhnxatgp.cloudfront.net/partner/e2bhqy7o7Sidelines_still_3.jpg"
       ],
       "trailer": null,
       "directorVibeTrailer": null,
-      "meetTheArtist": {
-        "url": "https://www.youtube.com/watch?v=MhIxlcq-nq0",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/MhIxlcq-nq0?rel=0",
-        "title": "Meet the Artist 2027: Bisan Owda on “The Storyteller”",
-        "duration": "1:39"
-      },
+      "meetTheArtist": null,
       "priorityScore": 48,
       "priorityBreakdown": {
         "section": 36,
-        "pedigree": 0,
+        "pedigree": 3,
         "buzz": 6,
-        "readiness": 6
+        "readiness": 3
       },
-      "priorityRank": 80
+      "priorityRank": 81
     },
     {
       "id": "6b12d93044899f1b67a4a2fb",
@@ -12305,7 +12494,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 81
+      "priorityRank": 82
     },
     {
       "id": "6b12d92fdd540d954ebd2f7c",
@@ -12452,7 +12641,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 82
+      "priorityRank": 83
     },
     {
       "id": "6b12d92f8813cf10fc6b1398",
@@ -12602,7 +12791,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 83
+      "priorityRank": 84
     },
     {
       "id": "6b12d92fd40a0048cd73621d",
@@ -12753,7 +12942,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 84
+      "priorityRank": 85
     },
     {
       "id": "6b12d930268804c41e6139ed",
@@ -12915,7 +13104,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 85
+      "priorityRank": 86
     },
     {
       "id": "6b12ed6b236c395947b381ff",
@@ -13037,7 +13226,7 @@
         "buzz": 6,
         "readiness": 10
       },
-      "priorityRank": 86
+      "priorityRank": 87
     },
     {
       "id": "6b12f1e0f7486305d78b6a4c",
@@ -13159,7 +13348,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 87
+      "priorityRank": 88
     },
     {
       "id": "6b12d932cb1e9f43ef1a49c1",
@@ -13279,7 +13468,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 88
+      "priorityRank": 89
     },
     {
       "id": "6b12f2907d800adfcfcbf2d8",
@@ -13367,7 +13556,7 @@
         "buzz": 6,
         "readiness": 10
       },
-      "priorityRank": 89
+      "priorityRank": 90
     },
     {
       "id": "6b12d93026845e17e5545856",
@@ -13489,7 +13678,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 90
+      "priorityRank": 91
     },
     {
       "id": "6b12d92f2ad3eb9c5821ed95",
@@ -13612,7 +13801,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 91
+      "priorityRank": 92
     },
     {
       "id": "6b12d930de13181a4496da69",
@@ -13741,7 +13930,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 92
+      "priorityRank": 93
     },
     {
       "id": "6b12d92fa6c9ff68f74ad6f2",
@@ -13884,7 +14073,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 93
+      "priorityRank": 94
     },
     {
       "id": "6b12d92fd1b03a152345939d",
@@ -14017,7 +14206,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 94
+      "priorityRank": 95
     },
     {
       "id": "6b12d930dd540d954ebd3470",
@@ -14164,7 +14353,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 95
+      "priorityRank": 96
     },
     {
       "id": "6b12d93158c00260b95c0762",
@@ -14281,138 +14470,6 @@
       "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/j21dl3vmySanctuary_still_2.jpg",
       "stillImages": [
         "https://d2wsrejhnxatgp.cloudfront.net/partner/j21dl3vmySanctuary_still_2.jpg"
-      ],
-      "trailer": null,
-      "directorVibeTrailer": null,
-      "meetTheArtist": null,
-      "priorityScore": 45,
-      "priorityBreakdown": {
-        "section": 36,
-        "pedigree": 0,
-        "buzz": 6,
-        "readiness": 3
-      },
-      "priorityRank": 96
-    },
-    {
-      "id": "6b12d9301f9cbbf43651e89a",
-      "name": "Sidelines",
-      "url": "https://festival.sundance.org/program/film/6b12d9301f9cbbf43651e89a",
-      "sections": [
-        "World Cinema Documentary Competition"
-      ],
-      "category": "feature",
-      "formats": [
-        "Film",
-        "Feature"
-      ],
-      "genres": [
-        "Nonfiction"
-      ],
-      "interests": [
-        "Women-Centered Stories",
-        "BIPOC Stories",
-        "Non-English Language",
-        "International"
-      ],
-      "accessibility": [
-        "English Subtitles",
-        "English SDH Subtitles"
-      ],
-      "runtime": 80,
-      "country": "United Kingdom",
-      "language": "French",
-      "year": "2027",
-      "availableOnline": true,
-      "hasMatinee": true,
-      "screenings": [
-        "Thu, Jan 28, 4:45 PM · Cinemark Century - 13"
-      ],
-      "screeningSlots": [
-        {
-          "date": "2027-01-23",
-          "dayLabel": "Sat, Jan 23",
-          "timeLabel": "4:30 PM",
-          "hour": 16,
-          "venue": "Gordon Gamm, The Dairy",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-24",
-          "dayLabel": "Sun, Jan 24",
-          "timeLabel": "12:00 PM",
-          "hour": 12,
-          "venue": "Cinemark Century - 12",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-28",
-          "dayLabel": "Thu, Jan 28",
-          "timeLabel": "4:45 PM",
-          "hour": 16,
-          "venue": "Cinemark Century - 13",
-          "isMatineePass": true
-        },
-        {
-          "date": "2027-01-29",
-          "dayLabel": "Fri, Jan 29",
-          "timeLabel": "6:15 PM",
-          "hour": 18,
-          "venue": "Cinemark Century - 16",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-30",
-          "dayLabel": "Sat, Jan 30",
-          "timeLabel": "1:30 PM",
-          "hour": 13,
-          "venue": "eTown Hall",
-          "isMatineePass": false
-        }
-      ],
-      "creatorRole": "Director",
-      "directors": [
-        {
-          "name": "Erin Sayder",
-          "previousWorks": []
-        },
-        {
-          "name": "Rita Baghdadi",
-          "previousWorks": []
-        }
-      ],
-      "cast": [],
-      "castMembers": [],
-      "additionalCast": [],
-      "keyCrew": [
-        {
-          "role": "Studio",
-          "names": [
-            "Lady and Bird Films"
-          ],
-          "highlight": true
-        },
-        {
-          "role": "Exec. Producers",
-          "names": [
-            "Hannah Bush Bailey",
-            "Rasha Mansouri",
-            "Hassan Elmasry"
-          ],
-          "highlight": true
-        },
-        {
-          "role": "Music",
-          "names": [
-            "Jeremiah Hammerling"
-          ]
-        }
-      ],
-      "shortDescription": "On the outskirts of Paris, a collective of young Muslim women fights for the right to play competitive soccer while wearing hijabs. As their case escalates, they must decide what sacrifices they’re willing to make in a struggle that grows far bigger than…",
-      "fullDescription": "On the outskirts of Paris, a collective of young Muslim women fights for the right to play competitive soccer while wearing hijabs. As their case escalates, they must decide what sacrifices they’re willing to make in a struggle that grows far bigger than the soccer field. \n\nWhen the French Football Federation banned hijabs during official soccer games, the women athletes of Les Hijabeuses entered a high-stakes legal match asserting their right to represent their religious and cultural identities. Rita Baghdadi (Sirens, 2022 Sundance Film Festival) returns to the Festival alongside co-director Erin Sayder with Sidelines.\n\nEmbedded with the group during its years-long campaign, the filmmakers capture an unbreakable sisterhood of smart, passionate advocates united by their love of soccer — and the shared experience of being sidelined game after game. A dynamic portrait of a burgeoning movement, featuring a vibrant ensemble of emerging leaders, crafty coaches, sharp lawyers, and loyal family, Sidelines offers a critical analysis of discriminatory policies, exposing the barriers to representation and highlighting the soulful fortitude needed to resist. — QS",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/e2bhqy7o7Sidelines_still_3.jpg",
-      "stillImages": [
-        "https://d2wsrejhnxatgp.cloudfront.net/partner/e2bhqy7o7Sidelines_still_3.jpg"
       ],
       "trailer": null,
       "directorVibeTrailer": null,
@@ -16620,6 +16677,372 @@
       "priorityRank": 115
     },
     {
+      "id": "6b12d92f8c255b5bc4440bad",
+      "name": "Artou",
+      "url": "https://festival.sundance.org/program/film/6b12d92f8c255b5bc4440bad",
+      "sections": [
+        "New Frontier"
+      ],
+      "category": "new_frontier",
+      "formats": [
+        "Film",
+        "Feature"
+      ],
+      "genres": [
+        "Drama",
+        "Experimental",
+        "Nonfiction"
+      ],
+      "interests": [
+        "BIPOC Stories",
+        "Science & Technology",
+        "Indigenous Stories"
+      ],
+      "accessibility": [],
+      "runtime": 27,
+      "country": "France/Mauritania/Luxembourg/Qatar",
+      "language": "",
+      "year": "2027",
+      "availableOnline": false,
+      "creatorRole": "Lead Artist",
+      "directors": [
+        {
+          "name": "Abderrahmane Sissako",
+          "previousWorks": [
+            {
+              "title": "Timbuktu",
+              "year": "2014"
+            },
+            {
+              "title": "Bamako",
+              "year": "2006"
+            },
+            {
+              "title": "Waiting for Happiness",
+              "year": "2002"
+            }
+          ]
+        }
+      ],
+      "cast": [],
+      "castMembers": [],
+      "additionalCast": [],
+      "keyCrew": [
+        {
+          "role": "Exec. Producer",
+          "names": [
+            "Kessen Tall"
+          ],
+          "highlight": true
+        }
+      ],
+      "shortDescription": "After the death of their father in Europe, a family of three sisters and three brothers fulfills the patriarch’s final wish: to be laid to rest beside his father, in eternal sleep, in his native village in Mauritania.",
+      "fullDescription": "After the death of their father in Europe, a family of three sisters and three brothers fulfills the patriarch’s final wish: to be laid to rest beside his father, in eternal sleep, in his native village in Mauritania. \n\nArtou is an elegant 360-degree immersive cinema experience created by internationally renowned Mauritanian-born, Malian filmmaker Abderrahmane Sissako. Expanding his artistic practice into virtual reality, Sissako crafts a poetic, atmospheric journey through the last chapter of one man’s life. — SF",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/ve0ghnn87Artou_still_3.jpg",
+      "stillImages": [
+        "https://d2wsrejhnxatgp.cloudfront.net/partner/ve0ghnn87Artou_still_3.jpg"
+      ],
+      "trailer": null,
+      "directorVibeTrailer": {
+        "workTitle": "Timbuktu",
+        "workYear": "2014",
+        "directorName": "Abderrahmane Sissako",
+        "trailer": {
+          "url": "https://www.youtube.com/watch?v=f7YeoB5bSBY",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/f7YeoB5bSBY?rel=0",
+          "provider": "youtube",
+          "title": "TIMBUKTU Trailer | New Release 2015",
+          "source": "youtube"
+        }
+      },
+      "meetTheArtist": null,
+      "priorityScore": 27,
+      "priorityBreakdown": {
+        "section": 12,
+        "pedigree": 9,
+        "buzz": 0,
+        "readiness": 6
+      },
+      "priorityRank": 116
+    },
+    {
+      "id": "6b12d931bdb231dd5354e231",
+      "name": "BODY IN PLURAL (Telo u množini)",
+      "url": "https://festival.sundance.org/program/film/6b12d931bdb231dd5354e231",
+      "sections": [
+        "New Frontier"
+      ],
+      "category": "new_frontier",
+      "formats": [
+        "Film",
+        "Feature",
+        "Shorts"
+      ],
+      "genres": [
+        "Experimental",
+        "Nonfiction"
+      ],
+      "interests": [
+        "Women-Centered Stories",
+        "Non-English Language"
+      ],
+      "accessibility": [
+        "Photosensitivity"
+      ],
+      "runtime": 74,
+      "country": "Germany/France/Serbia/Bosnia and Herzegovina/Korea, Republic of",
+      "language": "Serbo-Croatian",
+      "year": "2027",
+      "availableOnline": false,
+      "hasMatinee": true,
+      "screenings": [
+        "Tue, Jan 26, 2:00 PM · eTown Hall",
+        "Fri, Jan 29, 11:00 AM · Cinemark Century - 5"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "2:00 PM",
+          "hour": 14,
+          "venue": "eTown Hall",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "11:00 AM",
+          "hour": 11,
+          "venue": "Cinemark Century - 5",
+          "isMatineePass": true
+        }
+      ],
+      "creatorRole": "Director",
+      "directors": [
+        {
+          "name": "Marta Popivoda",
+          "previousWorks": [
+            {
+              "title": "Landscapes of Resistance",
+              "year": "2021"
+            },
+            {
+              "title": "Yugoslavia, how ideology moved our collective body",
+              "year": "2013"
+            }
+          ]
+        }
+      ],
+      "cast": [
+        "Sonja Vukićević",
+        "Ligia Lewis"
+      ],
+      "castMembers": [
+        {
+          "name": "Sonja Vukićević"
+        },
+        {
+          "name": "Ligia Lewis"
+        }
+      ],
+      "additionalCast": [],
+      "keyCrew": [
+        {
+          "role": "Exec. Producer",
+          "names": [
+            "Jelena Angelovski"
+          ],
+          "highlight": true
+        },
+        {
+          "role": "Cinematography",
+          "names": [
+            "Ivan Marković"
+          ]
+        },
+        {
+          "role": "Music",
+          "names": [
+            "Branislav Jovančević"
+          ]
+        },
+        {
+          "role": "Writer",
+          "names": [
+            "Ana Vujanović"
+          ]
+        }
+      ],
+      "shortDescription": "From a 1988 mass performance in socialist Yugoslavia to present-day protests in Serbia, bodies and buildings carry the question of how freedom might still be imagined, not as possession, but as relation.",
+      "fullDescription": "From a 1988 mass performance in socialist Yugoslavia to present-day protests in Serbia, bodies and buildings carry the question of how freedom might still be imagined, not as possession, but as relation. \n\nFilmmaker Marta Popivoda sculpts a glitching visual language that evokes the transition of time and shifting political ideals. Archival footage of the 1988 Youth Day collides with its original lead dancer, Sonja Vukićević. Keeping the camera close to her, Popivoda creates a corporeal intimacy that contrasts with the era’s monumental architecture. Maurice Ravel’s Boléro carries the film back and forth through time and space as Vukićević recalls gestures from decades past.\n\nExpanding the dialogue beyond regional memory, American choreographer Ligia Lewis — who has created her own work to the same iconic score — arrives in Belgrade to collaborate with Vukićević. Communicating only through movement, the two women revisit each other’s bodily memories. \n\nFraming protests as the choreography of civil disobedience, Popivoda explores how dance can unlock the oppression and resistance stored within our bodies, and how our identities are ultimately forged through one another. — SO\n\nThis film contains strobe effects.",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/udabs3hebBODY_IN_PLURAL_(Telo_u_množini)_still_2 (3).jpg",
+      "stillImages": [
+        "https://d2wsrejhnxatgp.cloudfront.net/partner/udabs3hebBODY_IN_PLURAL_(Telo_u_množini)_still_2 (3).jpg"
+      ],
+      "trailer": null,
+      "directorVibeTrailer": {
+        "workTitle": "Landscapes of Resistance",
+        "workYear": "2021",
+        "directorName": "Marta Popivoda",
+        "trailer": {
+          "url": "https://www.youtube.com/watch?v=I2H_EwHlNS8",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/I2H_EwHlNS8?rel=0",
+          "provider": "youtube",
+          "title": "LANDSCAPES OF RESISTANCE trailer | BFI London Film Festival 2021",
+          "source": "youtube"
+        }
+      },
+      "meetTheArtist": null,
+      "priorityScore": 27,
+      "priorityBreakdown": {
+        "section": 12,
+        "pedigree": 9,
+        "buzz": 0,
+        "readiness": 6
+      },
+      "priorityRank": 117
+    },
+    {
+      "id": "6b12d932148079586a187f86",
+      "name": "Trees - In Six Parts",
+      "url": "https://festival.sundance.org/program/film/6b12d932148079586a187f86",
+      "sections": [
+        "New Frontier"
+      ],
+      "category": "new_frontier",
+      "formats": [
+        "Film",
+        "Feature"
+      ],
+      "genres": [
+        "Experimental",
+        "Suitable For All Ages",
+        "Nonfiction"
+      ],
+      "interests": [
+        "Environmental Stories"
+      ],
+      "accessibility": [],
+      "runtime": 65,
+      "country": "United States",
+      "language": "English",
+      "year": "2027",
+      "availableOnline": false,
+      "hasMatinee": false,
+      "screenings": [
+        "Thu, Jan 21, 6:00 PM · Roe Green Theatre",
+        "Fri, Jan 22, 10:30 AM · Roe Green Theatre"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-21",
+          "dayLabel": "Thu, Jan 21",
+          "timeLabel": "6:00 PM",
+          "hour": 18,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "10:30 AM",
+          "hour": 10,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        }
+      ],
+      "creatorRole": "Director",
+      "directors": [
+        {
+          "name": "Sam Green",
+          "previousWorks": [
+            {
+              "title": "The Weather Underground",
+              "year": "2002"
+            },
+            {
+              "title": "The Universal Language",
+              "year": "2011"
+            },
+            {
+              "title": "The Measure of All Things",
+              "year": "2014"
+            }
+          ]
+        }
+      ],
+      "cast": [
+        "Sam Green",
+        "Rebecca Solnit"
+      ],
+      "castMembers": [
+        {
+          "name": "Sam Green",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Sam_Green_2016.jpg/250px-Sam_Green_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+          "name": "Rebecca Solnit",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/2026-03-02_Rebecca_Solnit_at_the_Internet_Archive.jpg/250px-2026-03-02_Rebecca_Solnit_at_the_Internet_Archive.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        }
+      ],
+      "additionalCast": [],
+      "keyCrew": [
+        {
+          "role": "Exec. Producers",
+          "names": [
+            "Jessica Harrop",
+            "Moudhy Al-Rashid",
+            "Sam Frohman"
+          ],
+          "highlight": true
+        },
+        {
+          "role": "Cinematography",
+          "names": [
+            "Yoni Brook",
+            "Derek Howard"
+          ]
+        },
+        {
+          "role": "Music",
+          "names": [
+            "Sō Percussion"
+          ]
+        },
+        {
+          "role": "Writer",
+          "names": [
+            "Rebecca Solnit"
+          ]
+        }
+      ],
+      "shortDescription": "A celebration of the power of trees and all they can teach about being human, featuring live narration from Sam Green and Rebecca Solnit along with original music performed live by Sō Percussion.",
+      "fullDescription": "A celebration of the power of trees and all they can teach about being human, featuring live narration from Sam Green and Rebecca Solnit along with original music performed live by Sō Percussion. \n\nIt is easy to ignore a tree on the sidewalk while going about one’s daily business. But 10 years ago, when director Sam Green got jolted out of his normal routine, he noticed the golden rain tree next to his house for the first time. The tree gave him solace and planted a seed that has now grown into this beautiful, deeply meaningful sensorial meditation on the relationship between people and trees.\n\nTrees - In Six Parts is a sublime invitation to make community with trees and with people — such as George Orwell, Ersin Han Ersin, and Judi Dench — whose love for trees has given them another way of being in the world. Green’s sixth live documentary combines the immediacy of performance with the transportive magic of cinema to explore what trees may have to offer us during difficult times. — SF",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/rsbbvo5nhTrees_-_In_Six_Parts_still_1.jpg",
+      "stillImages": [
+        "https://d2wsrejhnxatgp.cloudfront.net/partner/rsbbvo5nhTrees_-_In_Six_Parts_still_1.jpg"
+      ],
+      "trailer": null,
+      "directorVibeTrailer": null,
+      "meetTheArtist": null,
+      "priorityScore": 27,
+      "priorityBreakdown": {
+        "section": 12,
+        "pedigree": 12,
+        "buzz": 0,
+        "readiness": 3
+      },
+      "priorityRank": 118
+    },
+    {
       "id": "6b12d931a6c9ff68f74adbd6",
       "name": "The Favoured",
       "url": "https://festival.sundance.org/program/film/6b12d931a6c9ff68f74adbd6",
@@ -16728,7 +17151,212 @@
         "buzz": 0,
         "readiness": 3
       },
-      "priorityRank": 116
+      "priorityRank": 119
+    },
+    {
+      "id": "6b12d931de13181a4496df50",
+      "name": "An Injury to All",
+      "url": "https://festival.sundance.org/program/film/6b12d931de13181a4496df50",
+      "sections": [
+        "New Frontier"
+      ],
+      "category": "new_frontier",
+      "formats": [
+        "Film",
+        "Feature"
+      ],
+      "genres": [
+        "Experimental",
+        "Nonfiction"
+      ],
+      "interests": [
+        "Biography"
+      ],
+      "accessibility": [],
+      "runtime": 84,
+      "country": "United States",
+      "language": "English",
+      "year": "2027",
+      "availableOnline": true,
+      "hasMatinee": true,
+      "screenings": [
+        "Tue, Jan 26, 4:30 PM · Gordon Gamm, The Dairy",
+        "Wed, Jan 27, 4:45 PM · Gordon Gamm, The Dairy"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "4:30 PM",
+          "hour": 16,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "4:45 PM",
+          "hour": 16,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": true
+        }
+      ],
+      "creatorRole": "Director",
+      "directors": [
+        {
+          "name": "Travis Wilkerson",
+          "previousWorks": [
+            {
+              "title": "Did You Wonder Who Fired the Gun?",
+              "year": "2017"
+            },
+            {
+              "title": "Through the Graves the Wind Is Blowing",
+              "year": "2024"
+            },
+            {
+              "title": "Machine Gun or Typewriter?",
+              "year": "2015"
+            }
+          ]
+        }
+      ],
+      "cast": [
+        "Travis Wilkerson"
+      ],
+      "castMembers": [
+        {
+          "name": "Travis Wilkerson"
+        }
+      ],
+      "additionalCast": [],
+      "keyCrew": [],
+      "shortDescription": "The frenzied final year of Frank Little, an American revolutionary, as he fights for the rights of immigrant workers in the shadow of a catastrophic war.",
+      "fullDescription": "The frenzied final year of Frank Little, an American revolutionary, as he fights for the rights of immigrant workers in the shadow of a catastrophic war. \n\nTravis Wilkerson returns to the Sundance Film Festival with this radical cinematic monument — commemorating the 250th anniversary of the United States of America — that opens a portal through layers of conventional national history to connect with the spirit of rebellion today.\n\nBoth a prequel to his 2001 film An Injury to One and an urgent postscript, An Injury to All traces the life of Industrial Workers of the World organizer Frank Little through childhood, up to his infamous murder in Butte, Montana. The essay film follows Little’s journey to his astonishing rise as a visionary organizer who built a potent movement reaching for a different kind of world.\n\nCharged with personal conviction, Travis Wilkerson summons the spirit of the early 20th-century Wobbly movement to perform the narration live. — SF",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/1il3jqj4dAn_Injury_to_All_still_2.jpg",
+      "stillImages": [
+        "https://d2wsrejhnxatgp.cloudfront.net/partner/1il3jqj4dAn_Injury_to_All_still_2.jpg"
+      ],
+      "trailer": null,
+      "directorVibeTrailer": null,
+      "meetTheArtist": null,
+      "priorityScore": 26,
+      "priorityBreakdown": {
+        "section": 12,
+        "pedigree": 11,
+        "buzz": 0,
+        "readiness": 3
+      },
+      "priorityRank": 120
+    },
+    {
+      "id": "6b12d92f9ac31e9bbec5e9e7",
+      "name": "Out of the Ashes",
+      "url": "https://festival.sundance.org/program/film/6b12d92f9ac31e9bbec5e9e7",
+      "sections": [
+        "New Frontier"
+      ],
+      "category": "new_frontier",
+      "formats": [
+        "Film",
+        "Feature"
+      ],
+      "genres": [
+        "Drama",
+        "Experimental",
+        "Animation",
+        "Nonfiction"
+      ],
+      "interests": [
+        "Women-Centered Stories",
+        "Environmental Stories",
+        "BIPOC Stories",
+        "Science & Technology"
+      ],
+      "accessibility": [],
+      "runtime": 28,
+      "country": "United States",
+      "language": "",
+      "year": "2027",
+      "availableOnline": false,
+      "creatorRole": "Lead Artist",
+      "directors": [
+        {
+          "name": "Rory Mitchell",
+          "previousWorks": []
+        },
+        {
+          "name": "Nonny de la Peña",
+          "previousWorks": [
+            {
+              "title": "Unconstitutional: The War on Our Civil Liberties",
+              "year": "2004"
+            }
+          ]
+        }
+      ],
+      "cast": [
+        "Adisah Grimes",
+        "David Low",
+        "Melissa Rivers",
+        "Emily Viglietta",
+        "Ana Medina-Whirledge",
+        "Courtney B. Vance"
+      ],
+      "castMembers": [
+        {
+          "name": "Adisah Grimes"
+        },
+        {
+          "name": "David Low"
+        },
+        {
+          "name": "Melissa Rivers",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Melissa_Rivers_2012_%28crop%29.jpg/250px-Melissa_Rivers_2012_%28crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "knownFor": "Joy"
+        },
+        {
+          "name": "Emily Viglietta"
+        },
+        {
+          "name": "Ana Medina-Whirledge"
+        }
+      ],
+      "additionalCast": [],
+      "keyCrew": [
+        {
+          "role": "Exec. Producers",
+          "names": [
+            "Chip Giller",
+            "Amy Seidenwurm"
+          ],
+          "highlight": true
+        },
+        {
+          "role": "Music",
+          "names": [
+            "Morgan Whirledge",
+            "Timothy Tomas Garcia"
+          ]
+        }
+      ],
+      "shortDescription": "Families affected by the Los Angeles firestorm share their experiences of loss and renewal in this immersive narrative. Memory, devastation, and hope are interwoven with scans from the immediate aftermath, blending the past and present as stories arise…",
+      "fullDescription": "Families affected by the Los Angeles firestorm share their experiences of loss and renewal in this immersive narrative. Memory, devastation, and hope are interwoven with scans from the immediate aftermath, blending the past and present as stories arise from the ashes of destroyed homes.\n\nMultidisciplinary journalist and virtual reality trailblazer Nonny de la Peña (Hunger in Los Angeles, 2012 Sundance Film Festival) returns to New Frontier, with collaborator Rory Mitchell to present this groundbreaking piece of immersive journalism about the 2025 Southern California wildfires.\n\nNarrated by actor Courtney B. Vance, Out of the Ashes places audiences amid the scorched neighborhoods of Altadena and Pacific Palisades to explore loss, resilience, and what it means to rebuild after a disaster. \n\nUsing bleeding-edge spatial capture technologies — including Gaussian splats — together with survivors’ personal photos and videos, de la Peña & Mitchell reconstruct physical and emotional places that were transformed or entirely lost, and bring audiences closer to the people and communities who survived the fires. — SF",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/20vwjbjkzOut_of_the_Ashes_still_1.jpg",
+      "stillImages": [
+        "https://d2wsrejhnxatgp.cloudfront.net/partner/20vwjbjkzOut_of_the_Ashes_still_1.jpg"
+      ],
+      "trailer": null,
+      "directorVibeTrailer": null,
+      "meetTheArtist": null,
+      "priorityScore": 24,
+      "priorityBreakdown": {
+        "section": 12,
+        "pedigree": 9,
+        "buzz": 0,
+        "readiness": 3
+      },
+      "priorityRank": 121
     },
     {
       "id": "6b12d93126845e17e5545d3a",
@@ -16854,7 +17482,7 @@
         "buzz": 0,
         "readiness": 3
       },
-      "priorityRank": 117
+      "priorityRank": 122
     },
     {
       "id": "6b12d931e45747483b198238",
@@ -16977,7 +17605,7 @@
         "buzz": 0,
         "readiness": 3
       },
-      "priorityRank": 118
+      "priorityRank": 123
     },
     {
       "id": "6b12d931a25aab244851f648",
@@ -17098,111 +17726,7 @@
         "buzz": 0,
         "readiness": 3
       },
-      "priorityRank": 119
-    },
-    {
-      "id": "6b12d92f9ac31e9bbec5e9e7",
-      "name": "Out of the Ashes",
-      "url": "https://festival.sundance.org/program/film/6b12d92f9ac31e9bbec5e9e7",
-      "sections": [
-        "New Frontier"
-      ],
-      "category": "new_frontier",
-      "formats": [
-        "Film",
-        "Feature"
-      ],
-      "genres": [
-        "Drama",
-        "Experimental",
-        "Animation",
-        "Nonfiction"
-      ],
-      "interests": [
-        "Women-Centered Stories",
-        "Environmental Stories",
-        "BIPOC Stories",
-        "Science & Technology"
-      ],
-      "accessibility": [],
-      "runtime": 28,
-      "country": "United States",
-      "language": "",
-      "year": "2027",
-      "availableOnline": false,
-      "creatorRole": "Lead Artist",
-      "directors": [
-        {
-          "name": "Rory Mitchell",
-          "previousWorks": []
-        },
-        {
-          "name": "Nonny de la Peña",
-          "previousWorks": []
-        }
-      ],
-      "cast": [
-        "Adisah Grimes",
-        "David Low",
-        "Melissa Rivers",
-        "Emily Viglietta",
-        "Ana Medina-Whirledge",
-        "Courtney B. Vance"
-      ],
-      "castMembers": [
-        {
-          "name": "Adisah Grimes"
-        },
-        {
-          "name": "David Low"
-        },
-        {
-          "name": "Melissa Rivers",
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Melissa_Rivers_2012_%28crop%29.jpg/250px-Melissa_Rivers_2012_%28crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "knownFor": "Joy"
-        },
-        {
-          "name": "Emily Viglietta"
-        },
-        {
-          "name": "Ana Medina-Whirledge"
-        }
-      ],
-      "additionalCast": [],
-      "keyCrew": [
-        {
-          "role": "Exec. Producers",
-          "names": [
-            "Chip Giller",
-            "Amy Seidenwurm"
-          ],
-          "highlight": true
-        },
-        {
-          "role": "Music",
-          "names": [
-            "Morgan Whirledge",
-            "Timothy Tomas Garcia"
-          ]
-        }
-      ],
-      "shortDescription": "Families affected by the Los Angeles firestorm share their experiences of loss and renewal in this immersive narrative. Memory, devastation, and hope are interwoven with scans from the immediate aftermath, blending the past and present as stories arise…",
-      "fullDescription": "Families affected by the Los Angeles firestorm share their experiences of loss and renewal in this immersive narrative. Memory, devastation, and hope are interwoven with scans from the immediate aftermath, blending the past and present as stories arise from the ashes of destroyed homes.\n\nMultidisciplinary journalist and virtual reality trailblazer Nonny de la Peña (Hunger in Los Angeles, 2012 Sundance Film Festival) returns to New Frontier, with collaborator Rory Mitchell to present this groundbreaking piece of immersive journalism about the 2025 Southern California wildfires.\n\nNarrated by actor Courtney B. Vance, Out of the Ashes places audiences amid the scorched neighborhoods of Altadena and Pacific Palisades to explore loss, resilience, and what it means to rebuild after a disaster. \n\nUsing bleeding-edge spatial capture technologies — including Gaussian splats — together with survivors’ personal photos and videos, de la Peña & Mitchell reconstruct physical and emotional places that were transformed or entirely lost, and bring audiences closer to the people and communities who survived the fires. — SF",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/20vwjbjkzOut_of_the_Ashes_still_1.jpg",
-      "stillImages": [
-        "https://d2wsrejhnxatgp.cloudfront.net/partner/20vwjbjkzOut_of_the_Ashes_still_1.jpg"
-      ],
-      "trailer": null,
-      "directorVibeTrailer": null,
-      "meetTheArtist": null,
-      "priorityScore": 21,
-      "priorityBreakdown": {
-        "section": 12,
-        "pedigree": 6,
-        "buzz": 0,
-        "readiness": 3
-      },
-      "priorityRank": 120
+      "priorityRank": 124
     },
     {
       "id": "6b12d92f566b262e572ae2a2",
@@ -17298,7 +17822,7 @@
         "buzz": 0,
         "readiness": 3
       },
-      "priorityRank": 121
+      "priorityRank": 125
     },
     {
       "id": "6b12d93147f4421541470f4a",
@@ -17413,7 +17937,7 @@
         "buzz": 0,
         "readiness": 3
       },
-      "priorityRank": 122
+      "priorityRank": 126
     },
     {
       "id": "6b12d92f44899f1b67a49e17",
@@ -17645,251 +18169,7 @@
         "buzz": 0,
         "readiness": 6
       },
-      "priorityRank": 123
-    },
-    {
-      "id": "6b12d931bdb231dd5354e231",
-      "name": "BODY IN PLURAL (Telo u množini)",
-      "url": "https://festival.sundance.org/program/film/6b12d931bdb231dd5354e231",
-      "sections": [
-        "New Frontier"
-      ],
-      "category": "new_frontier",
-      "formats": [
-        "Film",
-        "Feature",
-        "Shorts"
-      ],
-      "genres": [
-        "Experimental",
-        "Nonfiction"
-      ],
-      "interests": [
-        "Women-Centered Stories",
-        "Non-English Language"
-      ],
-      "accessibility": [
-        "Photosensitivity"
-      ],
-      "runtime": 74,
-      "country": "Germany/France/Serbia/Bosnia and Herzegovina/Korea, Republic of",
-      "language": "Serbo-Croatian",
-      "year": "2027",
-      "availableOnline": false,
-      "hasMatinee": true,
-      "screenings": [
-        "Tue, Jan 26, 2:00 PM · eTown Hall",
-        "Fri, Jan 29, 11:00 AM · Cinemark Century - 5"
-      ],
-      "screeningSlots": [
-        {
-          "date": "2027-01-25",
-          "dayLabel": "Mon, Jan 25",
-          "timeLabel": "9:00 PM",
-          "hour": 21,
-          "venue": "Roe Green Theatre",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-26",
-          "dayLabel": "Tue, Jan 26",
-          "timeLabel": "2:00 PM",
-          "hour": 14,
-          "venue": "eTown Hall",
-          "isMatineePass": true
-        },
-        {
-          "date": "2027-01-29",
-          "dayLabel": "Fri, Jan 29",
-          "timeLabel": "11:00 AM",
-          "hour": 11,
-          "venue": "Cinemark Century - 5",
-          "isMatineePass": true
-        }
-      ],
-      "creatorRole": "Director",
-      "directors": [
-        {
-          "name": "Marta Popivoda",
-          "previousWorks": []
-        }
-      ],
-      "cast": [
-        "Sonja Vukićević",
-        "Ligia Lewis"
-      ],
-      "castMembers": [
-        {
-          "name": "Sonja Vukićević"
-        },
-        {
-          "name": "Ligia Lewis"
-        }
-      ],
-      "additionalCast": [],
-      "keyCrew": [
-        {
-          "role": "Exec. Producer",
-          "names": [
-            "Jelena Angelovski"
-          ],
-          "highlight": true
-        },
-        {
-          "role": "Cinematography",
-          "names": [
-            "Ivan Marković"
-          ]
-        },
-        {
-          "role": "Music",
-          "names": [
-            "Branislav Jovančević"
-          ]
-        },
-        {
-          "role": "Writer",
-          "names": [
-            "Ana Vujanović"
-          ]
-        }
-      ],
-      "shortDescription": "From a 1988 mass performance in socialist Yugoslavia to present-day protests in Serbia, bodies and buildings carry the question of how freedom might still be imagined, not as possession, but as relation.",
-      "fullDescription": "From a 1988 mass performance in socialist Yugoslavia to present-day protests in Serbia, bodies and buildings carry the question of how freedom might still be imagined, not as possession, but as relation. \n\nFilmmaker Marta Popivoda sculpts a glitching visual language that evokes the transition of time and shifting political ideals. Archival footage of the 1988 Youth Day collides with its original lead dancer, Sonja Vukićević. Keeping the camera close to her, Popivoda creates a corporeal intimacy that contrasts with the era’s monumental architecture. Maurice Ravel’s Boléro carries the film back and forth through time and space as Vukićević recalls gestures from decades past.\n\nExpanding the dialogue beyond regional memory, American choreographer Ligia Lewis — who has created her own work to the same iconic score — arrives in Belgrade to collaborate with Vukićević. Communicating only through movement, the two women revisit each other’s bodily memories. \n\nFraming protests as the choreography of civil disobedience, Popivoda explores how dance can unlock the oppression and resistance stored within our bodies, and how our identities are ultimately forged through one another. — SO\n\nThis film contains strobe effects.",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/udabs3hebBODY_IN_PLURAL_(Telo_u_množini)_still_2 (3).jpg",
-      "stillImages": [
-        "https://d2wsrejhnxatgp.cloudfront.net/partner/udabs3hebBODY_IN_PLURAL_(Telo_u_množini)_still_2 (3).jpg"
-      ],
-      "trailer": null,
-      "directorVibeTrailer": null,
-      "meetTheArtist": null,
-      "priorityScore": 18,
-      "priorityBreakdown": {
-        "section": 12,
-        "pedigree": 3,
-        "buzz": 0,
-        "readiness": 3
-      },
-      "priorityRank": 124
-    },
-    {
-      "id": "6b12d932148079586a187f86",
-      "name": "Trees - In Six Parts",
-      "url": "https://festival.sundance.org/program/film/6b12d932148079586a187f86",
-      "sections": [
-        "New Frontier"
-      ],
-      "category": "new_frontier",
-      "formats": [
-        "Film",
-        "Feature"
-      ],
-      "genres": [
-        "Experimental",
-        "Suitable For All Ages",
-        "Nonfiction"
-      ],
-      "interests": [
-        "Environmental Stories"
-      ],
-      "accessibility": [],
-      "runtime": 65,
-      "country": "United States",
-      "language": "English",
-      "year": "2027",
-      "availableOnline": false,
-      "hasMatinee": false,
-      "screenings": [
-        "Thu, Jan 21, 6:00 PM · Roe Green Theatre",
-        "Fri, Jan 22, 10:30 AM · Roe Green Theatre"
-      ],
-      "screeningSlots": [
-        {
-          "date": "2027-01-21",
-          "dayLabel": "Thu, Jan 21",
-          "timeLabel": "6:00 PM",
-          "hour": 18,
-          "venue": "Roe Green Theatre",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-22",
-          "dayLabel": "Fri, Jan 22",
-          "timeLabel": "10:30 AM",
-          "hour": 10,
-          "venue": "Roe Green Theatre",
-          "isMatineePass": false
-        }
-      ],
-      "creatorRole": "Director",
-      "directors": [
-        {
-          "name": "Sam Green",
-          "previousWorks": []
-        }
-      ],
-      "cast": [
-        "Sam Green",
-        "Rebecca Solnit"
-      ],
-      "castMembers": [
-        {
-          "name": "Sam Green",
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Sam_Green_2016.jpg/250px-Sam_Green_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-        },
-        {
-          "name": "Rebecca Solnit",
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/2026-03-02_Rebecca_Solnit_at_the_Internet_Archive.jpg/250px-2026-03-02_Rebecca_Solnit_at_the_Internet_Archive.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-        }
-      ],
-      "additionalCast": [],
-      "keyCrew": [
-        {
-          "role": "Exec. Producers",
-          "names": [
-            "Jessica Harrop",
-            "Moudhy Al-Rashid",
-            "Sam Frohman"
-          ],
-          "highlight": true
-        },
-        {
-          "role": "Cinematography",
-          "names": [
-            "Yoni Brook",
-            "Derek Howard"
-          ]
-        },
-        {
-          "role": "Music",
-          "names": [
-            "Sō Percussion"
-          ]
-        },
-        {
-          "role": "Writer",
-          "names": [
-            "Rebecca Solnit"
-          ]
-        }
-      ],
-      "shortDescription": "A celebration of the power of trees and all they can teach about being human, featuring live narration from Sam Green and Rebecca Solnit along with original music performed live by Sō Percussion.",
-      "fullDescription": "A celebration of the power of trees and all they can teach about being human, featuring live narration from Sam Green and Rebecca Solnit along with original music performed live by Sō Percussion. \n\nIt is easy to ignore a tree on the sidewalk while going about one’s daily business. But 10 years ago, when director Sam Green got jolted out of his normal routine, he noticed the golden rain tree next to his house for the first time. The tree gave him solace and planted a seed that has now grown into this beautiful, deeply meaningful sensorial meditation on the relationship between people and trees.\n\nTrees - In Six Parts is a sublime invitation to make community with trees and with people — such as George Orwell, Ersin Han Ersin, and Judi Dench — whose love for trees has given them another way of being in the world. Green’s sixth live documentary combines the immediacy of performance with the transportive magic of cinema to explore what trees may have to offer us during difficult times. — SF",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/rsbbvo5nhTrees_-_In_Six_Parts_still_1.jpg",
-      "stillImages": [
-        "https://d2wsrejhnxatgp.cloudfront.net/partner/rsbbvo5nhTrees_-_In_Six_Parts_still_1.jpg"
-      ],
-      "trailer": null,
-      "directorVibeTrailer": null,
-      "meetTheArtist": null,
-      "priorityScore": 18,
-      "priorityBreakdown": {
-        "section": 12,
-        "pedigree": 3,
-        "buzz": 0,
-        "readiness": 3
-      },
-      "priorityRank": 125
+      "priorityRank": 127
     },
     {
       "id": "6b12d92f1f9cbbf43651e3b6",
@@ -17957,7 +18237,7 @@
         "buzz": 0,
         "readiness": 6
       },
-      "priorityRank": 126
+      "priorityRank": 128
     },
     {
       "id": "6b12d931f7486305d78a8036",
@@ -18057,90 +18337,7 @@
         "buzz": 0,
         "readiness": 3
       },
-      "priorityRank": 127
-    },
-    {
-      "id": "6b12d931de13181a4496df50",
-      "name": "An Injury to All",
-      "url": "https://festival.sundance.org/program/film/6b12d931de13181a4496df50",
-      "sections": [
-        "New Frontier"
-      ],
-      "category": "new_frontier",
-      "formats": [
-        "Film",
-        "Feature"
-      ],
-      "genres": [
-        "Experimental",
-        "Nonfiction"
-      ],
-      "interests": [
-        "Biography"
-      ],
-      "accessibility": [],
-      "runtime": 84,
-      "country": "United States",
-      "language": "English",
-      "year": "2027",
-      "availableOnline": true,
-      "hasMatinee": true,
-      "screenings": [
-        "Tue, Jan 26, 4:30 PM · Gordon Gamm, The Dairy",
-        "Wed, Jan 27, 4:45 PM · Gordon Gamm, The Dairy"
-      ],
-      "screeningSlots": [
-        {
-          "date": "2027-01-26",
-          "dayLabel": "Tue, Jan 26",
-          "timeLabel": "4:30 PM",
-          "hour": 16,
-          "venue": "Gordon Gamm, The Dairy",
-          "isMatineePass": true
-        },
-        {
-          "date": "2027-01-27",
-          "dayLabel": "Wed, Jan 27",
-          "timeLabel": "4:45 PM",
-          "hour": 16,
-          "venue": "Gordon Gamm, The Dairy",
-          "isMatineePass": true
-        }
-      ],
-      "creatorRole": "Director",
-      "directors": [
-        {
-          "name": "Travis Wilkerson",
-          "previousWorks": []
-        }
-      ],
-      "cast": [
-        "Travis Wilkerson"
-      ],
-      "castMembers": [
-        {
-          "name": "Travis Wilkerson"
-        }
-      ],
-      "additionalCast": [],
-      "keyCrew": [],
-      "shortDescription": "The frenzied final year of Frank Little, an American revolutionary, as he fights for the rights of immigrant workers in the shadow of a catastrophic war.",
-      "fullDescription": "The frenzied final year of Frank Little, an American revolutionary, as he fights for the rights of immigrant workers in the shadow of a catastrophic war. \n\nTravis Wilkerson returns to the Sundance Film Festival with this radical cinematic monument — commemorating the 250th anniversary of the United States of America — that opens a portal through layers of conventional national history to connect with the spirit of rebellion today.\n\nBoth a prequel to his 2001 film An Injury to One and an urgent postscript, An Injury to All traces the life of Industrial Workers of the World organizer Frank Little through childhood, up to his infamous murder in Butte, Montana. The essay film follows Little’s journey to his astonishing rise as a visionary organizer who built a potent movement reaching for a different kind of world.\n\nCharged with personal conviction, Travis Wilkerson summons the spirit of the early 20th-century Wobbly movement to perform the narration live. — SF",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/1il3jqj4dAn_Injury_to_All_still_2.jpg",
-      "stillImages": [
-        "https://d2wsrejhnxatgp.cloudfront.net/partner/1il3jqj4dAn_Injury_to_All_still_2.jpg"
-      ],
-      "trailer": null,
-      "directorVibeTrailer": null,
-      "meetTheArtist": null,
-      "priorityScore": 17,
-      "priorityBreakdown": {
-        "section": 12,
-        "pedigree": 2,
-        "buzz": 0,
-        "readiness": 3
-      },
-      "priorityRank": 128
+      "priorityRank": 129
     },
     {
       "id": "6b12d931566b262e572af15c",
@@ -18215,7 +18412,7 @@
         "buzz": 0,
         "readiness": 3
       },
-      "priorityRank": 129
+      "priorityRank": 130
     },
     {
       "id": "6b12d931f979bbb8e2c912cc",
@@ -18305,7 +18502,7 @@
         "buzz": 0,
         "readiness": 3
       },
-      "priorityRank": 130
+      "priorityRank": 131
     },
     {
       "id": "6b12d92f566b262e572ae786",
@@ -18354,71 +18551,6 @@
       "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/0z8uqdxsuAncestral_Intelligence_Network_Echolocation_still_2.jpg",
       "stillImages": [
         "https://d2wsrejhnxatgp.cloudfront.net/partner/0z8uqdxsuAncestral_Intelligence_Network_Echolocation_still_2.jpg"
-      ],
-      "trailer": null,
-      "directorVibeTrailer": null,
-      "meetTheArtist": null,
-      "priorityScore": 15,
-      "priorityBreakdown": {
-        "section": 12,
-        "pedigree": 0,
-        "buzz": 0,
-        "readiness": 3
-      },
-      "priorityRank": 131
-    },
-    {
-      "id": "6b12d92f8c255b5bc4440bad",
-      "name": "Artou",
-      "url": "https://festival.sundance.org/program/film/6b12d92f8c255b5bc4440bad",
-      "sections": [
-        "New Frontier"
-      ],
-      "category": "new_frontier",
-      "formats": [
-        "Film",
-        "Feature"
-      ],
-      "genres": [
-        "Drama",
-        "Experimental",
-        "Nonfiction"
-      ],
-      "interests": [
-        "BIPOC Stories",
-        "Science & Technology",
-        "Indigenous Stories"
-      ],
-      "accessibility": [],
-      "runtime": 27,
-      "country": "France/Mauritania/Luxembourg/Qatar",
-      "language": "",
-      "year": "2027",
-      "availableOnline": false,
-      "creatorRole": "Lead Artist",
-      "directors": [
-        {
-          "name": "Abderrahmane Sissako",
-          "previousWorks": []
-        }
-      ],
-      "cast": [],
-      "castMembers": [],
-      "additionalCast": [],
-      "keyCrew": [
-        {
-          "role": "Exec. Producer",
-          "names": [
-            "Kessen Tall"
-          ],
-          "highlight": true
-        }
-      ],
-      "shortDescription": "After the death of their father in Europe, a family of three sisters and three brothers fulfills the patriarch’s final wish: to be laid to rest beside his father, in eternal sleep, in his native village in Mauritania.",
-      "fullDescription": "After the death of their father in Europe, a family of three sisters and three brothers fulfills the patriarch’s final wish: to be laid to rest beside his father, in eternal sleep, in his native village in Mauritania. \n\nArtou is an elegant 360-degree immersive cinema experience created by internationally renowned Mauritanian-born, Malian filmmaker Abderrahmane Sissako. Expanding his artistic practice into virtual reality, Sissako crafts a poetic, atmospheric journey through the last chapter of one man’s life. — SF",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/ve0ghnn87Artou_still_3.jpg",
-      "stillImages": [
-        "https://d2wsrejhnxatgp.cloudfront.net/partner/ve0ghnn87Artou_still_3.jpg"
       ],
       "trailer": null,
       "directorVibeTrailer": null,
