@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-23T16:16:22.356Z",
+  "generatedAt": "2026-12-29T16:56:08.476Z",
   "festival": "Sundance 2027",
   "sourceStats": {
     "rawCount": 142,
     "filteredCount": 136,
     "withTrailer": 11,
     "withDirectorVibe": 26,
-    "withMeetTheArtist": 44,
+    "withMeetTheArtist": 46,
     "withCastPortraits": 55,
-    "withDirectorHistory": 58,
+    "withDirectorHistory": 59,
     "tmdbEnabled": false
   },
   "films": [
@@ -2393,6 +2393,128 @@
       "priorityRank": 14
     },
     {
+      "id": "6b12d8f1634435e7c2246175",
+      "name": "Perfect Circle (this is not an R.E.M. documentary)",
+      "url": "https://festival.sundance.org/program/film/6b12d8f1634435e7c2246175",
+      "sections": [
+        "Premieres"
+      ],
+      "category": "feature",
+      "formats": [
+        "Film",
+        "Feature"
+      ],
+      "genres": [
+        "Nonfiction"
+      ],
+      "interests": [
+        "Music Films",
+        "All Features",
+        "Biography"
+      ],
+      "accessibility": [
+        "Closed Caption",
+        "Open Caption"
+      ],
+      "runtime": 115,
+      "country": "United States",
+      "language": "English",
+      "year": "2026",
+      "availableOnline": false,
+      "hasMatinee": true,
+      "screenings": [
+        "Tue, Jan 26, 3:30 PM · Chautauqua Auditorium",
+        "Thu, Jan 28, 2:00 PM · Cinemark Century - 10"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "3:30 PM",
+          "hour": 15,
+          "venue": "Chautauqua Auditorium",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "6:00 PM",
+          "hour": 18,
+          "venue": "Roe Green Theatre",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "2:00 PM",
+          "hour": 14,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "2:00 PM",
+          "hour": 14,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": false
+        }
+      ],
+      "creatorRole": "Director",
+      "directors": [
+        {
+          "name": "Lance Bangs",
+          "previousWorks": [
+            {
+              "title": "The Greatest Event in Television History"
+            },
+            {
+              "title": "John Hodgman: Ragnarok",
+              "year": "2013"
+            },
+            {
+              "title": "Torrance Rises",
+              "year": "1999"
+            }
+          ]
+        }
+      ],
+      "cast": [],
+      "castMembers": [],
+      "additionalCast": [],
+      "keyCrew": [
+        {
+          "role": "Exec. Producer",
+          "names": [
+            "Dante Bellini Jr."
+          ],
+          "highlight": true
+        }
+      ],
+      "shortDescription": "An Oscar-nominated actor questioning his next chapter joins up with his renowned musician friends to play the music of R.E.M. and ends up touring the globe, forging new friendships, and (briefly) enticing one of the world’s biggest and most influential…",
+      "fullDescription": "An Oscar-nominated actor questioning his next chapter joins up with his renowned musician friends to play the music of R.E.M. and ends up touring the globe, forging new friendships, and (briefly) enticing one of the world’s biggest and most influential bands back to the stage.\n\nOpening with the swan song of the band’s career, Perfect Circle (this is not an R.E.M. documentary) communicates its intent up front. Instead of an examination of R.E.M.’s ascent, director Lance Bangs provides a glimpse into a series of unlikely relationships built around the ineffable spirit the legendary rock band left in its wake.\n\nInterlacing decades of live footage and heartfelt conversations, Bangs follows the rise of a new group — boasting several intriguing members — that pays tribute to R.E.M.’s legacy, along with the connections its members find with generations of fans and musicians. Rather than looking longingly toward the past, the film explores the enduring ripples of inspiration and community that art can leave behind, even years after its creators might expect. — JH",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/pqojhyqnyPerfect_Circle_(this_is_not_an_R.E.M._documentary)_still_2.jpg",
+      "stillImages": [
+        "https://d2wsrejhnxatgp.cloudfront.net/partner/pqojhyqnyPerfect_Circle_(this_is_not_an_R.E.M._documentary)_still_2.jpg"
+      ],
+      "trailer": null,
+      "directorVibeTrailer": null,
+      "meetTheArtist": {
+        "url": "https://www.youtube.com/watch?v=onzEt80wpmE",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/onzEt80wpmE?rel=0",
+        "title": "Meet the Artist 2027: Lance Bangs on “Perfect Circle (this is not an R.E.M. documentary)”",
+        "duration": "1:18"
+      },
+      "priorityScore": 66,
+      "priorityBreakdown": {
+        "section": 45,
+        "pedigree": 9,
+        "buzz": 6,
+        "readiness": 6
+      },
+      "priorityRank": 15
+    },
+    {
       "id": "6b12d932bdb231dd5354e715",
       "name": "The Chaperones",
       "url": "https://festival.sundance.org/program/film/6b12d932bdb231dd5354e715",
@@ -2569,7 +2691,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 15
+      "priorityRank": 16
     },
     {
       "id": "6b12d9311dad703f27eb5615",
@@ -2731,7 +2853,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 16
+      "priorityRank": 17
     },
     {
       "id": "6b12d92fa25aab244851ec80",
@@ -2884,123 +3006,6 @@
         "pedigree": 9,
         "buzz": 6,
         "readiness": 6
-      },
-      "priorityRank": 17
-    },
-    {
-      "id": "6b12d8f1634435e7c2246175",
-      "name": "Perfect Circle (this is not an R.E.M. documentary)",
-      "url": "https://festival.sundance.org/program/film/6b12d8f1634435e7c2246175",
-      "sections": [
-        "Premieres"
-      ],
-      "category": "feature",
-      "formats": [
-        "Film",
-        "Feature"
-      ],
-      "genres": [
-        "Nonfiction"
-      ],
-      "interests": [
-        "Music Films",
-        "All Features",
-        "Biography"
-      ],
-      "accessibility": [
-        "Closed Caption",
-        "Open Caption"
-      ],
-      "runtime": 115,
-      "country": "United States",
-      "language": "English",
-      "year": "2026",
-      "availableOnline": false,
-      "hasMatinee": true,
-      "screenings": [
-        "Tue, Jan 26, 3:30 PM · Chautauqua Auditorium",
-        "Thu, Jan 28, 2:00 PM · Cinemark Century - 10"
-      ],
-      "screeningSlots": [
-        {
-          "date": "2027-01-26",
-          "dayLabel": "Tue, Jan 26",
-          "timeLabel": "3:30 PM",
-          "hour": 15,
-          "venue": "Chautauqua Auditorium",
-          "isMatineePass": true
-        },
-        {
-          "date": "2027-01-27",
-          "dayLabel": "Wed, Jan 27",
-          "timeLabel": "6:00 PM",
-          "hour": 18,
-          "venue": "Roe Green Theatre",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-28",
-          "dayLabel": "Thu, Jan 28",
-          "timeLabel": "2:00 PM",
-          "hour": 14,
-          "venue": "Cinemark Century - 10",
-          "isMatineePass": true
-        },
-        {
-          "date": "2027-01-30",
-          "dayLabel": "Sat, Jan 30",
-          "timeLabel": "2:00 PM",
-          "hour": 14,
-          "venue": "Cinemark Century - 10",
-          "isMatineePass": false
-        }
-      ],
-      "creatorRole": "Director",
-      "directors": [
-        {
-          "name": "Lance Bangs",
-          "previousWorks": [
-            {
-              "title": "The Greatest Event in Television History"
-            },
-            {
-              "title": "John Hodgman: Ragnarok",
-              "year": "2013"
-            },
-            {
-              "title": "Torrance Rises",
-              "year": "1999"
-            }
-          ]
-        }
-      ],
-      "cast": [],
-      "castMembers": [],
-      "additionalCast": [],
-      "keyCrew": [
-        {
-          "role": "Exec. Producer",
-          "names": [
-            "Dante Bellini Jr."
-          ],
-          "highlight": true
-        }
-      ],
-      "shortDescription": "An Oscar-nominated actor questioning his next chapter joins up with his renowned musician friends to play the music of R.E.M. and ends up touring the globe, forging new friendships, and (briefly) enticing one of the world’s biggest and most influential…",
-      "fullDescription": "An Oscar-nominated actor questioning his next chapter joins up with his renowned musician friends to play the music of R.E.M. and ends up touring the globe, forging new friendships, and (briefly) enticing one of the world’s biggest and most influential bands back to the stage.\n\nOpening with the swan song of the band’s career, Perfect Circle (this is not an R.E.M. documentary) communicates its intent up front. Instead of an examination of R.E.M.’s ascent, director Lance Bangs provides a glimpse into a series of unlikely relationships built around the ineffable spirit the legendary rock band left in its wake.\n\nInterlacing decades of live footage and heartfelt conversations, Bangs follows the rise of a new group — boasting several intriguing members — that pays tribute to R.E.M.’s legacy, along with the connections its members find with generations of fans and musicians. Rather than looking longingly toward the past, the film explores the enduring ripples of inspiration and community that art can leave behind, even years after its creators might expect. — JH",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/pqojhyqnyPerfect_Circle_(this_is_not_an_R.E.M._documentary)_still_2.jpg",
-      "stillImages": [
-        "https://d2wsrejhnxatgp.cloudfront.net/partner/pqojhyqnyPerfect_Circle_(this_is_not_an_R.E.M._documentary)_still_2.jpg"
-      ],
-      "trailer": null,
-      "directorVibeTrailer": null,
-      "meetTheArtist": null,
-      "priorityScore": 63,
-      "priorityBreakdown": {
-        "section": 45,
-        "pedigree": 9,
-        "buzz": 6,
-        "readiness": 3
       },
       "priorityRank": 18
     },
@@ -4261,6 +4266,193 @@
       "priorityRank": 26
     },
     {
+      "id": "6b12d930225e837285cf7d8e",
+      "name": "Brides",
+      "url": "https://festival.sundance.org/program/film/6b12d930225e837285cf7d8e",
+      "sections": [
+        "Midnight"
+      ],
+      "category": "feature",
+      "formats": [
+        "Film",
+        "Feature"
+      ],
+      "genres": [
+        "Romance",
+        "Thriller",
+        "Horror",
+        "Fiction"
+      ],
+      "interests": [
+        "Women-Centered Stories",
+        "All Features"
+      ],
+      "accessibility": [
+        "Closed Caption",
+        "Open Caption",
+        "Audio Description"
+      ],
+      "runtime": 115,
+      "country": "United States",
+      "language": "English",
+      "year": "2026",
+      "availableOnline": false,
+      "hasMatinee": false,
+      "screenings": [
+        "Thu, Jan 21, 11:00 PM · Boulder Theater",
+        "Fri, Jan 22, 9:30 PM · Muenzinger Auditorium",
+        "Wed, Jan 27, 5:15 PM · Cinemark Century - 8",
+        "Thu, Jan 28, 8:00 PM · Macky Auditorium"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-21",
+          "dayLabel": "Thu, Jan 21",
+          "timeLabel": "11:00 PM",
+          "hour": 23,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "9:30 PM",
+          "hour": 21,
+          "venue": "Muenzinger Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "5:15 PM",
+          "hour": 17,
+          "venue": "Cinemark Century - 8",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "8:00 PM",
+          "hour": 20,
+          "venue": "Macky Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "5:15 PM",
+          "hour": 17,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        }
+      ],
+      "creatorRole": "Director",
+      "directors": [
+        {
+          "name": "Chloe Okuno",
+          "previousWorks": [
+            {
+              "title": "Watcher",
+              "year": "2022"
+            },
+            {
+              "title": "Quiet for No Reason",
+              "year": "2024"
+            },
+            {
+              "title": "What's Done in The Dark",
+              "year": "2022"
+            }
+          ]
+        }
+      ],
+      "cast": [
+        "Olivia Cooke",
+        "Harry Lawtey",
+        "Jodie Turner-Smith",
+        "Viola Prettejohn",
+        "Burn Gorman"
+      ],
+      "castMembers": [
+        {
+          "name": "Olivia Cooke",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Olivia_Cooke_at_the_2026_Toronto_International_Film_Festival_%28cropped%29.jpg/250px-Olivia_Cooke_at_the_2026_Toronto_International_Film_Festival_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "knownFor": "House of the Dragon"
+        },
+        {
+          "name": "Harry Lawtey",
+          "knownFor": "Joker: Folie à Deux"
+        },
+        {
+          "name": "Jodie Turner-Smith",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Jodie_Turner-Smith_by_Gage_Skidmore.jpg/250px-Jodie_Turner-Smith_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "knownFor": "The Acolyte"
+        },
+        {
+          "name": "Viola Prettejohn",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Viola_Prettejohn_at_the_Venice_Film_Festival_2025.jpg/250px-Viola_Prettejohn_at_the_Venice_Film_Festival_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "knownFor": "The Testament of Ann Lee"
+        },
+        {
+          "name": "Burn Gorman",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Burn_Gorman_2.jpg/250px-Burn_Gorman_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "knownFor": "Game of Thrones"
+        }
+      ],
+      "additionalCast": [],
+      "keyCrew": [
+        {
+          "role": "Exec. Producers",
+          "names": [
+            "Tom Quinn",
+            "Jeff Deutchman",
+            "Kate Gondwe"
+          ],
+          "highlight": true
+        },
+        {
+          "role": "Cinematography",
+          "names": [
+            "Benjamin Kirk Nielsen"
+          ]
+        },
+        {
+          "role": "Music",
+          "names": [
+            "Dominique Plante"
+          ]
+        }
+      ],
+      "shortDescription": "While vacationing in Italy in 1961, Sally Bishop and her husband become stranded at a remote villa run by a mysterious count and a household of beautiful, deathless women. Sally gets entangled in their world of seduction and violence, surrendering to her…",
+      "fullDescription": "While vacationing in Italy in 1961, Sally Bishop and her husband become stranded at a remote villa run by a mysterious count and a household of beautiful, deathless women. Sally gets entangled in their world of seduction and violence, surrendering to her desires as her own dark transformation unfolds. \n\nWriter-director Chloe Okuno returns to the Sundance Film Festival with her highly anticipated follow-up to Watcher (2022), this time choosing to detonate one of horror’s beloved canons by injecting the myth of Dracula with much-needed jolts of electricity and ingenuity. Olivia Cooke gives a captivating and beguiling performance as Sally, her gradual descent into the shadows taking hold as the boundaries of time and identity wither away. Through the eyes of the undying women flanking her, we are lured into the world of a charming and enigmatic force who is more than he appears — and sometimes less. Stylish, bloody, and dripping with languid sensuality, Brides invites us to an eternal party that’s as bewitching as it is perilous, shaping a new Gothic horror for the ages. — AS",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/bmt7brb76Brides-Still_1.jpg",
+      "stillImages": [
+        "https://d2wsrejhnxatgp.cloudfront.net/partner/bmt7brb76Brides-Still_1.jpg"
+      ],
+      "trailer": null,
+      "directorVibeTrailer": {
+        "workTitle": "Watcher",
+        "workYear": "2022",
+        "directorName": "Chloe Okuno",
+        "trailer": {
+          "url": "https://www.youtube.com/watch?v=HZEiISRC3X8",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/HZEiISRC3X8?rel=0",
+          "provider": "youtube",
+          "title": "Watcher - Official Teaser Trailer (2022) Maika Monroe, Karl Glusman",
+          "source": "youtube"
+        }
+      },
+      "meetTheArtist": null,
+      "priorityScore": 59,
+      "priorityBreakdown": {
+        "section": 32,
+        "pedigree": 15,
+        "buzz": 6,
+        "readiness": 6
+      },
+      "priorityRank": 27
+    },
+    {
       "id": "6b12d93293c2715488f0c23e",
       "name": "Diamond",
       "url": "https://festival.sundance.org/program/film/6b12d93293c2715488f0c23e",
@@ -4440,7 +4632,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 27
+      "priorityRank": 28
     },
     {
       "id": "6b12d92f1b077b93adca4a50",
@@ -4609,7 +4801,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 28
+      "priorityRank": 29
     },
     {
       "id": "6b12d92ff19a6ca369add5fd",
@@ -4773,7 +4965,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 29
+      "priorityRank": 30
     },
     {
       "id": "6b12d92fd5c76681ac35c37a",
@@ -4921,7 +5113,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 30
+      "priorityRank": 31
     },
     {
       "id": "6b12d930f4a07efd12036764",
@@ -5084,7 +5276,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 31
+      "priorityRank": 32
     },
     {
       "id": "6b12d930d5c76681ac35c85e",
@@ -5227,7 +5419,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 32
+      "priorityRank": 33
     },
     {
       "id": "6b12d92f63ae748b53009308",
@@ -5377,7 +5569,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 33
+      "priorityRank": 34
     },
     {
       "id": "6b12d93012cc2a27444aeb94",
@@ -5528,7 +5720,156 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 34
+      "priorityRank": 35
+    },
+    {
+      "id": "6b12d92f10f49165d420e7ec",
+      "name": "The Arrival",
+      "url": "https://festival.sundance.org/program/film/6b12d92f10f49165d420e7ec",
+      "sections": [
+        "World Cinema Dramatic Competition"
+      ],
+      "category": "feature",
+      "formats": [
+        "Film",
+        "Feature"
+      ],
+      "genres": [
+        "Drama",
+        "Fiction"
+      ],
+      "interests": [
+        "First-Time Features",
+        "BIPOC Stories",
+        "International"
+      ],
+      "accessibility": [
+        "Closed Caption",
+        "Photosensitivity",
+        "Open Caption"
+      ],
+      "runtime": 88,
+      "country": "United Kingdom",
+      "language": "English",
+      "year": "2025",
+      "availableOnline": true,
+      "hasMatinee": true,
+      "screenings": [
+        "Thu, Jan 28, 9:00 AM · Boulder Theater"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-22",
+          "dayLabel": "Fri, Jan 22",
+          "timeLabel": "3:30 PM",
+          "hour": 15,
+          "venue": "Chautauqua Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "10:30 AM",
+          "hour": 10,
+          "venue": "Muenzinger Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "7:30 PM",
+          "hour": 19,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "9:00 AM",
+          "hour": 9,
+          "venue": "Boulder Theater",
+          "isMatineePass": true
+        }
+      ],
+      "creatorRole": "Director",
+      "directors": [
+        {
+          "name": "Bijan Sheibani",
+          "previousWorks": []
+        }
+      ],
+      "cast": [
+        "Kingsley Ben-Adir",
+        "Archie Madekwe",
+        "Alex Descas",
+        "Joanna Scanlan"
+      ],
+      "castMembers": [
+        {
+          "name": "Kingsley Ben-Adir",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Kingsley_Ben-Adir_at_the_79th_Locarno_Film_Festival_02_%28cropped%29.jpg/250px-Kingsley_Ben-Adir_at_the_79th_Locarno_Film_Festival_02_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "knownFor": "Barbie"
+        },
+        {
+          "name": "Archie Madekwe",
+          "knownFor": "Midsommar"
+        },
+        {
+          "name": "Alex Descas",
+          "knownFor": "Only Lovers Left Alive"
+        },
+        {
+          "name": "Joanna Scanlan",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Joanna_Scanlan_2019.jpg/250px-Joanna_Scanlan_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "knownFor": "Stardust"
+        }
+      ],
+      "additionalCast": [],
+      "keyCrew": [
+        {
+          "role": "Producers",
+          "names": [
+            "Theo Barrowclough",
+            "Tessa Ross",
+            "Juliette Howell"
+          ],
+          "highlight": true
+        },
+        {
+          "role": "Cinematography",
+          "names": [
+            "Adric Watson"
+          ]
+        },
+        {
+          "role": "Music",
+          "names": [
+            "Emile Mosseri"
+          ]
+        }
+      ],
+      "shortDescription": "When long-lost brothers Raheem and Tom meet for the first time, the feeling is miraculous. But as they grow closer, their lives start to unravel.",
+      "fullDescription": "When long-lost brothers Raheem and Tom meet for the first time, the feeling is miraculous. But as they grow closer, their lives start to unravel.\n\nNo one prepares you for a reunion like this. Strangers with strangely familiar faces, two brothers fumble through the kind of awkwardness you might recognize with a laugh and a wince. Excitement gives way to apprehension as charismatic Tom (Kingsley Ben-Adir) keeps the questions coming under the guise of casual curiosity, while Raheem (Archie Madekwe) feels the weight of every answer.\n\nBijan Sheibani’s feature debut, adapted from his acclaimed stage play, is precisely written: A single wrong word can send a conversation spiraling, and the most profound moments often pass in silence. Ben-Adir and Madekwe are exceptional, turning everything their characters can’t say into a charged dance of tenderness and ferocity. The Arrival is a quietly devastating look at abandonment, guilt, and what we inherit from decisions we had no part in. — AT\n\nThis film contains strobe effects.",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/8064nfuxsThe_Arrival_still_1.jpg",
+      "stillImages": [
+        "https://d2wsrejhnxatgp.cloudfront.net/partner/8064nfuxsThe_Arrival_still_1.jpg"
+      ],
+      "trailer": null,
+      "directorVibeTrailer": null,
+      "meetTheArtist": {
+        "url": "https://www.youtube.com/watch?v=3822brSvIi4",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/3822brSvIi4?rel=0",
+        "title": "Meet the Artist 2027: Bijan Sheibani on “The Arrival”",
+        "duration": "1:18"
+      },
+      "priorityScore": 58,
+      "priorityBreakdown": {
+        "section": 40,
+        "pedigree": 6,
+        "buzz": 6,
+        "readiness": 6
+      },
+      "priorityRank": 36
     },
     {
       "id": "6b12d930148079586a1875be",
@@ -5677,7 +6018,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 35
+      "priorityRank": 37
     },
     {
       "id": "6b12d92fcb1e9f43ef1a3631",
@@ -5848,7 +6189,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 36
+      "priorityRank": 38
     },
     {
       "id": "6b12d92f665d5f93c44c8f02",
@@ -6017,7 +6358,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 37
+      "priorityRank": 39
     },
     {
       "id": "6b12d930a4adb0da58670cd5",
@@ -6172,7 +6513,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 38
+      "priorityRank": 40
     },
     {
       "id": "6b12d92f5f642c542fc73d48",
@@ -6317,7 +6658,7 @@
         "buzz": 6,
         "readiness": 10
       },
-      "priorityRank": 39
+      "priorityRank": 41
     },
     {
       "id": "6b12d930a8ab5414d4983756",
@@ -6454,7 +6795,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 40
+      "priorityRank": 42
     },
     {
       "id": "6b12d92fe7fa2dd2a85a8bcb",
@@ -6640,7 +6981,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 41
+      "priorityRank": 43
     },
     {
       "id": "6b12d930546229c15a554871",
@@ -6764,7 +7105,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 42
+      "priorityRank": 44
     },
     {
       "id": "6b12d92f26845e17e554501b",
@@ -6904,7 +7245,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 43
+      "priorityRank": 45
     },
     {
       "id": "6b12d9302ad3eb9c5821f279",
@@ -7051,7 +7392,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 44
+      "priorityRank": 46
     },
     {
       "id": "6b12d90ca6c9ff68f74ac231",
@@ -7203,7 +7544,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 45
+      "priorityRank": 47
     },
     {
       "id": "6b12d930d40a0048cd736701",
@@ -7356,7 +7697,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 46
+      "priorityRank": 48
     },
     {
       "id": "6b12d92f978a12d03ab3435a",
@@ -7506,7 +7847,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 47
+      "priorityRank": 49
     },
     {
       "id": "6b12d9305f642c542fc7422c",
@@ -7647,7 +7988,7 @@
         "buzz": 6,
         "readiness": 10
       },
-      "priorityRank": 48
+      "priorityRank": 50
     },
     {
       "id": "6b12d93096a8166091fc035e",
@@ -7802,7 +8143,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 49
+      "priorityRank": 51
     },
     {
       "id": "6b12d92f5d894a7396a5b631",
@@ -7962,7 +8303,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 50
+      "priorityRank": 52
     },
     {
       "id": "6b12d92f5bdd39b3bcd6f130",
@@ -8092,151 +8433,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 51
-    },
-    {
-      "id": "6b12d92f10f49165d420e7ec",
-      "name": "The Arrival",
-      "url": "https://festival.sundance.org/program/film/6b12d92f10f49165d420e7ec",
-      "sections": [
-        "World Cinema Dramatic Competition"
-      ],
-      "category": "feature",
-      "formats": [
-        "Film",
-        "Feature"
-      ],
-      "genres": [
-        "Drama",
-        "Fiction"
-      ],
-      "interests": [
-        "First-Time Features",
-        "BIPOC Stories",
-        "International"
-      ],
-      "accessibility": [
-        "Closed Caption",
-        "Photosensitivity",
-        "Open Caption"
-      ],
-      "runtime": 88,
-      "country": "United Kingdom",
-      "language": "English",
-      "year": "2025",
-      "availableOnline": true,
-      "hasMatinee": true,
-      "screenings": [
-        "Thu, Jan 28, 9:00 AM · Boulder Theater"
-      ],
-      "screeningSlots": [
-        {
-          "date": "2027-01-22",
-          "dayLabel": "Fri, Jan 22",
-          "timeLabel": "3:30 PM",
-          "hour": 15,
-          "venue": "Chautauqua Auditorium",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-23",
-          "dayLabel": "Sat, Jan 23",
-          "timeLabel": "10:30 AM",
-          "hour": 10,
-          "venue": "Muenzinger Auditorium",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-24",
-          "dayLabel": "Sun, Jan 24",
-          "timeLabel": "7:30 PM",
-          "hour": 19,
-          "venue": "Cinemark Century - 9",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-28",
-          "dayLabel": "Thu, Jan 28",
-          "timeLabel": "9:00 AM",
-          "hour": 9,
-          "venue": "Boulder Theater",
-          "isMatineePass": true
-        }
-      ],
-      "creatorRole": "Director",
-      "directors": [
-        {
-          "name": "Bijan Sheibani",
-          "previousWorks": []
-        }
-      ],
-      "cast": [
-        "Kingsley Ben-Adir",
-        "Archie Madekwe",
-        "Alex Descas",
-        "Joanna Scanlan"
-      ],
-      "castMembers": [
-        {
-          "name": "Kingsley Ben-Adir",
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Kingsley_Ben-Adir_at_the_79th_Locarno_Film_Festival_02_%28cropped%29.jpg/250px-Kingsley_Ben-Adir_at_the_79th_Locarno_Film_Festival_02_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "knownFor": "Barbie"
-        },
-        {
-          "name": "Archie Madekwe",
-          "knownFor": "Midsommar"
-        },
-        {
-          "name": "Alex Descas",
-          "knownFor": "Only Lovers Left Alive"
-        },
-        {
-          "name": "Joanna Scanlan",
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Joanna_Scanlan_2019.jpg/250px-Joanna_Scanlan_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "knownFor": "Stardust"
-        }
-      ],
-      "additionalCast": [],
-      "keyCrew": [
-        {
-          "role": "Producers",
-          "names": [
-            "Theo Barrowclough",
-            "Tessa Ross",
-            "Juliette Howell"
-          ],
-          "highlight": true
-        },
-        {
-          "role": "Cinematography",
-          "names": [
-            "Adric Watson"
-          ]
-        },
-        {
-          "role": "Music",
-          "names": [
-            "Emile Mosseri"
-          ]
-        }
-      ],
-      "shortDescription": "When long-lost brothers Raheem and Tom meet for the first time, the feeling is miraculous. But as they grow closer, their lives start to unravel.",
-      "fullDescription": "When long-lost brothers Raheem and Tom meet for the first time, the feeling is miraculous. But as they grow closer, their lives start to unravel.\n\nNo one prepares you for a reunion like this. Strangers with strangely familiar faces, two brothers fumble through the kind of awkwardness you might recognize with a laugh and a wince. Excitement gives way to apprehension as charismatic Tom (Kingsley Ben-Adir) keeps the questions coming under the guise of casual curiosity, while Raheem (Archie Madekwe) feels the weight of every answer.\n\nBijan Sheibani’s feature debut, adapted from his acclaimed stage play, is precisely written: A single wrong word can send a conversation spiraling, and the most profound moments often pass in silence. Ben-Adir and Madekwe are exceptional, turning everything their characters can’t say into a charged dance of tenderness and ferocity. The Arrival is a quietly devastating look at abandonment, guilt, and what we inherit from decisions we had no part in. — AT\n\nThis film contains strobe effects.",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/8064nfuxsThe_Arrival_still_1.jpg",
-      "stillImages": [
-        "https://d2wsrejhnxatgp.cloudfront.net/partner/8064nfuxsThe_Arrival_still_1.jpg"
-      ],
-      "trailer": null,
-      "directorVibeTrailer": null,
-      "meetTheArtist": null,
-      "priorityScore": 55,
-      "priorityBreakdown": {
-        "section": 40,
-        "pedigree": 6,
-        "buzz": 6,
-        "readiness": 3
-      },
-      "priorityRank": 52
+      "priorityRank": 53
     },
     {
       "id": "6b12d8dbd40a0048cd735741",
@@ -8395,7 +8592,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 53
+      "priorityRank": 54
     },
     {
       "id": "6b12d93047f4421541470a66",
@@ -8527,7 +8724,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 54
+      "priorityRank": 55
     },
     {
       "id": "6b12d93093bd22c7e7679095",
@@ -8687,7 +8884,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 55
+      "priorityRank": 56
     },
     {
       "id": "6b12d92f6ec7b3dc13dc6f3f",
@@ -8820,7 +9017,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 56
+      "priorityRank": 57
     },
     {
       "id": "6b12d930796d55a51f4af55d",
@@ -8934,7 +9131,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 57
+      "priorityRank": 58
     },
     {
       "id": "6b12d9318813cf10fc6b1d60",
@@ -9062,7 +9259,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 58
+      "priorityRank": 59
     },
     {
       "id": "6b12d92f22f0fe63bb392a01",
@@ -9243,7 +9440,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 59
+      "priorityRank": 60
     },
     {
       "id": "6b12d92fa4adb0da586707f1",
@@ -9367,185 +9564,6 @@
         "pedigree": 0,
         "buzz": 6,
         "readiness": 3
-      },
-      "priorityRank": 60
-    },
-    {
-      "id": "6b12d930225e837285cf7d8e",
-      "name": "Brides",
-      "url": "https://festival.sundance.org/program/film/6b12d930225e837285cf7d8e",
-      "sections": [
-        "Midnight"
-      ],
-      "category": "feature",
-      "formats": [
-        "Film",
-        "Feature"
-      ],
-      "genres": [
-        "Romance",
-        "Thriller",
-        "Horror",
-        "Fiction"
-      ],
-      "interests": [
-        "Women-Centered Stories",
-        "All Features"
-      ],
-      "accessibility": [
-        "Closed Caption",
-        "Open Caption",
-        "Audio Description"
-      ],
-      "runtime": 115,
-      "country": "United States",
-      "language": "English",
-      "year": "2026",
-      "availableOnline": false,
-      "hasMatinee": false,
-      "screenings": [
-        "Thu, Jan 21, 11:00 PM · Boulder Theater",
-        "Fri, Jan 22, 9:30 PM · Muenzinger Auditorium",
-        "Wed, Jan 27, 5:15 PM · Cinemark Century - 8",
-        "Thu, Jan 28, 8:00 PM · Macky Auditorium"
-      ],
-      "screeningSlots": [
-        {
-          "date": "2027-01-21",
-          "dayLabel": "Thu, Jan 21",
-          "timeLabel": "11:00 PM",
-          "hour": 23,
-          "venue": "Boulder Theater",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-22",
-          "dayLabel": "Fri, Jan 22",
-          "timeLabel": "9:30 PM",
-          "hour": 21,
-          "venue": "Muenzinger Auditorium",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-27",
-          "dayLabel": "Wed, Jan 27",
-          "timeLabel": "5:15 PM",
-          "hour": 17,
-          "venue": "Cinemark Century - 8",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-28",
-          "dayLabel": "Thu, Jan 28",
-          "timeLabel": "8:00 PM",
-          "hour": 20,
-          "venue": "Macky Auditorium",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-30",
-          "dayLabel": "Sat, Jan 30",
-          "timeLabel": "5:15 PM",
-          "hour": 17,
-          "venue": "BHS Theater",
-          "isMatineePass": false
-        }
-      ],
-      "creatorRole": "Director",
-      "directors": [
-        {
-          "name": "Chloe Okuno",
-          "previousWorks": [
-            {
-              "title": "Watcher",
-              "year": "2022"
-            }
-          ]
-        }
-      ],
-      "cast": [
-        "Olivia Cooke",
-        "Harry Lawtey",
-        "Jodie Turner-Smith",
-        "Viola Prettejohn",
-        "Burn Gorman"
-      ],
-      "castMembers": [
-        {
-          "name": "Olivia Cooke",
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Olivia_Cooke_at_the_2026_Toronto_International_Film_Festival_%28cropped%29.jpg/250px-Olivia_Cooke_at_the_2026_Toronto_International_Film_Festival_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "knownFor": "House of the Dragon"
-        },
-        {
-          "name": "Harry Lawtey",
-          "knownFor": "Joker: Folie à Deux"
-        },
-        {
-          "name": "Jodie Turner-Smith",
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Jodie_Turner-Smith_by_Gage_Skidmore.jpg/250px-Jodie_Turner-Smith_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "knownFor": "The Acolyte"
-        },
-        {
-          "name": "Viola Prettejohn",
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Viola_Prettejohn_at_the_Venice_Film_Festival_2025.jpg/250px-Viola_Prettejohn_at_the_Venice_Film_Festival_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "knownFor": "The Testament of Ann Lee"
-        },
-        {
-          "name": "Burn Gorman",
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Burn_Gorman_2.jpg/250px-Burn_Gorman_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "knownFor": "Game of Thrones"
-        }
-      ],
-      "additionalCast": [],
-      "keyCrew": [
-        {
-          "role": "Exec. Producers",
-          "names": [
-            "Tom Quinn",
-            "Jeff Deutchman",
-            "Kate Gondwe"
-          ],
-          "highlight": true
-        },
-        {
-          "role": "Cinematography",
-          "names": [
-            "Benjamin Kirk Nielsen"
-          ]
-        },
-        {
-          "role": "Music",
-          "names": [
-            "Dominique Plante"
-          ]
-        }
-      ],
-      "shortDescription": "While vacationing in Italy in 1961, Sally Bishop and her husband become stranded at a remote villa run by a mysterious count and a household of beautiful, deathless women. Sally gets entangled in their world of seduction and violence, surrendering to her…",
-      "fullDescription": "While vacationing in Italy in 1961, Sally Bishop and her husband become stranded at a remote villa run by a mysterious count and a household of beautiful, deathless women. Sally gets entangled in their world of seduction and violence, surrendering to her desires as her own dark transformation unfolds. \n\nWriter-director Chloe Okuno returns to the Sundance Film Festival with her highly anticipated follow-up to Watcher (2022), this time choosing to detonate one of horror’s beloved canons by injecting the myth of Dracula with much-needed jolts of electricity and ingenuity. Olivia Cooke gives a captivating and beguiling performance as Sally, her gradual descent into the shadows taking hold as the boundaries of time and identity wither away. Through the eyes of the undying women flanking her, we are lured into the world of a charming and enigmatic force who is more than he appears — and sometimes less. Stylish, bloody, and dripping with languid sensuality, Brides invites us to an eternal party that’s as bewitching as it is perilous, shaping a new Gothic horror for the ages. — AS",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/bmt7brb76Brides-Still_1.jpg",
-      "stillImages": [
-        "https://d2wsrejhnxatgp.cloudfront.net/partner/bmt7brb76Brides-Still_1.jpg"
-      ],
-      "trailer": null,
-      "directorVibeTrailer": {
-        "workTitle": "Watcher",
-        "workYear": "2022",
-        "directorName": "Chloe Okuno",
-        "trailer": {
-          "url": "https://www.youtube.com/watch?v=HZEiISRC3X8",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/HZEiISRC3X8?rel=0",
-          "provider": "youtube",
-          "title": "Watcher - Official Teaser Trailer (2022) Maika Monroe, Karl Glusman",
-          "source": "youtube"
-        }
-      },
-      "meetTheArtist": null,
-      "priorityScore": 53,
-      "priorityBreakdown": {
-        "section": 32,
-        "pedigree": 9,
-        "buzz": 6,
-        "readiness": 6
       },
       "priorityRank": 61
     },
@@ -17044,6 +17062,136 @@
       "priorityRank": 118
     },
     {
+      "id": "6b12d93126845e17e5545d3a",
+      "name": "Age of Consent",
+      "url": "https://festival.sundance.org/program/film/6b12d93126845e17e5545d3a",
+      "sections": [
+        "Episodic"
+      ],
+      "category": "episodic",
+      "formats": [
+        "Film",
+        "Series"
+      ],
+      "genres": [],
+      "interests": [],
+      "accessibility": [
+        "Closed Caption"
+      ],
+      "runtime": 24,
+      "country": "United States",
+      "language": "English",
+      "year": "2026",
+      "availableOnline": true,
+      "hasMatinee": true,
+      "screenings": [
+        "Tue, Jan 26, 1:45 PM · BHS Theater",
+        "Fri, Jan 29, 2:30 PM · Cinemark Century - 5"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "1:45 PM",
+          "hour": 13,
+          "venue": "BHS Theater",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "9:30 PM",
+          "hour": 21,
+          "venue": "Casey",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "2:30 PM",
+          "hour": 14,
+          "venue": "Cinemark Century - 5",
+          "isMatineePass": true
+        }
+      ],
+      "creatorRole": "Creator",
+      "directors": [
+        {
+          "name": "Andrew Norman Wilson",
+          "previousWorks": [
+            {
+              "title": "Ivy Wolk Age of Consent"
+            }
+          ]
+        },
+        {
+          "name": "Ivy Wolk",
+          "previousWorks": []
+        }
+      ],
+      "cast": [
+        "Ivy Wolk",
+        "Jaeden Martell",
+        "Alex Moffat",
+        "Bella Newman",
+        "Clem Cheung",
+        "Joey Frank"
+      ],
+      "castMembers": [
+        {
+          "name": "Ivy Wolk",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Ivy_Wolk_at_The_Stand_New_York_City_January_2025.jpg/250px-Ivy_Wolk_at_The_Stand_New_York_City_January_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "knownFor": "Outcome"
+        },
+        {
+          "name": "Jaeden Martell",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Jaeden_Martell_%2825886455277%29.jpg/250px-Jaeden_Martell_%2825886455277%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "knownFor": "It"
+        },
+        {
+          "name": "Alex Moffat",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/AlexMoffat-byPhilipRomano.jpg/250px-AlexMoffat-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "knownFor": "Holidate"
+        },
+        {
+          "name": "Bella Newman"
+        },
+        {
+          "name": "Clem Cheung"
+        }
+      ],
+      "additionalCast": [
+        "Andrew Norman Wilson"
+      ],
+      "keyCrew": [
+        {
+          "role": "Producers",
+          "names": [
+            "Sherwyn Santos",
+            "Ani Schroeter"
+          ],
+          "highlight": true
+        }
+      ],
+      "shortDescription": "Leaving the comedy club stage behind, Ivy Wolk transforms her one-woman show across a series of charged locations, exploring sexuality, mental health, and the ways women’s suffering is consumed, aestheticized, and eroticized.",
+      "fullDescription": "Leaving the comedy club stage behind, Ivy Wolk transforms her one-woman show across a series of charged locations, exploring sexuality, mental health, and the ways women’s suffering is consumed, aestheticized, and eroticized.",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/ag0134b4aAge_of_Consent-Still_3.jpg",
+      "stillImages": [
+        "https://d2wsrejhnxatgp.cloudfront.net/partner/ag0134b4aAge_of_Consent-Still_3.jpg"
+      ],
+      "trailer": null,
+      "directorVibeTrailer": null,
+      "meetTheArtist": null,
+      "priorityScore": 26,
+      "priorityBreakdown": {
+        "section": 14,
+        "pedigree": 9,
+        "buzz": 0,
+        "readiness": 3
+      },
+      "priorityRank": 119
+    },
+    {
       "id": "6b12d931a6c9ff68f74adbd6",
       "name": "The Favoured",
       "url": "https://festival.sundance.org/program/film/6b12d931a6c9ff68f74adbd6",
@@ -17152,7 +17300,7 @@
         "buzz": 0,
         "readiness": 3
       },
-      "priorityRank": 119
+      "priorityRank": 120
     },
     {
       "id": "6b12d931de13181a4496df50",
@@ -17248,7 +17396,7 @@
         "buzz": 0,
         "readiness": 3
       },
-      "priorityRank": 120
+      "priorityRank": 121
     },
     {
       "id": "6b12d92f9ac31e9bbec5e9e7",
@@ -17354,132 +17502,6 @@
       "priorityBreakdown": {
         "section": 12,
         "pedigree": 9,
-        "buzz": 0,
-        "readiness": 3
-      },
-      "priorityRank": 121
-    },
-    {
-      "id": "6b12d93126845e17e5545d3a",
-      "name": "Age of Consent",
-      "url": "https://festival.sundance.org/program/film/6b12d93126845e17e5545d3a",
-      "sections": [
-        "Episodic"
-      ],
-      "category": "episodic",
-      "formats": [
-        "Film",
-        "Series"
-      ],
-      "genres": [],
-      "interests": [],
-      "accessibility": [
-        "Closed Caption"
-      ],
-      "runtime": 24,
-      "country": "United States",
-      "language": "English",
-      "year": "2026",
-      "availableOnline": true,
-      "hasMatinee": true,
-      "screenings": [
-        "Tue, Jan 26, 1:45 PM · BHS Theater",
-        "Fri, Jan 29, 2:30 PM · Cinemark Century - 5"
-      ],
-      "screeningSlots": [
-        {
-          "date": "2027-01-26",
-          "dayLabel": "Tue, Jan 26",
-          "timeLabel": "1:45 PM",
-          "hour": 13,
-          "venue": "BHS Theater",
-          "isMatineePass": true
-        },
-        {
-          "date": "2027-01-27",
-          "dayLabel": "Wed, Jan 27",
-          "timeLabel": "9:30 PM",
-          "hour": 21,
-          "venue": "Casey",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-29",
-          "dayLabel": "Fri, Jan 29",
-          "timeLabel": "2:30 PM",
-          "hour": 14,
-          "venue": "Cinemark Century - 5",
-          "isMatineePass": true
-        }
-      ],
-      "creatorRole": "Creator",
-      "directors": [
-        {
-          "name": "Andrew Norman Wilson",
-          "previousWorks": []
-        },
-        {
-          "name": "Ivy Wolk",
-          "previousWorks": []
-        }
-      ],
-      "cast": [
-        "Ivy Wolk",
-        "Jaeden Martell",
-        "Alex Moffat",
-        "Bella Newman",
-        "Clem Cheung",
-        "Joey Frank"
-      ],
-      "castMembers": [
-        {
-          "name": "Ivy Wolk",
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Ivy_Wolk_at_The_Stand_New_York_City_January_2025.jpg/250px-Ivy_Wolk_at_The_Stand_New_York_City_January_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "knownFor": "Outcome"
-        },
-        {
-          "name": "Jaeden Martell",
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Jaeden_Martell_%2825886455277%29.jpg/250px-Jaeden_Martell_%2825886455277%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "knownFor": "It"
-        },
-        {
-          "name": "Alex Moffat",
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/AlexMoffat-byPhilipRomano.jpg/250px-AlexMoffat-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "knownFor": "Holidate"
-        },
-        {
-          "name": "Bella Newman"
-        },
-        {
-          "name": "Clem Cheung"
-        }
-      ],
-      "additionalCast": [
-        "Andrew Norman Wilson"
-      ],
-      "keyCrew": [
-        {
-          "role": "Producers",
-          "names": [
-            "Sherwyn Santos",
-            "Ani Schroeter"
-          ],
-          "highlight": true
-        }
-      ],
-      "shortDescription": "Leaving the comedy club stage behind, Ivy Wolk transforms her one-woman show across a series of charged locations, exploring sexuality, mental health, and the ways women’s suffering is consumed, aestheticized, and eroticized.",
-      "fullDescription": "Leaving the comedy club stage behind, Ivy Wolk transforms her one-woman show across a series of charged locations, exploring sexuality, mental health, and the ways women’s suffering is consumed, aestheticized, and eroticized.",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/ag0134b4aAge_of_Consent-Still_3.jpg",
-      "stillImages": [
-        "https://d2wsrejhnxatgp.cloudfront.net/partner/ag0134b4aAge_of_Consent-Still_3.jpg"
-      ],
-      "trailer": null,
-      "directorVibeTrailer": null,
-      "meetTheArtist": null,
-      "priorityScore": 23,
-      "priorityBreakdown": {
-        "section": 14,
-        "pedigree": 6,
         "buzz": 0,
         "readiness": 3
       },
