@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-29T16:56:08.476Z",
+  "generatedAt": "2026-12-30T18:48:18.452Z",
   "festival": "Sundance 2027",
   "sourceStats": {
     "rawCount": 142,
     "filteredCount": 136,
     "withTrailer": 11,
-    "withDirectorVibe": 26,
+    "withDirectorVibe": 29,
     "withMeetTheArtist": 46,
     "withCastPortraits": 55,
     "withDirectorHistory": 59,
@@ -174,14 +174,14 @@
       ],
       "trailer": null,
       "directorVibeTrailer": {
-        "workTitle": "Spoonful of Sugar",
-        "workYear": "2022",
+        "workTitle": "Bone Lake",
+        "workYear": "2024",
         "directorName": "Mercedes Bryce Morgan",
         "trailer": {
-          "url": "https://www.youtube.com/watch?v=uzRL67TjKyw",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/uzRL67TjKyw?rel=0",
+          "url": "https://www.youtube.com/watch?v=BaBOKtf2OQM",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/BaBOKtf2OQM?rel=0",
           "provider": "youtube",
-          "title": "Spoonful Of Sugar | Trailer | Shudder Exclusive",
+          "title": "BONE LAKE | Official Trailer (2025) 4K",
           "source": "youtube"
         }
       },
@@ -555,10 +555,10 @@
         "workYear": "2020",
         "directorName": "Robert Connolly",
         "trailer": {
-          "url": "https://www.youtube.com/watch?v=OuQJtFwlhic",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/OuQJtFwlhic?rel=0",
+          "url": "https://www.youtube.com/watch?v=VubvW5f6kro",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/VubvW5f6kro?rel=0",
           "provider": "youtube",
-          "title": "THE DRY Trailer (2020) Eric Bana, Thriller Movie",
+          "title": "The Dry Trailer #1 (2021) | Movieclips Trailers",
           "source": "youtube"
         }
       },
@@ -723,10 +723,10 @@
         "workYear": "2018",
         "directorName": "Madeleine Olnek",
         "trailer": {
-          "url": "https://www.youtube.com/watch?v=u36bKgONkfI",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/u36bKgONkfI?rel=0",
+          "url": "https://www.youtube.com/watch?v=TNumHrY9dHg",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/TNumHrY9dHg?rel=0",
           "provider": "youtube",
-          "title": "Wild Nights With Emily | Official Trailer",
+          "title": "Wild Nights With Emily Trailer #1 (2019) | Movieclips Indie",
           "source": "youtube"
         }
       },
@@ -2209,14 +2209,14 @@
       ],
       "trailer": null,
       "directorVibeTrailer": {
-        "workTitle": "Clean",
-        "workYear": "2021",
+        "workTitle": "Bullet Head",
+        "workYear": "2017",
         "directorName": "Paul Solet",
         "trailer": {
-          "url": "https://www.youtube.com/watch?v=vcX7b_EWH6s",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/vcX7b_EWH6s?rel=0",
+          "url": "https://www.youtube.com/watch?v=Ym_SB86o3Rg",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/Ym_SB86o3Rg?rel=0",
           "provider": "youtube",
-          "title": "CLEAN | Official Trailer",
+          "title": "Bullet Head Trailer #1 (2017) | Movieclips Trailers",
           "source": "youtube"
         }
       },
@@ -2370,10 +2370,10 @@
         "workYear": "2014",
         "directorName": "James Marsh",
         "trailer": {
-          "url": "https://www.youtube.com/watch?v=hpHwdcKDRfI",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/hpHwdcKDRfI?rel=0",
+          "url": "https://www.youtube.com/watch?v=Salz7uGp72c",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/Salz7uGp72c?rel=0",
           "provider": "youtube",
-          "title": "THE THEORY OF EVERYTHING - Official Trailer - In Theaters November 7th",
+          "title": "The Theory of Everything - Official Trailer (Universal Pictures) HD",
           "source": "youtube"
         }
       },
@@ -2605,7 +2605,7 @@
       "castMembers": [
         {
           "name": "David Jonsson",
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/David_Jonsson_by_Gage_Skidmore.jpg/250px-David_Jonsson_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/David_Jonsson_by_Gage_Skidmore_%283_by_4%29.jpg/250px-David_Jonsson_by_Gage_Skidmore_%283_by_4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
           "knownFor": "The Long Walk"
         },
         {
@@ -3010,6 +3010,153 @@
       "priorityRank": 18
     },
     {
+      "id": "6b12d92fde13181a4496d585",
+      "name": "A Man's World - The Heidi Fleiss Story",
+      "url": "https://festival.sundance.org/program/film/6b12d92fde13181a4496d585",
+      "sections": [
+        "Premieres"
+      ],
+      "category": "feature",
+      "formats": [
+        "Film",
+        "Feature"
+      ],
+      "genres": [
+        "Nonfiction"
+      ],
+      "interests": [
+        "Women-Centered Stories",
+        "All Features",
+        "Biography"
+      ],
+      "accessibility": [
+        "Closed Caption",
+        "Open Caption"
+      ],
+      "runtime": 110,
+      "country": "United States",
+      "language": "English",
+      "year": "2026",
+      "availableOnline": false,
+      "hasMatinee": true,
+      "screenings": [
+        "Tue, Jan 26, 12:30 PM · Cinemark Century - 9",
+        "Fri, Jan 29, 12:00 PM · Macky Auditorium"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "8:00 PM",
+          "hour": 20,
+          "venue": "Chautauqua Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "12:30 PM",
+          "hour": 12,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "12:00 PM",
+          "hour": 12,
+          "venue": "Macky Auditorium",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "10:30 AM",
+          "hour": 10,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": false
+        }
+      ],
+      "creatorRole": "Director",
+      "directors": [
+        {
+          "name": "Andrew Renzi",
+          "previousWorks": [
+            {
+              "title": "The Benefactor",
+              "year": "2015"
+            },
+            {
+              "title": "Untold: Jake Paul the Problem Child",
+              "year": "2023"
+            }
+          ]
+        }
+      ],
+      "cast": [],
+      "castMembers": [],
+      "additionalCast": [],
+      "keyCrew": [
+        {
+          "role": "Exec. Producers",
+          "names": [
+            "Emily Selinger",
+            "Richard Lichter",
+            "Michael Minahan"
+          ],
+          "highlight": true
+        },
+        {
+          "role": "Cinematography",
+          "names": [
+            "Charles Schwarzbeck"
+          ]
+        },
+        {
+          "role": "Music",
+          "names": [
+            "Dylan Sires"
+          ]
+        }
+      ],
+      "shortDescription": "Some of the most powerful men in the world called Heidi Fleiss for the most private part of their lives. When it all came down, only she paid. The Hollywood Madam kept everyone’s secrets — and one for herself.",
+      "fullDescription": "Some of the most powerful men in the world called Heidi Fleiss for the most private part of their lives. When it all came down, only she paid. The Hollywood Madam kept everyone’s secrets — and one for herself.\n\nFor years, tabloids, talk shows, and films have tried to tell Heidi Fleiss’ story, but director Andrew Renzi’s revealing portrait unveils a different side to her, reflective and unfiltered, with a fierce protectiveness toward what she holds dearest.\n\nThrough archival interviews, film clips, private recordings, and personal photos, Renzi transports us back to 1990s Los Angeles, when Fleiss reigned as Hollywood’s preeminent madam, then stood trial as the O.J. Simpson case consumed the city. Renzi traces her story from the beginning, as a fun-loving, close-knit upbringing nurtured an entrepreneurial streak and a taste for defying convention. Those instincts helped her build a lucrative empire that fulfilled the desires of powerful men, and when she got caught, those men remained untouched. Confronting a double standard that persists today, Renzi gives Fleiss what she was long denied: the last word. — SO",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/hzzqka886A_Mans_World_The_Heidi_Fleiss_Story-Still_3.jpg",
+      "stillImages": [
+        "https://d2wsrejhnxatgp.cloudfront.net/partner/hzzqka886A_Mans_World_The_Heidi_Fleiss_Story-Still_3.jpg"
+      ],
+      "trailer": null,
+      "directorVibeTrailer": {
+        "workTitle": "The Benefactor",
+        "workYear": "2015",
+        "directorName": "Andrew Renzi",
+        "trailer": {
+          "url": "https://www.youtube.com/watch?v=y1990TMAF9I",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/y1990TMAF9I?rel=0",
+          "provider": "youtube",
+          "title": "The Benefactor Official Trailer #1 (2016) - Dakota Fanning, Richard Gere Movie HD",
+          "source": "youtube"
+        }
+      },
+      "meetTheArtist": null,
+      "priorityScore": 63,
+      "priorityBreakdown": {
+        "section": 45,
+        "pedigree": 6,
+        "buzz": 6,
+        "readiness": 6
+      },
+      "priorityRank": 19
+    },
+    {
       "id": "6b12d9308813cf10fc6b187c",
       "name": "The Worst",
       "url": "https://festival.sundance.org/program/film/6b12d9308813cf10fc6b187c",
@@ -3116,7 +3263,7 @@
         },
         {
           "name": "Sam Claflin",
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Sam_Claflin.jpg/250px-Sam_Claflin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Sam_Claflin_2018.jpg/250px-Sam_Claflin_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
           "knownFor": "Peaky Blinders"
         },
         {
@@ -3176,7 +3323,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 19
+      "priorityRank": 20
     },
     {
       "id": "6b12d8ea63ae748b5300700a",
@@ -3311,7 +3458,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 20
+      "priorityRank": 21
     },
     {
       "id": "6b12d931148079586a187aa2",
@@ -3478,142 +3625,6 @@
         "pedigree": 12,
         "buzz": 6,
         "readiness": 10
-      },
-      "priorityRank": 21
-    },
-    {
-      "id": "6b12d92fde13181a4496d585",
-      "name": "A Man's World - The Heidi Fleiss Story",
-      "url": "https://festival.sundance.org/program/film/6b12d92fde13181a4496d585",
-      "sections": [
-        "Premieres"
-      ],
-      "category": "feature",
-      "formats": [
-        "Film",
-        "Feature"
-      ],
-      "genres": [
-        "Nonfiction"
-      ],
-      "interests": [
-        "Women-Centered Stories",
-        "All Features",
-        "Biography"
-      ],
-      "accessibility": [
-        "Closed Caption",
-        "Open Caption"
-      ],
-      "runtime": 110,
-      "country": "United States",
-      "language": "English",
-      "year": "2026",
-      "availableOnline": false,
-      "hasMatinee": true,
-      "screenings": [
-        "Tue, Jan 26, 12:30 PM · Cinemark Century - 9",
-        "Fri, Jan 29, 12:00 PM · Macky Auditorium"
-      ],
-      "screeningSlots": [
-        {
-          "date": "2027-01-25",
-          "dayLabel": "Mon, Jan 25",
-          "timeLabel": "8:00 PM",
-          "hour": 20,
-          "venue": "Chautauqua Auditorium",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-26",
-          "dayLabel": "Tue, Jan 26",
-          "timeLabel": "12:30 PM",
-          "hour": 12,
-          "venue": "Cinemark Century - 9",
-          "isMatineePass": true
-        },
-        {
-          "date": "2027-01-27",
-          "dayLabel": "Wed, Jan 27",
-          "timeLabel": "9:00 PM",
-          "hour": 21,
-          "venue": "Cinemark Century - 10",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-29",
-          "dayLabel": "Fri, Jan 29",
-          "timeLabel": "12:00 PM",
-          "hour": 12,
-          "venue": "Macky Auditorium",
-          "isMatineePass": true
-        },
-        {
-          "date": "2027-01-31",
-          "dayLabel": "Sun, Jan 31",
-          "timeLabel": "10:30 AM",
-          "hour": 10,
-          "venue": "Gordon Gamm, The Dairy",
-          "isMatineePass": false
-        }
-      ],
-      "creatorRole": "Director",
-      "directors": [
-        {
-          "name": "Andrew Renzi",
-          "previousWorks": [
-            {
-              "title": "The Benefactor",
-              "year": "2015"
-            },
-            {
-              "title": "Untold: Jake Paul the Problem Child",
-              "year": "2023"
-            }
-          ]
-        }
-      ],
-      "cast": [],
-      "castMembers": [],
-      "additionalCast": [],
-      "keyCrew": [
-        {
-          "role": "Exec. Producers",
-          "names": [
-            "Emily Selinger",
-            "Richard Lichter",
-            "Michael Minahan"
-          ],
-          "highlight": true
-        },
-        {
-          "role": "Cinematography",
-          "names": [
-            "Charles Schwarzbeck"
-          ]
-        },
-        {
-          "role": "Music",
-          "names": [
-            "Dylan Sires"
-          ]
-        }
-      ],
-      "shortDescription": "Some of the most powerful men in the world called Heidi Fleiss for the most private part of their lives. When it all came down, only she paid. The Hollywood Madam kept everyone’s secrets — and one for herself.",
-      "fullDescription": "Some of the most powerful men in the world called Heidi Fleiss for the most private part of their lives. When it all came down, only she paid. The Hollywood Madam kept everyone’s secrets — and one for herself.\n\nFor years, tabloids, talk shows, and films have tried to tell Heidi Fleiss’ story, but director Andrew Renzi’s revealing portrait unveils a different side to her, reflective and unfiltered, with a fierce protectiveness toward what she holds dearest.\n\nThrough archival interviews, film clips, private recordings, and personal photos, Renzi transports us back to 1990s Los Angeles, when Fleiss reigned as Hollywood’s preeminent madam, then stood trial as the O.J. Simpson case consumed the city. Renzi traces her story from the beginning, as a fun-loving, close-knit upbringing nurtured an entrepreneurial streak and a taste for defying convention. Those instincts helped her build a lucrative empire that fulfilled the desires of powerful men, and when she got caught, those men remained untouched. Confronting a double standard that persists today, Renzi gives Fleiss what she was long denied: the last word. — SO",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/hzzqka886A_Mans_World_The_Heidi_Fleiss_Story-Still_3.jpg",
-      "stillImages": [
-        "https://d2wsrejhnxatgp.cloudfront.net/partner/hzzqka886A_Mans_World_The_Heidi_Fleiss_Story-Still_3.jpg"
-      ],
-      "trailer": null,
-      "directorVibeTrailer": null,
-      "meetTheArtist": null,
-      "priorityScore": 60,
-      "priorityBreakdown": {
-        "section": 45,
-        "pedigree": 6,
-        "buzz": 6,
-        "readiness": 3
       },
       "priorityRank": 22
     },
@@ -6001,7 +6012,7 @@
       "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/kdnwse1v0Thirstygirl-Still_1.jpg",
       "stillImages": [
         "https://d2wsrejhnxatgp.cloudfront.net/partner/kdnwse1v0Thirstygirl-Still_1.jpg",
-        "https://d2wsrejhnxatgp.cloudfront.net/partner/yjwavk4kiThirstygirl_still_1.jpg"
+        "https://d2wsrejhnxatgp.cloudfront.net/partner/xfe08r6qyThirstygirl_still_1.jpg"
       ],
       "trailer": null,
       "directorVibeTrailer": null,
@@ -6957,14 +6968,14 @@
       ],
       "trailer": null,
       "directorVibeTrailer": {
-        "workTitle": "Raya and the Last Dragon",
-        "workYear": "2021",
+        "workTitle": "Blindspotting",
+        "workYear": "2018",
         "directorName": "Carlos López Estrada",
         "trailer": {
-          "url": "https://www.youtube.com/watch?v=GgpqnppK4ac",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/GgpqnppK4ac?rel=0",
+          "url": "https://www.youtube.com/watch?v=-9-HBqVbtTo",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/-9-HBqVbtTo?rel=0",
           "provider": "youtube",
-          "title": "Disney's Raya and the Last Dragon | Official Trailer",
+          "title": "Blindspotting (2018 Movie) Official Trailer - Daveed Diggs, Rafael Casal",
           "source": "youtube"
         }
       },
@@ -7378,7 +7389,18 @@
         "https://d2wsrejhnxatgp.cloudfront.net/partner/6pjta2c5yView_From_the_Floor-Still_1.jpg"
       ],
       "trailer": null,
-      "directorVibeTrailer": null,
+      "directorVibeTrailer": {
+        "workTitle": "Eden",
+        "workYear": "2012",
+        "directorName": "Megan Griffiths",
+        "trailer": {
+          "url": "https://www.youtube.com/watch?v=WTDkuwS5axU",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/WTDkuwS5axU?rel=0",
+          "provider": "youtube",
+          "title": "Eden Official Trailer #1 (2013) - Jamie Chung, Beau Bridges Movie HD",
+          "source": "youtube"
+        }
+      },
       "meetTheArtist": {
         "url": "https://www.youtube.com/watch?v=T0RJ6x_-svo",
         "embedUrl": "https://www.youtube-nocookie.com/embed/T0RJ6x_-svo?rel=0",
@@ -8254,7 +8276,7 @@
         {
           "name": "Richard Kind",
           "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Richard_Kind_Jay_Kelly-67_%28cropped%29.jpg/250px-Richard_Kind_Jay_Kelly-67_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "knownFor": "Stargate"
+          "knownFor": "Scrubs"
         },
         {
           "name": "Amy Sedaris",
@@ -9416,14 +9438,14 @@
       ],
       "trailer": null,
       "directorVibeTrailer": {
-        "workTitle": "Cryptozoo",
-        "workYear": "2021",
+        "workTitle": "My Entire High School Sinking Into the Sea",
+        "workYear": "2016",
         "directorName": "Dash Shaw",
         "trailer": {
-          "url": "https://www.youtube.com/watch?v=sMk2K_x956M",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/sMk2K_x956M?rel=0",
+          "url": "https://www.youtube.com/watch?v=zepBuHGkiWc",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/zepBuHGkiWc?rel=0",
           "provider": "youtube",
-          "title": "Cryptozoo - Official Trailer",
+          "title": "My Entire High School Sinking Into the Sea Trailer #1 (2017) | Movieclips Trailers",
           "source": "youtube"
         }
       },
@@ -9718,10 +9740,10 @@
         "workYear": "2022",
         "directorName": "Danny Philippou",
         "trailer": {
-          "url": "https://www.youtube.com/watch?v=aLAKJu9aJys",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/aLAKJu9aJys?rel=0",
+          "url": "https://www.youtube.com/watch?v=f3cWlKIA2r8",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/f3cWlKIA2r8?rel=0",
           "provider": "youtube",
-          "title": "Talk To Me | Official Trailer HD | A24",
+          "title": "Talk to Me (2023) Official Red Band Trailer - Sophie Wilde, Miranda Otto, Alexandra Jensen, Joe Bird",
           "source": "youtube"
         }
       },
@@ -13069,7 +13091,7 @@
         },
         {
           "name": "FKA Twigs",
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/FKA_twigs_at_the_LadyLand_Festival_in_New_York_City%2C_Pride%2C_28_June_2025.jpg/250px-FKA_twigs_at_the_LadyLand_Festival_in_New_York_City%2C_Pride%2C_28_June_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/FKA_twigs_at_the_Primavera2025_%28cropped%29.jpg/250px-FKA_twigs_at_the_Primavera2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
           "knownFor": "The Crow"
         },
         {
@@ -16696,6 +16718,128 @@
       "priorityRank": 115
     },
     {
+      "id": "6b12d931a6c9ff68f74adbd6",
+      "name": "The Favoured",
+      "url": "https://festival.sundance.org/program/film/6b12d931a6c9ff68f74adbd6",
+      "sections": [
+        "Episodic"
+      ],
+      "category": "episodic",
+      "formats": [
+        "Film",
+        "Series"
+      ],
+      "genres": [
+        "Drama",
+        "Nonfiction"
+      ],
+      "interests": [
+        "Non-English Language",
+        "International"
+      ],
+      "accessibility": [
+        "Closed Caption"
+      ],
+      "runtime": 180,
+      "country": "Iceland",
+      "language": "Icelandic",
+      "year": "2027",
+      "availableOnline": true,
+      "hasMatinee": true,
+      "screenings": [
+        "Tue, Jan 26, 10:15 AM · Cinemark Century - 16",
+        "Fri, Jan 29, 9:30 AM · Cinemark Century - 10"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "7:30 PM",
+          "hour": 19,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "10:15 AM",
+          "hour": 10,
+          "venue": "Cinemark Century - 16",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "9:30 AM",
+          "hour": 9,
+          "venue": "Cinemark Century - 10",
+          "isMatineePass": true
+        }
+      ],
+      "creatorRole": "Director",
+      "directors": [
+        {
+          "name": "Ísold Uggadóttir",
+          "previousWorks": [
+            {
+              "title": "And Breathe Normally",
+              "year": "2018"
+            },
+            {
+              "title": "Cornucopia",
+              "year": "2025"
+            },
+            {
+              "title": "Committed",
+              "year": "2009"
+            }
+          ]
+        }
+      ],
+      "cast": [],
+      "castMembers": [],
+      "additionalCast": [],
+      "keyCrew": [
+        {
+          "role": "Exec. Producers",
+          "names": [
+            "Gunnar Páll Ólafsson",
+            "Gunnthórunn Jónsdóttir",
+            "Samúel Bjarki Pétursson"
+          ],
+          "highlight": true
+        }
+      ],
+      "shortDescription": "Decades after childhood abuse in the shadow of the Catholic Church, Icelandic survivors reckon with what silence has cost them: fractured families, numbness, and consequences that still ripple across generations.",
+      "fullDescription": "Decades after childhood abuse in the shadow of the Catholic Church, Icelandic survivors reckon with what silence has cost them: fractured families, numbness, and consequences that still ripple across generations.\n\nWhen a teacher’s body is discovered on the playground of a Catholic school in Reykjavík, longtime murmurs of suspicion and unease about the school’s secret past become too loud to ignore. What emerges is decades of systemic abuse of its students. Now adults, the survivors confront memories of the horrors inflicted on them as children.\n\nIcelandic director Ísold Uggadóttir (And Breathe Normally, 2018 Sundance Film Festival) approaches the fraught subject matter of this docuseries with sensitivity and artistry. Atmospheric, measured reenactments bring the emotional and harrowing details to life, while the survivors themselves set the tone, speaking the truth of what they endured and what they hope for next. — DC",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/q86y1e3ziThe_Favoured_still_3.jpg",
+      "stillImages": [
+        "https://d2wsrejhnxatgp.cloudfront.net/partner/q86y1e3ziThe_Favoured_still_3.jpg"
+      ],
+      "trailer": null,
+      "directorVibeTrailer": {
+        "workTitle": "And Breathe Normally",
+        "workYear": "2018",
+        "directorName": "Ísold Uggadóttir",
+        "trailer": {
+          "url": "https://www.youtube.com/watch?v=WEpY2TRzpAI",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/WEpY2TRzpAI?rel=0",
+          "provider": "youtube",
+          "title": "And Breathe Normally (2018) | Trailer | Kristín Þóra Haraldsdóttir | Babetida Sadjo",
+          "source": "youtube"
+        }
+      },
+      "meetTheArtist": null,
+      "priorityScore": 29,
+      "priorityBreakdown": {
+        "section": 14,
+        "pedigree": 9,
+        "buzz": 0,
+        "readiness": 6
+      },
+      "priorityRank": 116
+    },
+    {
       "id": "6b12d92f8c255b5bc4440bad",
       "name": "Artou",
       "url": "https://festival.sundance.org/program/film/6b12d92f8c255b5bc4440bad",
@@ -16782,7 +16926,7 @@
         "buzz": 0,
         "readiness": 6
       },
-      "priorityRank": 116
+      "priorityRank": 117
     },
     {
       "id": "6b12d931bdb231dd5354e231",
@@ -16927,7 +17071,7 @@
         "buzz": 0,
         "readiness": 6
       },
-      "priorityRank": 117
+      "priorityRank": 118
     },
     {
       "id": "6b12d932148079586a187f86",
@@ -17059,7 +17203,7 @@
         "buzz": 0,
         "readiness": 3
       },
-      "priorityRank": 118
+      "priorityRank": 119
     },
     {
       "id": "6b12d93126845e17e5545d3a",
@@ -17178,117 +17322,6 @@
       "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/ag0134b4aAge_of_Consent-Still_3.jpg",
       "stillImages": [
         "https://d2wsrejhnxatgp.cloudfront.net/partner/ag0134b4aAge_of_Consent-Still_3.jpg"
-      ],
-      "trailer": null,
-      "directorVibeTrailer": null,
-      "meetTheArtist": null,
-      "priorityScore": 26,
-      "priorityBreakdown": {
-        "section": 14,
-        "pedigree": 9,
-        "buzz": 0,
-        "readiness": 3
-      },
-      "priorityRank": 119
-    },
-    {
-      "id": "6b12d931a6c9ff68f74adbd6",
-      "name": "The Favoured",
-      "url": "https://festival.sundance.org/program/film/6b12d931a6c9ff68f74adbd6",
-      "sections": [
-        "Episodic"
-      ],
-      "category": "episodic",
-      "formats": [
-        "Film",
-        "Series"
-      ],
-      "genres": [
-        "Drama",
-        "Nonfiction"
-      ],
-      "interests": [
-        "Non-English Language",
-        "International"
-      ],
-      "accessibility": [
-        "Closed Caption"
-      ],
-      "runtime": 180,
-      "country": "Iceland",
-      "language": "Icelandic",
-      "year": "2027",
-      "availableOnline": true,
-      "hasMatinee": true,
-      "screenings": [
-        "Tue, Jan 26, 10:15 AM · Cinemark Century - 16",
-        "Fri, Jan 29, 9:30 AM · Cinemark Century - 10"
-      ],
-      "screeningSlots": [
-        {
-          "date": "2027-01-25",
-          "dayLabel": "Mon, Jan 25",
-          "timeLabel": "7:30 PM",
-          "hour": 19,
-          "venue": "Gordon Gamm, The Dairy",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-26",
-          "dayLabel": "Tue, Jan 26",
-          "timeLabel": "10:15 AM",
-          "hour": 10,
-          "venue": "Cinemark Century - 16",
-          "isMatineePass": true
-        },
-        {
-          "date": "2027-01-29",
-          "dayLabel": "Fri, Jan 29",
-          "timeLabel": "9:30 AM",
-          "hour": 9,
-          "venue": "Cinemark Century - 10",
-          "isMatineePass": true
-        }
-      ],
-      "creatorRole": "Director",
-      "directors": [
-        {
-          "name": "Ísold Uggadóttir",
-          "previousWorks": [
-            {
-              "title": "And Breathe Normally",
-              "year": "2018"
-            },
-            {
-              "title": "Cornucopia",
-              "year": "2025"
-            },
-            {
-              "title": "Committed",
-              "year": "2009"
-            }
-          ]
-        }
-      ],
-      "cast": [],
-      "castMembers": [],
-      "additionalCast": [],
-      "keyCrew": [
-        {
-          "role": "Exec. Producers",
-          "names": [
-            "Gunnar Páll Ólafsson",
-            "Gunnthórunn Jónsdóttir",
-            "Samúel Bjarki Pétursson"
-          ],
-          "highlight": true
-        }
-      ],
-      "shortDescription": "Decades after childhood abuse in the shadow of the Catholic Church, Icelandic survivors reckon with what silence has cost them: fractured families, numbness, and consequences that still ripple across generations.",
-      "fullDescription": "Decades after childhood abuse in the shadow of the Catholic Church, Icelandic survivors reckon with what silence has cost them: fractured families, numbness, and consequences that still ripple across generations.\n\nWhen a teacher’s body is discovered on the playground of a Catholic school in Reykjavík, longtime murmurs of suspicion and unease about the school’s secret past become too loud to ignore. What emerges is decades of systemic abuse of its students. Now adults, the survivors confront memories of the horrors inflicted on them as children.\n\nIcelandic director Ísold Uggadóttir (And Breathe Normally, 2018 Sundance Film Festival) approaches the fraught subject matter of this docuseries with sensitivity and artistry. Atmospheric, measured reenactments bring the emotional and harrowing details to life, while the survivors themselves set the tone, speaking the truth of what they endured and what they hope for next. — DC",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/q86y1e3ziThe_Favoured_still_3.jpg",
-      "stillImages": [
-        "https://d2wsrejhnxatgp.cloudfront.net/partner/q86y1e3ziThe_Favoured_still_3.jpg"
       ],
       "trailer": null,
       "directorVibeTrailer": null,
