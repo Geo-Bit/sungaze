@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T18:48:18.452Z",
+  "generatedAt": "2026-12-31T16:57:35.313Z",
   "festival": "Sundance 2027",
   "sourceStats": {
     "rawCount": 142,
     "filteredCount": 136,
     "withTrailer": 11,
     "withDirectorVibe": 29,
-    "withMeetTheArtist": 46,
+    "withMeetTheArtist": 51,
     "withCastPortraits": 55,
     "withDirectorHistory": 59,
     "tmdbEnabled": false
@@ -3157,6 +3157,178 @@
       "priorityRank": 19
     },
     {
+      "id": "6b12d9305f642c542fc74710",
+      "name": "Octet",
+      "url": "https://festival.sundance.org/program/film/6b12d9305f642c542fc74710",
+      "sections": [
+        "Premieres"
+      ],
+      "category": "feature",
+      "formats": [
+        "Film",
+        "Feature"
+      ],
+      "genres": [
+        "Fiction"
+      ],
+      "interests": [
+        "Women-Centered Stories",
+        "BIPOC Stories",
+        "LGBTQ+ Stories",
+        "Music Films",
+        "All Features",
+        "Science & Technology"
+      ],
+      "accessibility": [
+        "Closed Caption",
+        "Open Caption"
+      ],
+      "runtime": 104,
+      "country": "United States",
+      "language": "English",
+      "year": "2027",
+      "availableOnline": false,
+      "hasMatinee": false,
+      "screenings": [
+        "Sat, Jan 23, 8:00 PM · Macky Auditorium",
+        "Sun, Jan 24, 9:00 AM · Boulder Theater",
+        "Wed, Jan 27, 8:00 PM · Chautauqua Auditorium",
+        "Fri, Jan 29, 9:00 PM · BHS Theater"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "8:00 PM",
+          "hour": 20,
+          "venue": "Macky Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "9:00 AM",
+          "hour": 9,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "8:00 PM",
+          "hour": 20,
+          "venue": "Chautauqua Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "9:00 PM",
+          "hour": 21,
+          "venue": "BHS Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "4:30 PM",
+          "hour": 16,
+          "venue": "Cinemark Century - 8",
+          "isMatineePass": false
+        }
+      ],
+      "creatorRole": "Director",
+      "directors": [
+        {
+          "name": "Lin-Manuel Miranda",
+          "previousWorks": []
+        }
+      ],
+      "cast": [
+        "The Octet: Jonathan Groff",
+        "Paul-Jordan Jansen",
+        "Gaten Matarazzo",
+        "Sheryl",
+        "Lee Ralph",
+        "Amanda",
+        "Seyfried",
+        "Phillipa Soo",
+        "Tramell Tillman",
+        "Rachel Zegler"
+      ],
+      "castMembers": [
+        {
+          "name": "The Octet: Jonathan Groff"
+        },
+        {
+          "name": "Paul-Jordan Jansen"
+        },
+        {
+          "name": "Gaten Matarazzo",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Gaten_Matarazzo.jpg/250px-Gaten_Matarazzo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "knownFor": "Stranger Things"
+        },
+        {
+          "name": "Sheryl"
+        },
+        {
+          "name": "Lee Ralph"
+        }
+      ],
+      "additionalCast": [],
+      "keyCrew": [
+        {
+          "role": "Exec. Producers",
+          "names": [
+            "Luis A. Miranda",
+            "Jr.",
+            "Johnny Holland"
+          ],
+          "highlight": true
+        },
+        {
+          "role": "Cinematography",
+          "names": [
+            "Laura Merians"
+          ]
+        },
+        {
+          "role": "Music",
+          "names": [
+            "Dave Malloy"
+          ]
+        },
+        {
+          "role": "Writer",
+          "names": [
+            "Dave Malloy"
+          ]
+        }
+      ],
+      "shortDescription": "Eight chronically online strangers meet in a church basement and lock their phones. Over the course of one evening, the octet share their stories through song, exploring the seductive and all-consuming nature of their compulsions and digital lives.",
+      "fullDescription": "Eight chronically online strangers meet in a church basement and lock their phones. Over the course of one evening, the octet share their stories through song, exploring the seductive and all-consuming nature of their compulsions and digital lives.\n\nDirector Lin-Manuel Miranda’s latest feature is a poignant, artfully modern musical. Writer and composer Dave Malloy adapts his lauded 2019 off-Broadway a cappella musical for the screen, and an all-star ensemble cast anchored by Rachel Zegler delivers dazzling, immersive performances.\n\nMiranda employs a level of formal invention and spatial playfulness within this single-site story, subverting movie-musical conventions to create a palpably tense and charged atmosphere. Malloy’s gorgeous chamber choir arrangements move through the space like a haunting presence, and spectacular numbers blur the line between literal and allegorical terrain. Octet is an energetically sensuous cinematic experience, yet it remains a prescient, thought-provoking critique of today’s ever-evolving techno-capitalist trappings. As the eight march vulnerably through their tech-free night, audiences are called to examine the politics of viewership and confront our own virtual Monsters. — CA\n\nThis film contains strobe effects.",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/liuky1sy7Octet_still_1.jpg",
+      "stillImages": [
+        "https://d2wsrejhnxatgp.cloudfront.net/partner/liuky1sy7Octet_still_1.jpg"
+      ],
+      "trailer": null,
+      "directorVibeTrailer": null,
+      "meetTheArtist": {
+        "url": "https://www.youtube.com/watch?v=5pi8bv47_g0",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/5pi8bv47_g0?rel=0",
+        "title": "Meet the Artist 2027: Lin-Manuel Miranda on “Octet”",
+        "duration": "1:54"
+      },
+      "priorityScore": 63,
+      "priorityBreakdown": {
+        "section": 45,
+        "pedigree": 6,
+        "buzz": 6,
+        "readiness": 6
+      },
+      "priorityRank": 20
+    },
+    {
       "id": "6b12d9308813cf10fc6b187c",
       "name": "The Worst",
       "url": "https://festival.sundance.org/program/film/6b12d9308813cf10fc6b187c",
@@ -3323,7 +3495,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 20
+      "priorityRank": 21
     },
     {
       "id": "6b12d8ea63ae748b5300700a",
@@ -3458,7 +3630,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 21
+      "priorityRank": 22
     },
     {
       "id": "6b12d931148079586a187aa2",
@@ -3626,7 +3798,7 @@
         "buzz": 6,
         "readiness": 10
       },
-      "priorityRank": 22
+      "priorityRank": 23
     },
     {
       "id": "6b12d9305d894a7396a5c32f",
@@ -3788,173 +3960,6 @@
         "pedigree": 8,
         "buzz": 6,
         "readiness": 6
-      },
-      "priorityRank": 23
-    },
-    {
-      "id": "6b12d9305f642c542fc74710",
-      "name": "Octet",
-      "url": "https://festival.sundance.org/program/film/6b12d9305f642c542fc74710",
-      "sections": [
-        "Premieres"
-      ],
-      "category": "feature",
-      "formats": [
-        "Film",
-        "Feature"
-      ],
-      "genres": [
-        "Fiction"
-      ],
-      "interests": [
-        "Women-Centered Stories",
-        "BIPOC Stories",
-        "LGBTQ+ Stories",
-        "Music Films",
-        "All Features",
-        "Science & Technology"
-      ],
-      "accessibility": [
-        "Closed Caption",
-        "Open Caption"
-      ],
-      "runtime": 104,
-      "country": "United States",
-      "language": "English",
-      "year": "2027",
-      "availableOnline": false,
-      "hasMatinee": false,
-      "screenings": [
-        "Sat, Jan 23, 8:00 PM · Macky Auditorium",
-        "Sun, Jan 24, 9:00 AM · Boulder Theater",
-        "Wed, Jan 27, 8:00 PM · Chautauqua Auditorium",
-        "Fri, Jan 29, 9:00 PM · BHS Theater"
-      ],
-      "screeningSlots": [
-        {
-          "date": "2027-01-23",
-          "dayLabel": "Sat, Jan 23",
-          "timeLabel": "8:00 PM",
-          "hour": 20,
-          "venue": "Macky Auditorium",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-24",
-          "dayLabel": "Sun, Jan 24",
-          "timeLabel": "9:00 AM",
-          "hour": 9,
-          "venue": "Boulder Theater",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-27",
-          "dayLabel": "Wed, Jan 27",
-          "timeLabel": "8:00 PM",
-          "hour": 20,
-          "venue": "Chautauqua Auditorium",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-29",
-          "dayLabel": "Fri, Jan 29",
-          "timeLabel": "9:00 PM",
-          "hour": 21,
-          "venue": "BHS Theater",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-31",
-          "dayLabel": "Sun, Jan 31",
-          "timeLabel": "4:30 PM",
-          "hour": 16,
-          "venue": "Cinemark Century - 8",
-          "isMatineePass": false
-        }
-      ],
-      "creatorRole": "Director",
-      "directors": [
-        {
-          "name": "Lin-Manuel Miranda",
-          "previousWorks": []
-        }
-      ],
-      "cast": [
-        "The Octet: Jonathan Groff",
-        "Paul-Jordan Jansen",
-        "Gaten Matarazzo",
-        "Sheryl",
-        "Lee Ralph",
-        "Amanda",
-        "Seyfried",
-        "Phillipa Soo",
-        "Tramell Tillman",
-        "Rachel Zegler"
-      ],
-      "castMembers": [
-        {
-          "name": "The Octet: Jonathan Groff"
-        },
-        {
-          "name": "Paul-Jordan Jansen"
-        },
-        {
-          "name": "Gaten Matarazzo",
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Gaten_Matarazzo.jpg/250px-Gaten_Matarazzo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "knownFor": "Stranger Things"
-        },
-        {
-          "name": "Sheryl"
-        },
-        {
-          "name": "Lee Ralph"
-        }
-      ],
-      "additionalCast": [],
-      "keyCrew": [
-        {
-          "role": "Exec. Producers",
-          "names": [
-            "Luis A. Miranda",
-            "Jr.",
-            "Johnny Holland"
-          ],
-          "highlight": true
-        },
-        {
-          "role": "Cinematography",
-          "names": [
-            "Laura Merians"
-          ]
-        },
-        {
-          "role": "Music",
-          "names": [
-            "Dave Malloy"
-          ]
-        },
-        {
-          "role": "Writer",
-          "names": [
-            "Dave Malloy"
-          ]
-        }
-      ],
-      "shortDescription": "Eight chronically online strangers meet in a church basement and lock their phones. Over the course of one evening, the octet share their stories through song, exploring the seductive and all-consuming nature of their compulsions and digital lives.",
-      "fullDescription": "Eight chronically online strangers meet in a church basement and lock their phones. Over the course of one evening, the octet share their stories through song, exploring the seductive and all-consuming nature of their compulsions and digital lives.\n\nDirector Lin-Manuel Miranda’s latest feature is a poignant, artfully modern musical. Writer and composer Dave Malloy adapts his lauded 2019 off-Broadway a cappella musical for the screen, and an all-star ensemble cast anchored by Rachel Zegler delivers dazzling, immersive performances.\n\nMiranda employs a level of formal invention and spatial playfulness within this single-site story, subverting movie-musical conventions to create a palpably tense and charged atmosphere. Malloy’s gorgeous chamber choir arrangements move through the space like a haunting presence, and spectacular numbers blur the line between literal and allegorical terrain. Octet is an energetically sensuous cinematic experience, yet it remains a prescient, thought-provoking critique of today’s ever-evolving techno-capitalist trappings. As the eight march vulnerably through their tech-free night, audiences are called to examine the politics of viewership and confront our own virtual Monsters. — CA\n\nThis film contains strobe effects.",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/liuky1sy7Octet_still_1.jpg",
-      "stillImages": [
-        "https://d2wsrejhnxatgp.cloudfront.net/partner/liuky1sy7Octet_still_1.jpg"
-      ],
-      "trailer": null,
-      "directorVibeTrailer": null,
-      "meetTheArtist": null,
-      "priorityScore": 60,
-      "priorityBreakdown": {
-        "section": 45,
-        "pedigree": 6,
-        "buzz": 6,
-        "readiness": 3
       },
       "priorityRank": 24
     },
@@ -6012,7 +6017,7 @@
       "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/kdnwse1v0Thirstygirl-Still_1.jpg",
       "stillImages": [
         "https://d2wsrejhnxatgp.cloudfront.net/partner/kdnwse1v0Thirstygirl-Still_1.jpg",
-        "https://d2wsrejhnxatgp.cloudfront.net/partner/xfe08r6qyThirstygirl_still_1.jpg"
+        "https://d2wsrejhnxatgp.cloudfront.net/partner/17nk0mom4Thirstygirl-Still_1.jpg"
       ],
       "trailer": null,
       "directorVibeTrailer": null,
@@ -6995,6 +7000,125 @@
       "priorityRank": 43
     },
     {
+      "id": "6b12d930796d55a51f4af55d",
+      "name": "KELLY",
+      "url": "https://festival.sundance.org/program/film/6b12d930796d55a51f4af55d",
+      "sections": [
+        "Premieres"
+      ],
+      "category": "feature",
+      "formats": [
+        "Film",
+        "Feature"
+      ],
+      "genres": [
+        "Action/Adventure",
+        "Nonfiction"
+      ],
+      "interests": [
+        "All Features",
+        "Biography"
+      ],
+      "accessibility": [
+        "Closed Caption",
+        "Open Caption"
+      ],
+      "runtime": 121,
+      "country": "Australia/United States",
+      "language": "English",
+      "year": "2027",
+      "availableOnline": false,
+      "hasMatinee": true,
+      "screenings": [
+        "Mon, Jan 25, 3:30 PM · Chautauqua Auditorium",
+        "Tue, Jan 26, 4:00 PM · Cinemark Century - 9",
+        "Thu, Jan 28, 1:30 PM · BHS Theater"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "3:30 PM",
+          "hour": 15,
+          "venue": "Chautauqua Auditorium",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "4:00 PM",
+          "hour": 16,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "1:30 PM",
+          "hour": 13,
+          "venue": "BHS Theater",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "9:00 AM",
+          "hour": 9,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        }
+      ],
+      "creatorRole": "Director",
+      "directors": [
+        {
+          "name": "Al Hicks",
+          "previousWorks": []
+        }
+      ],
+      "cast": [],
+      "castMembers": [],
+      "additionalCast": [],
+      "keyCrew": [
+        {
+          "role": "Exec. Producers",
+          "names": [
+            "Terry Hardy",
+            "Rob Galluzzo",
+            "Luke Mazzaferro"
+          ],
+          "highlight": true
+        },
+        {
+          "role": "Cinematography",
+          "names": [
+            "Jordan Maddocks"
+          ]
+        }
+      ],
+      "shortDescription": "Vérité footage captured over three years and never-before-seen archival material spanning five decades chronicle the life of Kelly Slater, widely considered the greatest surfer of all time. Slater confronts the sacrifices of a life driven by obsession and…",
+      "fullDescription": "Vérité footage captured over three years and never-before-seen archival material spanning five decades chronicle the life of Kelly Slater, widely considered the greatest surfer of all time. Slater confronts the sacrifices of a life driven by obsession and unwavering passion as he finds purpose beyond the competition that defined him.\n\nFor decades, Kelly Slater captivated audiences as he mastered the world’s most challenging waves, establishing his status as a global sports icon. Yet few are aware of the experiences that shaped his resilient character. In KELLY, director Al Hicks (Quincy, 2018) delivers an intimate, in-depth portrait in which Slater shares candid meditations on his turbulent childhood, first loves, the pressures of fame, the responsibilities of fatherhood, and his relentless drive for self-improvement. The film traces his pursuit of professional peaks and his acceptance of personal setbacks, revealing a grounded individual behind the legend. In this unfettered account of a dreamer with a spirit of innovation, we witness the athlete evolving into the inventor — stoked about engineering the perfect, repeatable barrel, that highly coveted, hollow curl of a breaking wave. — QS \n\nThis film contains strobe effects.",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/026h4cyquKELLY-Still_2.jpg",
+      "stillImages": [
+        "https://d2wsrejhnxatgp.cloudfront.net/partner/026h4cyquKELLY-Still_2.jpg"
+      ],
+      "trailer": null,
+      "directorVibeTrailer": null,
+      "meetTheArtist": {
+        "url": "https://www.youtube.com/watch?v=U5dfKh5iRU8",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/U5dfKh5iRU8?rel=0",
+        "title": "Meet the Artist 2027: Al Hicks on “KELLY”",
+        "duration": "1:59"
+      },
+      "priorityScore": 57,
+      "priorityBreakdown": {
+        "section": 45,
+        "pedigree": 0,
+        "buzz": 6,
+        "readiness": 6
+      },
+      "priorityRank": 44
+    },
+    {
       "id": "6b12d930546229c15a554871",
       "name": "Our Julie",
       "url": "https://festival.sundance.org/program/film/6b12d930546229c15a554871",
@@ -7116,7 +7240,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 44
+      "priorityRank": 45
     },
     {
       "id": "6b12d92f26845e17e554501b",
@@ -7256,7 +7380,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 45
+      "priorityRank": 46
     },
     {
       "id": "6b12d9302ad3eb9c5821f279",
@@ -7414,7 +7538,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 46
+      "priorityRank": 47
     },
     {
       "id": "6b12d90ca6c9ff68f74ac231",
@@ -7566,7 +7690,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 47
+      "priorityRank": 48
     },
     {
       "id": "6b12d930d40a0048cd736701",
@@ -7719,7 +7843,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 48
+      "priorityRank": 49
     },
     {
       "id": "6b12d92f978a12d03ab3435a",
@@ -7869,7 +7993,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 49
+      "priorityRank": 50
     },
     {
       "id": "6b12d9305f642c542fc7422c",
@@ -8010,7 +8134,7 @@
         "buzz": 6,
         "readiness": 10
       },
-      "priorityRank": 50
+      "priorityRank": 51
     },
     {
       "id": "6b12d93096a8166091fc035e",
@@ -8165,7 +8289,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 51
+      "priorityRank": 52
     },
     {
       "id": "6b12d92f5d894a7396a5b631",
@@ -8325,7 +8449,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 52
+      "priorityRank": 53
     },
     {
       "id": "6b12d92f5bdd39b3bcd6f130",
@@ -8455,7 +8579,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 53
+      "priorityRank": 54
     },
     {
       "id": "6b12d8dbd40a0048cd735741",
@@ -8614,7 +8738,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 54
+      "priorityRank": 55
     },
     {
       "id": "6b12d93047f4421541470a66",
@@ -8746,7 +8870,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 55
+      "priorityRank": 56
     },
     {
       "id": "6b12d93093bd22c7e7679095",
@@ -8906,7 +9030,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 56
+      "priorityRank": 57
     },
     {
       "id": "6b12d92f6ec7b3dc13dc6f3f",
@@ -9036,120 +9160,6 @@
       "priorityBreakdown": {
         "section": 36,
         "pedigree": 9,
-        "buzz": 6,
-        "readiness": 3
-      },
-      "priorityRank": 57
-    },
-    {
-      "id": "6b12d930796d55a51f4af55d",
-      "name": "KELLY",
-      "url": "https://festival.sundance.org/program/film/6b12d930796d55a51f4af55d",
-      "sections": [
-        "Premieres"
-      ],
-      "category": "feature",
-      "formats": [
-        "Film",
-        "Feature"
-      ],
-      "genres": [
-        "Action/Adventure",
-        "Nonfiction"
-      ],
-      "interests": [
-        "All Features",
-        "Biography"
-      ],
-      "accessibility": [
-        "Closed Caption",
-        "Open Caption"
-      ],
-      "runtime": 121,
-      "country": "Australia/United States",
-      "language": "English",
-      "year": "2027",
-      "availableOnline": false,
-      "hasMatinee": true,
-      "screenings": [
-        "Mon, Jan 25, 3:30 PM · Chautauqua Auditorium",
-        "Tue, Jan 26, 4:00 PM · Cinemark Century - 9",
-        "Thu, Jan 28, 1:30 PM · BHS Theater"
-      ],
-      "screeningSlots": [
-        {
-          "date": "2027-01-25",
-          "dayLabel": "Mon, Jan 25",
-          "timeLabel": "3:30 PM",
-          "hour": 15,
-          "venue": "Chautauqua Auditorium",
-          "isMatineePass": true
-        },
-        {
-          "date": "2027-01-26",
-          "dayLabel": "Tue, Jan 26",
-          "timeLabel": "4:00 PM",
-          "hour": 16,
-          "venue": "Cinemark Century - 9",
-          "isMatineePass": true
-        },
-        {
-          "date": "2027-01-28",
-          "dayLabel": "Thu, Jan 28",
-          "timeLabel": "1:30 PM",
-          "hour": 13,
-          "venue": "BHS Theater",
-          "isMatineePass": true
-        },
-        {
-          "date": "2027-01-30",
-          "dayLabel": "Sat, Jan 30",
-          "timeLabel": "9:00 AM",
-          "hour": 9,
-          "venue": "Boulder Theater",
-          "isMatineePass": false
-        }
-      ],
-      "creatorRole": "Director",
-      "directors": [
-        {
-          "name": "Al Hicks",
-          "previousWorks": []
-        }
-      ],
-      "cast": [],
-      "castMembers": [],
-      "additionalCast": [],
-      "keyCrew": [
-        {
-          "role": "Exec. Producers",
-          "names": [
-            "Terry Hardy",
-            "Rob Galluzzo",
-            "Luke Mazzaferro"
-          ],
-          "highlight": true
-        },
-        {
-          "role": "Cinematography",
-          "names": [
-            "Jordan Maddocks"
-          ]
-        }
-      ],
-      "shortDescription": "Vérité footage captured over three years and never-before-seen archival material spanning five decades chronicle the life of Kelly Slater, widely considered the greatest surfer of all time. Slater confronts the sacrifices of a life driven by obsession and…",
-      "fullDescription": "Vérité footage captured over three years and never-before-seen archival material spanning five decades chronicle the life of Kelly Slater, widely considered the greatest surfer of all time. Slater confronts the sacrifices of a life driven by obsession and unwavering passion as he finds purpose beyond the competition that defined him.\n\nFor decades, Kelly Slater captivated audiences as he mastered the world’s most challenging waves, establishing his status as a global sports icon. Yet few are aware of the experiences that shaped his resilient character. In KELLY, director Al Hicks (Quincy, 2018) delivers an intimate, in-depth portrait in which Slater shares candid meditations on his turbulent childhood, first loves, the pressures of fame, the responsibilities of fatherhood, and his relentless drive for self-improvement. The film traces his pursuit of professional peaks and his acceptance of personal setbacks, revealing a grounded individual behind the legend. In this unfettered account of a dreamer with a spirit of innovation, we witness the athlete evolving into the inventor — stoked about engineering the perfect, repeatable barrel, that highly coveted, hollow curl of a breaking wave. — QS \n\nThis film contains strobe effects.",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/026h4cyquKELLY-Still_2.jpg",
-      "stillImages": [
-        "https://d2wsrejhnxatgp.cloudfront.net/partner/026h4cyquKELLY-Still_2.jpg"
-      ],
-      "trailer": null,
-      "directorVibeTrailer": null,
-      "meetTheArtist": null,
-      "priorityScore": 54,
-      "priorityBreakdown": {
-        "section": 45,
-        "pedigree": 0,
         "buzz": 6,
         "readiness": 3
       },
@@ -11000,6 +11010,158 @@
       "priorityRank": 71
     },
     {
+      "id": "6b12d92fdd540d954ebd2f7c",
+      "name": "Bloodsuckers",
+      "url": "https://festival.sundance.org/program/film/6b12d92fdd540d954ebd2f7c",
+      "sections": [
+        "Midnight"
+      ],
+      "category": "feature",
+      "formats": [
+        "Film",
+        "Feature"
+      ],
+      "genres": [
+        "Drama",
+        "Fiction"
+      ],
+      "interests": [
+        "Women-Centered Stories",
+        "Non-English Language",
+        "All Features",
+        "International"
+      ],
+      "accessibility": [
+        "English Subtitles",
+        "English SDH Subtitles"
+      ],
+      "runtime": 97,
+      "country": "Sweden",
+      "language": "Swedish",
+      "year": "2026",
+      "availableOnline": false,
+      "hasMatinee": false,
+      "screenings": [
+        "Sat, Jan 23, 11:00 PM · Boulder Theater",
+        "Sun, Jan 24, 10:30 PM · Cinemark Century - 12",
+        "Thu, Jan 28, 9:30 PM · Muenzinger Auditorium",
+        "Sat, Jan 30, 10:30 PM · Cinemark Century - 12"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "11:00 PM",
+          "hour": 23,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "10:30 PM",
+          "hour": 22,
+          "venue": "Cinemark Century - 12",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "9:30 PM",
+          "hour": 21,
+          "venue": "Muenzinger Auditorium",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-30",
+          "dayLabel": "Sat, Jan 30",
+          "timeLabel": "10:30 PM",
+          "hour": 22,
+          "venue": "Cinemark Century - 12",
+          "isMatineePass": false
+        }
+      ],
+      "creatorRole": "Director",
+      "directors": [
+        {
+          "name": "Elin Grönblom",
+          "previousWorks": []
+        }
+      ],
+      "cast": [
+        "Josefin Sonck",
+        "Jesper Salén",
+        "Amanda Eklund",
+        "Elias Rinaldo"
+      ],
+      "castMembers": [
+        {
+          "name": "Josefin Sonck"
+        },
+        {
+          "name": "Jesper Salén",
+          "knownFor": "Evil"
+        },
+        {
+          "name": "Amanda Eklund"
+        },
+        {
+          "name": "Elias Rinaldo"
+        }
+      ],
+      "additionalCast": [],
+      "keyCrew": [
+        {
+          "role": "Producers",
+          "names": [
+            "Jakob Abrahamsson",
+            "Patrik Andersson"
+          ],
+          "highlight": true
+        },
+        {
+          "role": "Cinematography",
+          "names": [
+            "Mimmo Hildén"
+          ]
+        },
+        {
+          "role": "Music",
+          "names": [
+            "Oliver Wegmüller"
+          ]
+        },
+        {
+          "role": "Writer",
+          "names": [
+            "Josefin Sonck"
+          ]
+        }
+      ],
+      "shortDescription": "Johanna is longing for a peaceful family vacation. However, when they arrive at the cottage, her husband doesn’t lift a finger, the kids complain, and work is calling even though she’s on leave. A familiar, but intense, buzzing draws her to the forest.…",
+      "fullDescription": "Johanna is longing for a peaceful family vacation. However, when they arrive at the cottage, her husband doesn’t lift a finger, the kids complain, and work is calling even though she’s on leave. A familiar, but intense, buzzing draws her to the forest. Something awakens within Johanna.\n\nAs the mysterious bog at the center of the lush woods surrounding their vacation cabin continues to mesmerize Johanna in increasingly unsettling ways, Bloodsuckers’ icy cinematography and exquisite sound design (frequently echoing the omnipresent mosquitoes’ buzz) draw us further and further into her newly realized, desperate need for peace, need for quiet.\n\nElin Grönblom’s disturbing sophomore feature invites us to identify with its overextended and underappreciated protagonist as her growing disinterest in the mundane, annoying needs of her self-absorbed husband, petulant teen daughter, and clingy young son curdles into disdain. A psychological thriller driven by trenchant social critique and anchored by actor Josefin Sonck’s captivating misery as the taciturn Johanna, Bloodsuckers warns of the dangers of taking for granted that a mother’s love and patience have no limits. — HZ",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/yznf0i7vaBloodsuckers-Still_1.jpg",
+      "stillImages": [
+        "https://d2wsrejhnxatgp.cloudfront.net/partner/yznf0i7vaBloodsuckers-Still_1.jpg"
+      ],
+      "trailer": null,
+      "directorVibeTrailer": null,
+      "meetTheArtist": {
+        "url": "https://www.youtube.com/watch?v=pKKHlvNXwKY",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/pKKHlvNXwKY?rel=0",
+        "title": "Meet the Artist 2027: Elin Grönblom on “Bloodsuckers”",
+        "duration": "1:47"
+      },
+      "priorityScore": 50,
+      "priorityBreakdown": {
+        "section": 32,
+        "pedigree": 6,
+        "buzz": 6,
+        "readiness": 6
+      },
+      "priorityRank": 72
+    },
+    {
       "id": "6b12d932546229c15a554d55",
       "name": "Crashout",
       "url": "https://festival.sundance.org/program/film/6b12d932546229c15a554d55",
@@ -11145,7 +11307,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 72
+      "priorityRank": 73
     },
     {
       "id": "6b12d92fecdd0a0fce6ecb3e",
@@ -11278,7 +11440,7 @@
         "buzz": 6,
         "readiness": 10
       },
-      "priorityRank": 73
+      "priorityRank": 74
     },
     {
       "id": "6b12d9301b077b93adca4f34",
@@ -11430,7 +11592,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 74
+      "priorityRank": 75
     },
     {
       "id": "6b12d9304f768d7e52c6d8cb",
@@ -11564,7 +11726,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 75
+      "priorityRank": 76
     },
     {
       "id": "6b12d9303440da8c1ca669b4",
@@ -11691,7 +11853,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 76
+      "priorityRank": 77
     },
     {
       "id": "6b12d93097d21f787fe6ee51",
@@ -11849,7 +12011,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 77
+      "priorityRank": 78
     },
     {
       "id": "6b12d932e45747483b19871c",
@@ -11992,7 +12154,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 78
+      "priorityRank": 79
     },
     {
       "id": "6b12d9306ec7b3dc13dc742d",
@@ -12111,7 +12273,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 79
+      "priorityRank": 80
     },
     {
       "id": "6b12d9300a04aab21560c187",
@@ -12263,7 +12425,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 80
+      "priorityRank": 81
     },
     {
       "id": "6b12d9301f9cbbf43651e89a",
@@ -12400,7 +12562,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 81
+      "priorityRank": 82
     },
     {
       "id": "6b12d93044899f1b67a4a2fb",
@@ -12533,153 +12695,6 @@
         "pedigree": 0,
         "buzz": 6,
         "readiness": 6
-      },
-      "priorityRank": 82
-    },
-    {
-      "id": "6b12d92fdd540d954ebd2f7c",
-      "name": "Bloodsuckers",
-      "url": "https://festival.sundance.org/program/film/6b12d92fdd540d954ebd2f7c",
-      "sections": [
-        "Midnight"
-      ],
-      "category": "feature",
-      "formats": [
-        "Film",
-        "Feature"
-      ],
-      "genres": [
-        "Drama",
-        "Fiction"
-      ],
-      "interests": [
-        "Women-Centered Stories",
-        "Non-English Language",
-        "All Features",
-        "International"
-      ],
-      "accessibility": [
-        "English Subtitles",
-        "English SDH Subtitles"
-      ],
-      "runtime": 97,
-      "country": "Sweden",
-      "language": "Swedish",
-      "year": "2026",
-      "availableOnline": false,
-      "hasMatinee": false,
-      "screenings": [
-        "Sat, Jan 23, 11:00 PM · Boulder Theater",
-        "Sun, Jan 24, 10:30 PM · Cinemark Century - 12",
-        "Thu, Jan 28, 9:30 PM · Muenzinger Auditorium",
-        "Sat, Jan 30, 10:30 PM · Cinemark Century - 12"
-      ],
-      "screeningSlots": [
-        {
-          "date": "2027-01-23",
-          "dayLabel": "Sat, Jan 23",
-          "timeLabel": "11:00 PM",
-          "hour": 23,
-          "venue": "Boulder Theater",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-24",
-          "dayLabel": "Sun, Jan 24",
-          "timeLabel": "10:30 PM",
-          "hour": 22,
-          "venue": "Cinemark Century - 12",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-28",
-          "dayLabel": "Thu, Jan 28",
-          "timeLabel": "9:30 PM",
-          "hour": 21,
-          "venue": "Muenzinger Auditorium",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-30",
-          "dayLabel": "Sat, Jan 30",
-          "timeLabel": "10:30 PM",
-          "hour": 22,
-          "venue": "Cinemark Century - 12",
-          "isMatineePass": false
-        }
-      ],
-      "creatorRole": "Director",
-      "directors": [
-        {
-          "name": "Elin Grönblom",
-          "previousWorks": []
-        }
-      ],
-      "cast": [
-        "Josefin Sonck",
-        "Jesper Salén",
-        "Amanda Eklund",
-        "Elias Rinaldo"
-      ],
-      "castMembers": [
-        {
-          "name": "Josefin Sonck"
-        },
-        {
-          "name": "Jesper Salén",
-          "knownFor": "Evil"
-        },
-        {
-          "name": "Amanda Eklund"
-        },
-        {
-          "name": "Elias Rinaldo"
-        }
-      ],
-      "additionalCast": [],
-      "keyCrew": [
-        {
-          "role": "Producers",
-          "names": [
-            "Jakob Abrahamsson",
-            "Patrik Andersson"
-          ],
-          "highlight": true
-        },
-        {
-          "role": "Cinematography",
-          "names": [
-            "Mimmo Hildén"
-          ]
-        },
-        {
-          "role": "Music",
-          "names": [
-            "Oliver Wegmüller"
-          ]
-        },
-        {
-          "role": "Writer",
-          "names": [
-            "Josefin Sonck"
-          ]
-        }
-      ],
-      "shortDescription": "Johanna is longing for a peaceful family vacation. However, when they arrive at the cottage, her husband doesn’t lift a finger, the kids complain, and work is calling even though she’s on leave. A familiar, but intense, buzzing draws her to the forest.…",
-      "fullDescription": "Johanna is longing for a peaceful family vacation. However, when they arrive at the cottage, her husband doesn’t lift a finger, the kids complain, and work is calling even though she’s on leave. A familiar, but intense, buzzing draws her to the forest. Something awakens within Johanna.\n\nAs the mysterious bog at the center of the lush woods surrounding their vacation cabin continues to mesmerize Johanna in increasingly unsettling ways, Bloodsuckers’ icy cinematography and exquisite sound design (frequently echoing the omnipresent mosquitoes’ buzz) draw us further and further into her newly realized, desperate need for peace, need for quiet.\n\nElin Grönblom’s disturbing sophomore feature invites us to identify with its overextended and underappreciated protagonist as her growing disinterest in the mundane, annoying needs of her self-absorbed husband, petulant teen daughter, and clingy young son curdles into disdain. A psychological thriller driven by trenchant social critique and anchored by actor Josefin Sonck’s captivating misery as the taciturn Johanna, Bloodsuckers warns of the dangers of taking for granted that a mother’s love and patience have no limits. — HZ",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/yznf0i7vaBloodsuckers-Still_1.jpg",
-      "stillImages": [
-        "https://d2wsrejhnxatgp.cloudfront.net/partner/yznf0i7vaBloodsuckers-Still_1.jpg"
-      ],
-      "trailer": null,
-      "directorVibeTrailer": null,
-      "meetTheArtist": null,
-      "priorityScore": 47,
-      "priorityBreakdown": {
-        "section": 32,
-        "pedigree": 6,
-        "buzz": 6,
-        "readiness": 3
       },
       "priorityRank": 83
     },
@@ -16589,6 +16604,141 @@
       "priorityRank": 114
     },
     {
+      "id": "6b12d93126845e17e5545d3a",
+      "name": "Age of Consent",
+      "url": "https://festival.sundance.org/program/film/6b12d93126845e17e5545d3a",
+      "sections": [
+        "Episodic"
+      ],
+      "category": "episodic",
+      "formats": [
+        "Film",
+        "Series"
+      ],
+      "genres": [],
+      "interests": [],
+      "accessibility": [
+        "Closed Caption"
+      ],
+      "runtime": 24,
+      "country": "United States",
+      "language": "English",
+      "year": "2026",
+      "availableOnline": true,
+      "hasMatinee": true,
+      "screenings": [
+        "Tue, Jan 26, 1:45 PM · BHS Theater",
+        "Fri, Jan 29, 2:30 PM · Cinemark Century - 5"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "1:45 PM",
+          "hour": 13,
+          "venue": "BHS Theater",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-27",
+          "dayLabel": "Wed, Jan 27",
+          "timeLabel": "9:30 PM",
+          "hour": 21,
+          "venue": "Casey",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "2:30 PM",
+          "hour": 14,
+          "venue": "Cinemark Century - 5",
+          "isMatineePass": true
+        }
+      ],
+      "creatorRole": "Creator",
+      "directors": [
+        {
+          "name": "Andrew Norman Wilson",
+          "previousWorks": [
+            {
+              "title": "Ivy Wolk Age of Consent"
+            }
+          ]
+        },
+        {
+          "name": "Ivy Wolk",
+          "previousWorks": []
+        }
+      ],
+      "cast": [
+        "Ivy Wolk",
+        "Jaeden Martell",
+        "Alex Moffat",
+        "Bella Newman",
+        "Clem Cheung",
+        "Joey Frank"
+      ],
+      "castMembers": [
+        {
+          "name": "Ivy Wolk",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Ivy_Wolk_at_The_Stand_New_York_City_January_2025.jpg/250px-Ivy_Wolk_at_The_Stand_New_York_City_January_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "knownFor": "Outcome"
+        },
+        {
+          "name": "Jaeden Martell",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Jaeden_Martell_%2825886455277%29.jpg/250px-Jaeden_Martell_%2825886455277%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "knownFor": "It"
+        },
+        {
+          "name": "Alex Moffat",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/AlexMoffat-byPhilipRomano.jpg/250px-AlexMoffat-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "knownFor": "Holidate"
+        },
+        {
+          "name": "Bella Newman"
+        },
+        {
+          "name": "Clem Cheung"
+        }
+      ],
+      "additionalCast": [
+        "Andrew Norman Wilson"
+      ],
+      "keyCrew": [
+        {
+          "role": "Producers",
+          "names": [
+            "Sherwyn Santos",
+            "Ani Schroeter"
+          ],
+          "highlight": true
+        }
+      ],
+      "shortDescription": "Leaving the comedy club stage behind, Ivy Wolk transforms her one-woman show across a series of charged locations, exploring sexuality, mental health, and the ways women’s suffering is consumed, aestheticized, and eroticized.",
+      "fullDescription": "Leaving the comedy club stage behind, Ivy Wolk transforms her one-woman show across a series of charged locations, exploring sexuality, mental health, and the ways women’s suffering is consumed, aestheticized, and eroticized.",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/ag0134b4aAge_of_Consent-Still_3.jpg",
+      "stillImages": [
+        "https://d2wsrejhnxatgp.cloudfront.net/partner/ag0134b4aAge_of_Consent-Still_3.jpg"
+      ],
+      "trailer": null,
+      "directorVibeTrailer": null,
+      "meetTheArtist": {
+        "url": "https://www.youtube.com/watch?v=tVplZANiW5U",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/tVplZANiW5U?rel=0",
+        "title": "Meet the Artist 2027: Andrew Norman Wilson & Ivy Wolk on “Age of Consent”",
+        "duration": "1:01"
+      },
+      "priorityScore": 29,
+      "priorityBreakdown": {
+        "section": 14,
+        "pedigree": 9,
+        "buzz": 0,
+        "readiness": 6
+      },
+      "priorityRank": 115
+    },
+    {
       "id": "6b12d931f4a07efd12036c48",
       "name": "Calvin Klein: Inside Out",
       "url": "https://festival.sundance.org/program/film/6b12d931f4a07efd12036c48",
@@ -16715,7 +16865,7 @@
         "buzz": 0,
         "readiness": 6
       },
-      "priorityRank": 115
+      "priorityRank": 116
     },
     {
       "id": "6b12d931a6c9ff68f74adbd6",
@@ -16837,7 +16987,7 @@
         "buzz": 0,
         "readiness": 6
       },
-      "priorityRank": 116
+      "priorityRank": 117
     },
     {
       "id": "6b12d92f8c255b5bc4440bad",
@@ -16926,7 +17076,7 @@
         "buzz": 0,
         "readiness": 6
       },
-      "priorityRank": 117
+      "priorityRank": 118
     },
     {
       "id": "6b12d931bdb231dd5354e231",
@@ -17071,7 +17221,7 @@
         "buzz": 0,
         "readiness": 6
       },
-      "priorityRank": 118
+      "priorityRank": 119
     },
     {
       "id": "6b12d932148079586a187f86",
@@ -17200,136 +17350,6 @@
       "priorityBreakdown": {
         "section": 12,
         "pedigree": 12,
-        "buzz": 0,
-        "readiness": 3
-      },
-      "priorityRank": 119
-    },
-    {
-      "id": "6b12d93126845e17e5545d3a",
-      "name": "Age of Consent",
-      "url": "https://festival.sundance.org/program/film/6b12d93126845e17e5545d3a",
-      "sections": [
-        "Episodic"
-      ],
-      "category": "episodic",
-      "formats": [
-        "Film",
-        "Series"
-      ],
-      "genres": [],
-      "interests": [],
-      "accessibility": [
-        "Closed Caption"
-      ],
-      "runtime": 24,
-      "country": "United States",
-      "language": "English",
-      "year": "2026",
-      "availableOnline": true,
-      "hasMatinee": true,
-      "screenings": [
-        "Tue, Jan 26, 1:45 PM · BHS Theater",
-        "Fri, Jan 29, 2:30 PM · Cinemark Century - 5"
-      ],
-      "screeningSlots": [
-        {
-          "date": "2027-01-26",
-          "dayLabel": "Tue, Jan 26",
-          "timeLabel": "1:45 PM",
-          "hour": 13,
-          "venue": "BHS Theater",
-          "isMatineePass": true
-        },
-        {
-          "date": "2027-01-27",
-          "dayLabel": "Wed, Jan 27",
-          "timeLabel": "9:30 PM",
-          "hour": 21,
-          "venue": "Casey",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-29",
-          "dayLabel": "Fri, Jan 29",
-          "timeLabel": "2:30 PM",
-          "hour": 14,
-          "venue": "Cinemark Century - 5",
-          "isMatineePass": true
-        }
-      ],
-      "creatorRole": "Creator",
-      "directors": [
-        {
-          "name": "Andrew Norman Wilson",
-          "previousWorks": [
-            {
-              "title": "Ivy Wolk Age of Consent"
-            }
-          ]
-        },
-        {
-          "name": "Ivy Wolk",
-          "previousWorks": []
-        }
-      ],
-      "cast": [
-        "Ivy Wolk",
-        "Jaeden Martell",
-        "Alex Moffat",
-        "Bella Newman",
-        "Clem Cheung",
-        "Joey Frank"
-      ],
-      "castMembers": [
-        {
-          "name": "Ivy Wolk",
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Ivy_Wolk_at_The_Stand_New_York_City_January_2025.jpg/250px-Ivy_Wolk_at_The_Stand_New_York_City_January_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "knownFor": "Outcome"
-        },
-        {
-          "name": "Jaeden Martell",
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Jaeden_Martell_%2825886455277%29.jpg/250px-Jaeden_Martell_%2825886455277%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "knownFor": "It"
-        },
-        {
-          "name": "Alex Moffat",
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/AlexMoffat-byPhilipRomano.jpg/250px-AlexMoffat-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "knownFor": "Holidate"
-        },
-        {
-          "name": "Bella Newman"
-        },
-        {
-          "name": "Clem Cheung"
-        }
-      ],
-      "additionalCast": [
-        "Andrew Norman Wilson"
-      ],
-      "keyCrew": [
-        {
-          "role": "Producers",
-          "names": [
-            "Sherwyn Santos",
-            "Ani Schroeter"
-          ],
-          "highlight": true
-        }
-      ],
-      "shortDescription": "Leaving the comedy club stage behind, Ivy Wolk transforms her one-woman show across a series of charged locations, exploring sexuality, mental health, and the ways women’s suffering is consumed, aestheticized, and eroticized.",
-      "fullDescription": "Leaving the comedy club stage behind, Ivy Wolk transforms her one-woman show across a series of charged locations, exploring sexuality, mental health, and the ways women’s suffering is consumed, aestheticized, and eroticized.",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/ag0134b4aAge_of_Consent-Still_3.jpg",
-      "stillImages": [
-        "https://d2wsrejhnxatgp.cloudfront.net/partner/ag0134b4aAge_of_Consent-Still_3.jpg"
-      ],
-      "trailer": null,
-      "directorVibeTrailer": null,
-      "meetTheArtist": null,
-      "priorityScore": 26,
-      "priorityBreakdown": {
-        "section": 14,
-        "pedigree": 9,
         "buzz": 0,
         "readiness": 3
       },
@@ -17996,6 +18016,101 @@
       "priorityRank": 126
     },
     {
+      "id": "6b12d931f979bbb8e2c912cc",
+      "name": "A Spark of Creativity",
+      "url": "https://festival.sundance.org/program/film/6b12d931f979bbb8e2c912cc",
+      "sections": [
+        "Short Film Program"
+      ],
+      "category": "shorts",
+      "formats": [
+        "Film",
+        "Shorts",
+        "Feature"
+      ],
+      "genres": [],
+      "interests": [
+        "All Shorts"
+      ],
+      "accessibility": [
+        "Closed Caption",
+        "Open Caption"
+      ],
+      "runtime": 20,
+      "country": "United States",
+      "language": "English",
+      "year": "2026",
+      "availableOnline": false,
+      "hasMatinee": true,
+      "screenings": [
+        "Mon, Jan 25, 12:15 PM · Boulder Theater"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-25",
+          "dayLabel": "Mon, Jan 25",
+          "timeLabel": "12:15 PM",
+          "hour": 12,
+          "venue": "Boulder Theater",
+          "isMatineePass": true
+        },
+        {
+          "date": "2027-01-26",
+          "dayLabel": "Tue, Jan 26",
+          "timeLabel": "5:00 PM",
+          "hour": 17,
+          "venue": "eTown Hall",
+          "isMatineePass": false
+        }
+      ],
+      "creatorRole": "Director",
+      "directors": [
+        {
+          "name": "Chiké Okonkwo",
+          "previousWorks": []
+        },
+        {
+          "name": "Chris Advansun",
+          "previousWorks": []
+        }
+      ],
+      "cast": [],
+      "castMembers": [],
+      "additionalCast": [],
+      "keyCrew": [
+        {
+          "role": "Producers",
+          "names": [
+            "Fiona Hardingham",
+            "Tanya Selvaratnam"
+          ],
+          "highlight": true
+        }
+      ],
+      "shortDescription": "Examining why humans create — intimate conversations and an evolving work of art explore a force that allows people to transform loss, connect to others, and imagine something that didn’t exist before.",
+      "fullDescription": "Examining why humans create — intimate conversations and an evolving work of art explore a force that allows people to transform loss, connect to others, and imagine something that didn’t exist before.\n\nPlaying before the Special Screening None of This Matters.",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/dvubdbe0lA_Spark_of_Creativity_still_3.jpg",
+      "stillImages": [
+        "https://d2wsrejhnxatgp.cloudfront.net/partner/dvubdbe0lA_Spark_of_Creativity_still_3.jpg"
+      ],
+      "trailer": null,
+      "directorVibeTrailer": null,
+      "meetTheArtist": {
+        "url": "https://www.youtube.com/watch?v=wo60dtRYr7Y",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/wo60dtRYr7Y?rel=0",
+        "title": "Meet the Artist 2027: Chiké Okonkwo & Chris Advansun on “A Spark of Creativity”",
+        "duration": "1:57"
+      },
+      "priorityScore": 18,
+      "priorityBreakdown": {
+        "section": 12,
+        "pedigree": 0,
+        "buzz": 0,
+        "readiness": 6
+      },
+      "priorityRank": 127
+    },
+    {
       "id": "6b12d92f44899f1b67a49e17",
       "name": "Bar None",
       "url": "https://festival.sundance.org/program/film/6b12d92f44899f1b67a49e17",
@@ -18225,7 +18340,7 @@
         "buzz": 0,
         "readiness": 6
       },
-      "priorityRank": 127
+      "priorityRank": 128
     },
     {
       "id": "6b12d92f1f9cbbf43651e3b6",
@@ -18293,7 +18408,7 @@
         "buzz": 0,
         "readiness": 6
       },
-      "priorityRank": 128
+      "priorityRank": 129
     },
     {
       "id": "6b12d931f7486305d78a8036",
@@ -18393,7 +18508,7 @@
         "buzz": 0,
         "readiness": 3
       },
-      "priorityRank": 129
+      "priorityRank": 130
     },
     {
       "id": "6b12d931566b262e572af15c",
@@ -18465,96 +18580,6 @@
       "priorityBreakdown": {
         "section": 12,
         "pedigree": 2,
-        "buzz": 0,
-        "readiness": 3
-      },
-      "priorityRank": 130
-    },
-    {
-      "id": "6b12d931f979bbb8e2c912cc",
-      "name": "A Spark of Creativity",
-      "url": "https://festival.sundance.org/program/film/6b12d931f979bbb8e2c912cc",
-      "sections": [
-        "Short Film Program"
-      ],
-      "category": "shorts",
-      "formats": [
-        "Film",
-        "Shorts",
-        "Feature"
-      ],
-      "genres": [],
-      "interests": [
-        "All Shorts"
-      ],
-      "accessibility": [
-        "Closed Caption",
-        "Open Caption"
-      ],
-      "runtime": 20,
-      "country": "United States",
-      "language": "English",
-      "year": "2026",
-      "availableOnline": false,
-      "hasMatinee": true,
-      "screenings": [
-        "Mon, Jan 25, 12:15 PM · Boulder Theater"
-      ],
-      "screeningSlots": [
-        {
-          "date": "2027-01-25",
-          "dayLabel": "Mon, Jan 25",
-          "timeLabel": "12:15 PM",
-          "hour": 12,
-          "venue": "Boulder Theater",
-          "isMatineePass": true
-        },
-        {
-          "date": "2027-01-26",
-          "dayLabel": "Tue, Jan 26",
-          "timeLabel": "5:00 PM",
-          "hour": 17,
-          "venue": "eTown Hall",
-          "isMatineePass": false
-        }
-      ],
-      "creatorRole": "Director",
-      "directors": [
-        {
-          "name": "Chiké Okonkwo",
-          "previousWorks": []
-        },
-        {
-          "name": "Chris Advansun",
-          "previousWorks": []
-        }
-      ],
-      "cast": [],
-      "castMembers": [],
-      "additionalCast": [],
-      "keyCrew": [
-        {
-          "role": "Producers",
-          "names": [
-            "Fiona Hardingham",
-            "Tanya Selvaratnam"
-          ],
-          "highlight": true
-        }
-      ],
-      "shortDescription": "Examining why humans create — intimate conversations and an evolving work of art explore a force that allows people to transform loss, connect to others, and imagine something that didn’t exist before.",
-      "fullDescription": "Examining why humans create — intimate conversations and an evolving work of art explore a force that allows people to transform loss, connect to others, and imagine something that didn’t exist before.\n\nPlaying before the Special Screening None of This Matters.",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/dvubdbe0lA_Spark_of_Creativity_still_3.jpg",
-      "stillImages": [
-        "https://d2wsrejhnxatgp.cloudfront.net/partner/dvubdbe0lA_Spark_of_Creativity_still_3.jpg"
-      ],
-      "trailer": null,
-      "directorVibeTrailer": null,
-      "meetTheArtist": null,
-      "priorityScore": 15,
-      "priorityBreakdown": {
-        "section": 12,
-        "pedigree": 0,
         "buzz": 0,
         "readiness": 3
       },
@@ -19360,7 +19385,8 @@
       "fullDescription": "Humans are never entirely in one place. This immersive room is watching the choices audiences make. As four individuals with ADHD trace the decisions that brought them to the brink, what the audience does matters. When does a thought become an action? \n\nDirector-artist May Abdalla and creative technologist Barry Gene Murphy reimagine their award-winning mixed-reality piece, Impulse: Playing With Reality, in this inventive, shared immersive experience designed for 12 people at once.\n\nThe Impulse Engine integrates a custom, room-sized platform that watches you watch each other as you encounter the testimonies of four people living with ADHD: Leanne, who turns her world into a game to escape boredom; Omar, whose chaotic mind focuses on high-risk plans; Errol, who builds a larger-than-life persona to gain respect; and Tara, who is close to giving up. \n\nOne person’s action affects the whole room. Collaboration, distraction, and shared consequence are the mechanics of the piece. — SF",
       "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/jby5hds5mThe_Impulse_Engine_still_2.jpg",
       "stillImages": [
-        "https://d2wsrejhnxatgp.cloudfront.net/partner/jby5hds5mThe_Impulse_Engine_still_2.jpg"
+        "https://d2wsrejhnxatgp.cloudfront.net/partner/jby5hds5mThe_Impulse_Engine_still_2.jpg",
+        "https://d2wsrejhnxatgp.cloudfront.net/partner/rvyggu5k6The_Impulse_Engine_still_3.jpg"
       ],
       "trailer": null,
       "directorVibeTrailer": null,
