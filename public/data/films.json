@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31T16:57:35.313Z",
+  "generatedAt": "2027-01-01T17:04:46.851Z",
   "festival": "Sundance 2027",
   "sourceStats": {
     "rawCount": 142,
     "filteredCount": 136,
     "withTrailer": 11,
     "withDirectorVibe": 29,
-    "withMeetTheArtist": 51,
+    "withMeetTheArtist": 52,
     "withCastPortraits": 55,
     "withDirectorHistory": 59,
     "tmdbEnabled": false
@@ -4469,6 +4469,161 @@
       "priorityRank": 27
     },
     {
+      "id": "6b12d92f978a12d03ab3435a",
+      "name": "Daughter of Eden",
+      "url": "https://festival.sundance.org/program/film/6b12d92f978a12d03ab3435a",
+      "sections": [
+        "World Cinema Dramatic Competition"
+      ],
+      "category": "feature",
+      "formats": [
+        "Film",
+        "Feature"
+      ],
+      "genres": [
+        "Drama",
+        "Thriller",
+        "Fiction"
+      ],
+      "interests": [
+        "Women-Centered Stories",
+        "International"
+      ],
+      "accessibility": [
+        "Closed Caption",
+        "Photosensitivity",
+        "Open Caption"
+      ],
+      "runtime": 104,
+      "country": "United Kingdom/Ireland",
+      "language": "English",
+      "year": "2026",
+      "availableOnline": true,
+      "hasMatinee": false,
+      "screenings": [
+        "Sat, Jan 23, 3:45 PM · Boulder Theater",
+        "Sun, Jan 24, 8:30 PM · Gordon Gamm, The Dairy",
+        "Thu, Jan 28, 7:30 PM · Cinemark Century - 9",
+        "Fri, Jan 29, 9:45 PM · Cinemark Century - 16"
+      ],
+      "screeningSlots": [
+        {
+          "date": "2027-01-23",
+          "dayLabel": "Sat, Jan 23",
+          "timeLabel": "3:45 PM",
+          "hour": 15,
+          "venue": "Boulder Theater",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-24",
+          "dayLabel": "Sun, Jan 24",
+          "timeLabel": "8:30 PM",
+          "hour": 20,
+          "venue": "Gordon Gamm, The Dairy",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-28",
+          "dayLabel": "Thu, Jan 28",
+          "timeLabel": "7:30 PM",
+          "hour": 19,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-29",
+          "dayLabel": "Fri, Jan 29",
+          "timeLabel": "9:45 PM",
+          "hour": 21,
+          "venue": "Cinemark Century - 16",
+          "isMatineePass": false
+        },
+        {
+          "date": "2027-01-31",
+          "dayLabel": "Sun, Jan 31",
+          "timeLabel": "12:30 PM",
+          "hour": 12,
+          "venue": "Cinemark Century - 9",
+          "isMatineePass": false
+        }
+      ],
+      "creatorRole": "Director",
+      "directors": [
+        {
+          "name": "Fateme Ahmadi",
+          "previousWorks": []
+        }
+      ],
+      "cast": [
+        "Yasmin Al-Khudhairi",
+        "Hiam Abbass",
+        "Amir El-Masry",
+        "Lindsay Duncan"
+      ],
+      "castMembers": [
+        {
+          "name": "Yasmin Al-Khudhairi",
+          "knownFor": "A Good Girl's Guide To Murder"
+        },
+        {
+          "name": "Hiam Abbass",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Hiam_Abbass_at_Berlinale_2026-1.jpg/250px-Hiam_Abbass_at_Berlinale_2026-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "knownFor": "Succession"
+        },
+        {
+          "name": "Amir El-Masry",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Amir_El-Masry_at_the_2025_Red_Sea_Film_Festival_20251210_%283%29.jpg/250px-Amir_El-Masry_at_the_2025_Red_Sea_Film_Festival_20251210_%283%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "knownFor": "Daniel"
+        },
+        {
+          "name": "Lindsay Duncan",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Lindsay_Duncan_BAM_2011-01-15.jpg/250px-Lindsay_Duncan_BAM_2011-01-15.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "knownFor": "Black Mirror"
+        }
+      ],
+      "additionalCast": [],
+      "keyCrew": [
+        {
+          "role": "Producers",
+          "names": [
+            "Jack Tarling",
+            "Pietro Greppi"
+          ],
+          "highlight": true
+        },
+        {
+          "role": "Music",
+          "names": [
+            "Hannah Peel"
+          ]
+        }
+      ],
+      "shortDescription": "As Saddam Hussein’s trial draws to a close in 2006, a British Iraqi nurse in London becomes the carer for a woman she suspects sent her parents to their deaths in Iraq. As they grow closer, she struggles to separate what she knows from what she wants to…",
+      "fullDescription": "As Saddam Hussein’s trial draws to a close in 2006, a British Iraqi nurse in London becomes the carer for a woman she suspects sent her parents to their deaths in Iraq. As they grow closer, she struggles to separate what she knows from what she wants to believe.\n\nActor Yasmin Al-Khudhairi remarkably embodies the tug of war between Nessa’s ruthless quest for revenge and her need to understand a life she can barely remember. Hiam Abbass is a formidable match as Nessa’s fiery patient and prey, and the two steely women size each other up until an unexpected, thorny respect takes root.\n\nWriter-director Fateme Ahmadi, in her feature debut, explores the tangled political histories carried by Iraqis who have resettled in Britain through a psychological thriller about how that legacy haunts two morally complicated women living in the heart of empire. Elegantly provocative, Daughter of Eden immerses viewers in Nessa’s single-minded, at times self-destructive pursuit of vengeance as a refuge from the pain of the past, creating an indelible portrait of how tragedy shapes a life. — HZ\n\nThis film contains strobe effects.",
+      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/b5uts8ujiSFF27-Venue-Placeholder-16x9.png",
+      "stillImages": [
+        "https://d2wsrejhnxatgp.cloudfront.net/partner/b5uts8ujiSFF27-Venue-Placeholder-16x9.png",
+        "https://d2wsrejhnxatgp.cloudfront.net/partner/hbjfg30hkDaughter_of_Eden_Still_2.jpg"
+      ],
+      "trailer": null,
+      "directorVibeTrailer": null,
+      "meetTheArtist": {
+        "url": "https://www.youtube.com/watch?v=FJ9wzaVLTA8",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/FJ9wzaVLTA8?rel=0",
+        "title": "Meet the Artist 2027: Fateme Ahmadi on “Daughter of Eden”",
+        "duration": "1:39"
+      },
+      "priorityScore": 58,
+      "priorityBreakdown": {
+        "section": 40,
+        "pedigree": 6,
+        "buzz": 6,
+        "readiness": 6
+      },
+      "priorityRank": 28
+    },
+    {
       "id": "6b12d93293c2715488f0c23e",
       "name": "Diamond",
       "url": "https://festival.sundance.org/program/film/6b12d93293c2715488f0c23e",
@@ -4648,7 +4803,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 28
+      "priorityRank": 29
     },
     {
       "id": "6b12d92f1b077b93adca4a50",
@@ -4817,7 +4972,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 29
+      "priorityRank": 30
     },
     {
       "id": "6b12d92ff19a6ca369add5fd",
@@ -4981,7 +5136,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 30
+      "priorityRank": 31
     },
     {
       "id": "6b12d92fd5c76681ac35c37a",
@@ -5129,7 +5284,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 31
+      "priorityRank": 32
     },
     {
       "id": "6b12d930f4a07efd12036764",
@@ -5292,7 +5447,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 32
+      "priorityRank": 33
     },
     {
       "id": "6b12d930d5c76681ac35c85e",
@@ -5435,7 +5590,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 33
+      "priorityRank": 34
     },
     {
       "id": "6b12d92f63ae748b53009308",
@@ -5585,7 +5740,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 34
+      "priorityRank": 35
     },
     {
       "id": "6b12d93012cc2a27444aeb94",
@@ -5736,7 +5891,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 35
+      "priorityRank": 36
     },
     {
       "id": "6b12d92f10f49165d420e7ec",
@@ -5885,7 +6040,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 36
+      "priorityRank": 37
     },
     {
       "id": "6b12d930148079586a1875be",
@@ -6034,7 +6189,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 37
+      "priorityRank": 38
     },
     {
       "id": "6b12d92fcb1e9f43ef1a3631",
@@ -6205,7 +6360,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 38
+      "priorityRank": 39
     },
     {
       "id": "6b12d92f665d5f93c44c8f02",
@@ -6374,7 +6529,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 39
+      "priorityRank": 40
     },
     {
       "id": "6b12d930a4adb0da58670cd5",
@@ -6529,7 +6684,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 40
+      "priorityRank": 41
     },
     {
       "id": "6b12d92f5f642c542fc73d48",
@@ -6674,7 +6829,7 @@
         "buzz": 6,
         "readiness": 10
       },
-      "priorityRank": 41
+      "priorityRank": 42
     },
     {
       "id": "6b12d930a8ab5414d4983756",
@@ -6811,7 +6966,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 42
+      "priorityRank": 43
     },
     {
       "id": "6b12d92fe7fa2dd2a85a8bcb",
@@ -6997,7 +7152,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 43
+      "priorityRank": 44
     },
     {
       "id": "6b12d930796d55a51f4af55d",
@@ -7116,7 +7271,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 44
+      "priorityRank": 45
     },
     {
       "id": "6b12d930546229c15a554871",
@@ -7240,7 +7395,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 45
+      "priorityRank": 46
     },
     {
       "id": "6b12d92f26845e17e554501b",
@@ -7380,7 +7535,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 46
+      "priorityRank": 47
     },
     {
       "id": "6b12d9302ad3eb9c5821f279",
@@ -7538,7 +7693,7 @@
         "buzz": 6,
         "readiness": 6
       },
-      "priorityRank": 47
+      "priorityRank": 48
     },
     {
       "id": "6b12d90ca6c9ff68f74ac231",
@@ -7690,7 +7845,7 @@
         "buzz": 6,
         "readiness": 3
       },
-      "priorityRank": 48
+      "priorityRank": 49
     },
     {
       "id": "6b12d930d40a0048cd736701",
@@ -7832,156 +7987,6 @@
       "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/iuu12mo2jBraided-Still_1.jpg",
       "stillImages": [
         "https://d2wsrejhnxatgp.cloudfront.net/partner/iuu12mo2jBraided-Still_1.jpg"
-      ],
-      "trailer": null,
-      "directorVibeTrailer": null,
-      "meetTheArtist": null,
-      "priorityScore": 55,
-      "priorityBreakdown": {
-        "section": 40,
-        "pedigree": 6,
-        "buzz": 6,
-        "readiness": 3
-      },
-      "priorityRank": 49
-    },
-    {
-      "id": "6b12d92f978a12d03ab3435a",
-      "name": "Daughter of Eden",
-      "url": "https://festival.sundance.org/program/film/6b12d92f978a12d03ab3435a",
-      "sections": [
-        "World Cinema Dramatic Competition"
-      ],
-      "category": "feature",
-      "formats": [
-        "Film",
-        "Feature"
-      ],
-      "genres": [
-        "Drama",
-        "Thriller",
-        "Fiction"
-      ],
-      "interests": [
-        "Women-Centered Stories",
-        "International"
-      ],
-      "accessibility": [
-        "Closed Caption",
-        "Photosensitivity",
-        "Open Caption"
-      ],
-      "runtime": 104,
-      "country": "United Kingdom/Ireland",
-      "language": "English",
-      "year": "2026",
-      "availableOnline": true,
-      "hasMatinee": false,
-      "screenings": [
-        "Sat, Jan 23, 3:45 PM · Boulder Theater",
-        "Sun, Jan 24, 8:30 PM · Gordon Gamm, The Dairy",
-        "Thu, Jan 28, 7:30 PM · Cinemark Century - 9",
-        "Fri, Jan 29, 9:45 PM · Cinemark Century - 16"
-      ],
-      "screeningSlots": [
-        {
-          "date": "2027-01-23",
-          "dayLabel": "Sat, Jan 23",
-          "timeLabel": "3:45 PM",
-          "hour": 15,
-          "venue": "Boulder Theater",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-24",
-          "dayLabel": "Sun, Jan 24",
-          "timeLabel": "8:30 PM",
-          "hour": 20,
-          "venue": "Gordon Gamm, The Dairy",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-28",
-          "dayLabel": "Thu, Jan 28",
-          "timeLabel": "7:30 PM",
-          "hour": 19,
-          "venue": "Cinemark Century - 9",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-29",
-          "dayLabel": "Fri, Jan 29",
-          "timeLabel": "9:45 PM",
-          "hour": 21,
-          "venue": "Cinemark Century - 16",
-          "isMatineePass": false
-        },
-        {
-          "date": "2027-01-31",
-          "dayLabel": "Sun, Jan 31",
-          "timeLabel": "12:30 PM",
-          "hour": 12,
-          "venue": "Cinemark Century - 9",
-          "isMatineePass": false
-        }
-      ],
-      "creatorRole": "Director",
-      "directors": [
-        {
-          "name": "Fateme Ahmadi",
-          "previousWorks": []
-        }
-      ],
-      "cast": [
-        "Yasmin Al-Khudhairi",
-        "Hiam Abbass",
-        "Amir El-Masry",
-        "Lindsay Duncan"
-      ],
-      "castMembers": [
-        {
-          "name": "Yasmin Al-Khudhairi",
-          "knownFor": "A Good Girl's Guide To Murder"
-        },
-        {
-          "name": "Hiam Abbass",
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Hiam_Abbass_at_Berlinale_2026-1.jpg/250px-Hiam_Abbass_at_Berlinale_2026-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "knownFor": "Succession"
-        },
-        {
-          "name": "Amir El-Masry",
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Amir_El-Masry_at_the_2025_Red_Sea_Film_Festival_20251210_%283%29.jpg/250px-Amir_El-Masry_at_the_2025_Red_Sea_Film_Festival_20251210_%283%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "knownFor": "Daniel"
-        },
-        {
-          "name": "Lindsay Duncan",
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Lindsay_Duncan_BAM_2011-01-15.jpg/250px-Lindsay_Duncan_BAM_2011-01-15.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "knownFor": "Black Mirror"
-        }
-      ],
-      "additionalCast": [],
-      "keyCrew": [
-        {
-          "role": "Producers",
-          "names": [
-            "Jack Tarling",
-            "Pietro Greppi"
-          ],
-          "highlight": true
-        },
-        {
-          "role": "Music",
-          "names": [
-            "Hannah Peel"
-          ]
-        }
-      ],
-      "shortDescription": "As Saddam Hussein’s trial draws to a close in 2006, a British Iraqi nurse in London becomes the carer for a woman she suspects sent her parents to their deaths in Iraq. As they grow closer, she struggles to separate what she knows from what she wants to…",
-      "fullDescription": "As Saddam Hussein’s trial draws to a close in 2006, a British Iraqi nurse in London becomes the carer for a woman she suspects sent her parents to their deaths in Iraq. As they grow closer, she struggles to separate what she knows from what she wants to believe.\n\nActor Yasmin Al-Khudhairi remarkably embodies the tug of war between Nessa’s ruthless quest for revenge and her need to understand a life she can barely remember. Hiam Abbass is a formidable match as Nessa’s fiery patient and prey, and the two steely women size each other up until an unexpected, thorny respect takes root.\n\nWriter-director Fateme Ahmadi, in her feature debut, explores the tangled political histories carried by Iraqis who have resettled in Britain through a psychological thriller about how that legacy haunts two morally complicated women living in the heart of empire. Elegantly provocative, Daughter of Eden immerses viewers in Nessa’s single-minded, at times self-destructive pursuit of vengeance as a refuge from the pain of the past, creating an indelible portrait of how tragedy shapes a life. — HZ\n\nThis film contains strobe effects.",
-      "stillImage": "https://d2wsrejhnxatgp.cloudfront.net/partner/b5uts8ujiSFF27-Venue-Placeholder-16x9.png",
-      "stillImages": [
-        "https://d2wsrejhnxatgp.cloudfront.net/partner/b5uts8ujiSFF27-Venue-Placeholder-16x9.png",
-        "https://d2wsrejhnxatgp.cloudfront.net/partner/hbjfg30hkDaughter_of_Eden_Still_2.jpg"
       ],
       "trailer": null,
       "directorVibeTrailer": null,
