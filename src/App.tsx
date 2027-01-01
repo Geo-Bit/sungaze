@@ -80,6 +80,7 @@ export const App: React.FC<AppProps> = ({ initialProgram }) => {
   const hydratedRef = useRef(false);
   const noteInputRef = useRef<HTMLInputElement | null>(null);
   const undoTimerRef = useRef<number | null>(null);
+  const touchStartRef = useRef<{ x: number; y: number } | null>(null);
 
   const hydrateFromProgram = useCallback((loaded: EnrichedProgram) => {
     const validIds = new Set(loaded.films.map((f) => f.id));
@@ -162,6 +163,14 @@ export const App: React.FC<AppProps> = ({ initialProgram }) => {
 
   useEffect(() => {
     setActiveVideo("none");
+    if (
+      typeof window !== "undefined" &&
+      window.innerWidth <= 767 &&
+      window.scrollY > 40 &&
+      typeof window.scrollTo === "function"
+    ) {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
   }, [currentFilm?.id]);
 
   const counts = useMemo<ReviewCounts>(() => {
@@ -470,6 +479,37 @@ export const App: React.FC<AppProps> = ({ initialProgram }) => {
         : undefined
     : undefined;
 
+  const handleStageTouchStart = (e: React.TouchEvent<HTMLElement>) => {
+    if (e.touches.length !== 1) {
+      touchStartRef.current = null;
+      return;
+    }
+    const target = e.target instanceof HTMLElement ? e.target : null;
+    if (
+      target &&
+      (isEditableElement(target) ||
+        target.closest(".cast-strip, iframe, video"))
+    ) {
+      touchStartRef.current = null;
+      return;
+    }
+    const touch = e.touches[0];
+    touchStartRef.current = { x: touch.clientX, y: touch.clientY };
+  };
+
+  const handleStageTouchEnd = (e: React.TouchEvent<HTMLElement>) => {
+    const start = touchStartRef.current;
+    touchStartRef.current = null;
+    if (!start || e.changedTouches.length !== 1) return;
+    const touch = e.changedTouches[0];
+    const dx = touch.clientX - start.x;
+    const dy = touch.clientY - start.y;
+    if (Math.abs(dx) >= 56 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+      if (dx < 0) goNext();
+      else goPrev();
+    }
+  };
+
   if (loadError) {
     return (
       <div className="app-shell">
@@ -574,14 +614,58 @@ export const App: React.FC<AppProps> = ({ initialProgram }) => {
         />
       ) : (
         <>
-          <main className="stage-main">
+          <main
+            className="stage-main"
+            onTouchStart={handleStageTouchStart}
+            onTouchEnd={handleStageTouchEnd}
+          >
             {currentFilm ? (
-              <ScreeningStage
-                film={currentFilm}
-                review={savedReview}
-                activeVideo={activeVideo}
-                onSelectVideo={setActiveVideo}
-              />
+              <div className="stage-column">
+                <div className="mobile-stage-nav" aria-label="Film navigation">
+                  <button
+                    type="button"
+                    className="mobile-nav-step"
+                    onClick={goPrev}
+                    disabled={currentIndex <= 0}
+                    aria-label="Previous film in queue"
+                  >
+                    ‹ Prev
+                  </button>
+                  <button
+                    type="button"
+                    className="mobile-nav-counter"
+                    onClick={() => setQueueOpen(true)}
+                    title="Open queue & filters"
+                  >
+                    <span className="mobile-nav-pos">
+                      {currentIndex + 1} / {queueFilms.length}
+                    </span>
+                    {activeFilterLabel && (
+                      <span className="mobile-nav-filter">
+                        {activeFilterLabel.replace(/^Filtered:\s*/, "")}
+                      </span>
+                    )}
+                  </button>
+                  <button
+                    type="button"
+                    className="mobile-nav-step"
+                    onClick={goNext}
+                    disabled={
+                      currentIndex < 0 || currentIndex >= queueFilms.length - 1
+                    }
+                    aria-label="Next film in queue"
+                  >
+                    Next ›
+                  </button>
+                </div>
+
+                <ScreeningStage
+                  film={currentFilm}
+                  review={savedReview}
+                  activeVideo={activeVideo}
+                  onSelectVideo={setActiveVideo}
+                />
+              </div>
             ) : (
               <div className="empty-stage">
                 <h2>No films in this view</h2>
@@ -601,6 +685,7 @@ export const App: React.FC<AppProps> = ({ initialProgram }) => {
           </main>
 
           <TriageBar
+            currentFilmId={currentFilm?.id ?? null}
             currentReview={displayReviewForBar}
             canPrev={currentIndex > 0}
             canNext={currentIndex >= 0 && currentIndex < queueFilms.length - 1}

@@ -1,7 +1,8 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
 import type { FilmReview, ReviewStatus } from "../types/film.ts";
 
 interface TriageBarProps {
+  currentFilmId?: string | null;
   currentReview?: FilmReview;
   canPrev: boolean;
   canNext: boolean;
@@ -16,6 +17,7 @@ interface TriageBarProps {
 }
 
 export const TriageBar: React.FC<TriageBarProps> = ({
+  currentFilmId,
   currentReview,
   canPrev,
   canNext,
@@ -28,7 +30,27 @@ export const TriageBar: React.FC<TriageBarProps> = ({
   undoMessage,
   onUndo,
 }) => {
+  const [mobileNoteOpen, setMobileNoteOpen] = useState(false);
+
+  useEffect(() => {
+    setMobileNoteOpen(false);
+  }, [currentFilmId]);
+
   const activeStatus = currentReview?.status;
+  const noteValue = currentReview?.note ?? "";
+  const hasNote = noteValue.trim().length > 0;
+
+  const handleToggleMobileNote = () => {
+    setMobileNoteOpen((prev) => {
+      const next = !prev;
+      if (next) {
+        window.setTimeout(() => {
+          noteInputRef.current?.focus();
+        }, 0);
+      }
+      return next;
+    });
+  };
 
   return (
     <>
@@ -36,12 +58,12 @@ export const TriageBar: React.FC<TriageBarProps> = ({
         <div className="undo-toast" role="status" aria-live="polite">
           <span>{undoMessage}</span>
           <button type="button" onClick={onUndo}>
-            Undo [Z]
+            Undo <span className="kbd-hint">Z</span>
           </button>
         </div>
       )}
 
-      <footer className="triage-dock">
+      <footer className={`triage-dock${mobileNoteOpen ? " note-open" : ""}`}>
         <div className="triage-inner">
           <button
             type="button"
@@ -61,7 +83,9 @@ export const TriageBar: React.FC<TriageBarProps> = ({
               onClick={() => onVote("must_see")}
               disabled={disabled}
             >
-              ★ Must See <span className="kbd-hint">1</span>
+              <span className="vote-icon" aria-hidden="true">★</span>
+              <span className="vote-label">Must See</span>
+              <span className="kbd-hint">1</span>
             </button>
             <button
               type="button"
@@ -69,7 +93,9 @@ export const TriageBar: React.FC<TriageBarProps> = ({
               onClick={() => onVote("interested")}
               disabled={disabled}
             >
-              ✓ Interested <span className="kbd-hint">2</span>
+              <span className="vote-icon" aria-hidden="true">✓</span>
+              <span className="vote-label">Interested</span>
+              <span className="kbd-hint">2</span>
             </button>
             <button
               type="button"
@@ -77,7 +103,23 @@ export const TriageBar: React.FC<TriageBarProps> = ({
               onClick={() => onVote("pass")}
               disabled={disabled}
             >
-              ✕ Pass <span className="kbd-hint">3</span>
+              <span className="vote-icon" aria-hidden="true">✕</span>
+              <span className="vote-label">Pass</span>
+              <span className="kbd-hint">3</span>
+            </button>
+            <button
+              type="button"
+              className={`vote-btn note-toggle-btn${mobileNoteOpen ? " active" : ""}${
+                hasNote ? " has-note" : ""
+              }`}
+              onClick={handleToggleMobileNote}
+              disabled={disabled}
+              aria-expanded={mobileNoteOpen}
+              aria-label={hasNote ? "Edit film note" : "Add film note"}
+            >
+              <span className="vote-icon" aria-hidden="true">✎</span>
+              <span className="vote-label">Note</span>
+              {hasNote && <span className="note-dot" aria-hidden="true" />}
             </button>
           </div>
 
@@ -86,12 +128,28 @@ export const TriageBar: React.FC<TriageBarProps> = ({
               ref={noteInputRef}
               type="text"
               className="note-input"
-              value={currentReview?.note ?? ""}
+              value={noteValue}
               onChange={(e) => onNoteChange(e.target.value)}
+              onKeyDown={(e) => {
+                if (e.key === "Enter" && mobileNoteOpen) {
+                  setMobileNoteOpen(false);
+                  e.currentTarget.blur();
+                }
+              }}
               placeholder='✎ Add note (e.g. "Great matinee pick")… [N]'
               disabled={disabled}
               aria-label="Film note"
             />
+            <button
+              type="button"
+              className="note-done-btn"
+              onClick={() => {
+                setMobileNoteOpen(false);
+                noteInputRef.current?.blur();
+              }}
+            >
+              Done
+            </button>
           </div>
 
           <button

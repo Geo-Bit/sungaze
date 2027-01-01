@@ -46,6 +46,7 @@ export const PlannerControls: React.FC<PlannerControlsProps> = ({
   onEditDay,
 }) => {
   const [presetFlash, setPresetFlash] = useState<string | null>(null);
+  const [mobileExpanded, setMobileExpanded] = useState(false);
   const allDayDates = useMemo(
     () => availableDays.map((d) => d.date),
     [availableDays],
@@ -113,8 +114,44 @@ export const PlannerControls: React.FC<PlannerControlsProps> = ({
     editingDay && config.dayOverrides[editingDay],
   );
 
+  const summaryParts: string[] = [
+    `${config.selectedDays.length} day${config.selectedDays.length === 1 ? "" : "s"}`,
+    `${formatMinutesToTime(config.defaultWindow.startMin)}–${formatMinutesToTime(config.defaultWindow.endMin)}`,
+  ];
+  if (config.matineePassOnly) summaryParts.push("☀ Matinee");
+  if (config.maxTotalTickets) summaryParts.push(`${config.maxTotalTickets} tix`);
+
   return (
-    <section className="planner-controls" aria-label="Schedule planner constraints">
+    <section
+      className={`planner-controls${mobileExpanded ? " mobile-expanded" : ""}`}
+      aria-label="Schedule planner constraints"
+    >
+      {/* Compact mobile summary & toggle header (hidden on desktop) */}
+      <div className="planner-mobile-bar">
+        <button
+          type="button"
+          className={`planner-mobile-toggle${mobileExpanded ? " active" : ""}`}
+          onClick={() => setMobileExpanded((v) => !v)}
+          aria-expanded={mobileExpanded}
+        >
+          <span>⚙ Filters &amp; Presets</span>
+          <span className="planner-mobile-summary">{summaryParts.join(" · ")}</span>
+          <span className="planner-mobile-chevron" aria-hidden="true">
+            {mobileExpanded ? "▴" : "▾"}
+          </span>
+        </button>
+        <button
+          type="button"
+          className="nav-btn primary planner-mobile-ics"
+          onClick={onExportIcs}
+          disabled={stats.totalScheduled === 0}
+          aria-label="Export schedule to calendar"
+        >
+          📅 .ics
+        </button>
+      </div>
+
+      <div className="planner-controls-body">
       {/* Row 1: Presets & Export */}
       <div className="planner-controls-row top">
         <div className="planner-presets">
@@ -462,6 +499,7 @@ export const PlannerControls: React.FC<PlannerControlsProps> = ({
           />
           Show Alternates
         </label>
+      </div>
       </div>
     </section>
   );

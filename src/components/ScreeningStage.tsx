@@ -187,6 +187,13 @@ export const ScreeningStage: React.FC<ScreeningStageProps> = ({
           <div className="film-submeta">{metaParts.join(" · ")}</div>
         )}
 
+        {review?.note && (
+          <div className="dossier-note-preview" aria-label="Saved film note">
+            <span className="dossier-note-icon" aria-hidden="true">✎</span>
+            <span>{review.note}</span>
+          </div>
+        )}
+
         <div>
           <p className="film-synopsis">{displayedSynopsis}</p>
           {hasLongerSynopsis && (

@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
 
 export interface ReviewCounts {
   mustSee: number;
@@ -40,99 +40,177 @@ export const TopBar: React.FC<TopBarProps> = ({
   onOpenRoulette,
   onOpenSession,
 }) => {
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
+  useEffect(() => {
+    if (!mobileMenuOpen) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setMobileMenuOpen(false);
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [mobileMenuOpen]);
+
+  useEffect(() => {
+    setMobileMenuOpen(false);
+  }, [viewMode]);
+
   const positionText =
     totalInQueue > 0 ? `${positionIndex + 1} / ${totalInQueue}` : `0 / ${totalCatalog}`;
   const shortlistCount = counts.mustSee + counts.interested + counts.roulette;
 
   return (
-    <header className="topbar">
-      <div className="topbar-brand-group">
-        <div className="brand-mark">
-          <span>✦ SUNGAZE</span>
-          <span className="brand-sub">BOULDER ’27</span>
+    <>
+      {mobileMenuOpen && (
+        <div
+          className="mobile-menu-backdrop"
+          aria-hidden="true"
+          onClick={() => setMobileMenuOpen(false)}
+        />
+      )}
+
+      <header className="topbar">
+        <div className="topbar-brand-group">
+          <div className="brand-mark">
+            <span>✦ SUNGAZE</span>
+            <span className="brand-sub">BOULDER ’27</span>
+          </div>
+
+          <div className="mode-switcher" role="tablist" aria-label="App view mode">
+            <button
+              type="button"
+              role="tab"
+              aria-selected={viewMode === "screening"}
+              className={`mode-tab${viewMode === "screening" ? " active" : ""}`}
+              onClick={() => onChangeViewMode("screening")}
+            >
+              <span aria-hidden="true">🎬</span>{" "}
+              <span className="mode-tab-label">Screening</span>
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={viewMode === "planner"}
+              className={`mode-tab${viewMode === "planner" ? " active" : ""}`}
+              onClick={() => onChangeViewMode("planner")}
+            >
+              <span aria-hidden="true">📅</span>{" "}
+              <span className="mode-tab-label">Planner</span>
+              {shortlistCount > 0 ? ` (${shortlistCount})` : ""}{" "}
+              <span className="kbd-hint">P</span>
+            </button>
+          </div>
+
+          {viewMode === "screening" && (
+            <>
+              <span className="queue-counter desktop-only-meta" aria-label="Queue position">
+                {positionText}
+              </span>
+              {activeFilterLabel && (
+                <span className="filter-tag desktop-only-meta">{activeFilterLabel}</span>
+              )}
+            </>
+          )}
         </div>
 
-        <div className="mode-switcher" role="tablist" aria-label="App view mode">
+        {/* Compact mobile action triggers (hidden on desktop) */}
+        <div className="mobile-topbar-actions">
+          {viewMode === "screening" && (
+            <button
+              type="button"
+              className={`mobile-icon-btn${activeFilterLabel ? " has-indicator" : ""}`}
+              onClick={() => {
+                setMobileMenuOpen(false);
+                onOpenQueue();
+              }}
+              aria-label="Queue"
+              title="Queue & Filters"
+            >
+              ☰
+              {activeFilterLabel && <span className="indicator-dot" aria-hidden="true" />}
+            </button>
+          )}
           <button
             type="button"
-            role="tab"
-            aria-selected={viewMode === "screening"}
-            className={`mode-tab${viewMode === "screening" ? " active" : ""}`}
-            onClick={() => onChangeViewMode("screening")}
+            className={`mobile-icon-btn${mobileMenuOpen ? " active" : ""}${
+              matineeActive ? " has-indicator" : ""
+            }`}
+            onClick={() => setMobileMenuOpen((v) => !v)}
+            aria-label="More options"
+            aria-expanded={mobileMenuOpen}
+            title="More options"
           >
-            🎬 Screening
-          </button>
-          <button
-            type="button"
-            role="tab"
-            aria-selected={viewMode === "planner"}
-            className={`mode-tab${viewMode === "planner" ? " active" : ""}`}
-            onClick={() => onChangeViewMode("planner")}
-          >
-            📅 Planner{shortlistCount > 0 ? ` (${shortlistCount})` : ""}{" "}
-            <span className="kbd-hint">P</span>
-          </button>
-        </div>
-
-        {viewMode === "screening" && (
-          <>
-            <span className="queue-counter" aria-label="Queue position">
-              {positionText}
-            </span>
-            {activeFilterLabel && (
-              <span className="filter-tag">{activeFilterLabel}</span>
+            {mobileMenuOpen ? "✕" : "⋯"}
+            {matineeActive && !mobileMenuOpen && (
+              <span className="indicator-dot mint" aria-hidden="true" />
             )}
-          </>
-        )}
-      </div>
-
-      <div className="topbar-right">
-        <div className="stat-pills" aria-label="Selection counts">
-          <span className="stat-pill must" title="Must See picks">
-            ★ {counts.mustSee}
-          </span>
-          <span className="stat-pill yes" title="Interested picks">
-            ✓ {counts.interested}
-          </span>
-          <span className="stat-pill roulette" title="Blind Roulette wildcards">
-            🎲 {counts.roulette}
-          </span>
+          </button>
         </div>
 
-        {viewMode === "screening" && hasAnyMatinee && (
+        <div className={`topbar-right${mobileMenuOpen ? " mobile-open" : ""}`}>
+          <div className="stat-pills" aria-label="Selection counts">
+            <span className="stat-pill must" title="Must See picks">
+              ★ {counts.mustSee}
+            </span>
+            <span className="stat-pill yes" title="Interested picks">
+              ✓ {counts.interested}
+            </span>
+            <span className="stat-pill roulette" title="Blind Roulette wildcards">
+              🎲 {counts.roulette}
+            </span>
+          </div>
+
+          {viewMode === "screening" && hasAnyMatinee && (
+            <button
+              type="button"
+              className={`nav-btn accent-mint${matineeActive ? " active" : ""}`}
+              aria-pressed={matineeActive}
+              onClick={() => {
+                onToggleMatinee();
+                setMobileMenuOpen(false);
+              }}
+              title="Filter to Sundance 2027 Matinee Pass screenings (Jan 25–29, before 5 PM MT)"
+            >
+              ☀ Matinee Pass <span className="kbd-hint">M</span>
+            </button>
+          )}
+
           <button
             type="button"
-            className={`nav-btn accent-mint${matineeActive ? " active" : ""}`}
-            aria-pressed={matineeActive}
-            onClick={onToggleMatinee}
-            title="Filter to Sundance 2027 Matinee Pass screenings (Jan 25–29, before 5 PM MT)"
+            className="nav-btn accent-violet"
+            onClick={() => {
+              setMobileMenuOpen(false);
+              onOpenRoulette();
+            }}
           >
-            ☀ Matinee Pass <span className="kbd-hint">M</span>
+            🎲 Blind Roulette <span className="kbd-hint">R</span>
           </button>
-        )}
 
-        <button
-          type="button"
-          className="nav-btn accent-violet"
-          onClick={onOpenRoulette}
-        >
-          🎲 Blind Roulette <span className="kbd-hint">R</span>
-        </button>
+          {viewMode === "screening" && (
+            <button
+              type="button"
+              className="nav-btn"
+              onClick={() => {
+                setMobileMenuOpen(false);
+                onOpenQueue();
+              }}
+            >
+              ☰ Queue &amp; Filters <span className="kbd-hint">Q</span>
+            </button>
+          )}
 
-        {viewMode === "screening" && (
-          <button type="button" className="nav-btn" onClick={onOpenQueue}>
-            ☰ Queue &amp; Filters <span className="kbd-hint">Q</span>
+          <button
+            type="button"
+            className="nav-btn accent-amber"
+            onClick={() => {
+              setMobileMenuOpen(false);
+              onOpenSession();
+            }}
+          >
+            ⇅ Save / Share <span className="kbd-hint">S</span>
           </button>
-        )}
-
-        <button
-          type="button"
-          className="nav-btn accent-amber"
-          onClick={onOpenSession}
-        >
-          ⇅ Save / Share <span className="kbd-hint">S</span>
-        </button>
-      </div>
-    </header>
+        </div>
+      </header>
+    </>
   );
 };

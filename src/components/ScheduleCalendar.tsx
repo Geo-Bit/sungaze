@@ -1,4 +1,4 @@
-import React, { useMemo } from "react";
+import React, { useEffect, useMemo, useState } from "react";
 import type { EnrichedFilm, FilmReview, PlannerConfig } from "../types/film.ts";
 import type { DayFacet } from "../lib/filters.ts";
 import {
@@ -8,6 +8,28 @@ import {
   type EvaluatedSlot,
   type ScheduledItem,
 } from "../lib/scheduler.ts";
+
+function useIsMobileViewport(): boolean {
+  const [isMobile, setIsMobile] = useState<boolean>(() => {
+    if (typeof window === "undefined" || typeof window.matchMedia !== "function") {
+      return false;
+    }
+    return window.matchMedia("(max-width: 767px)").matches;
+  });
+
+  useEffect(() => {
+    if (typeof window === "undefined" || typeof window.matchMedia !== "function") {
+      return;
+    }
+    const mq = window.matchMedia("(max-width: 767px)");
+    const onChange = (e: MediaQueryListEvent) => setIsMobile(e.matches);
+    setIsMobile(mq.matches);
+    mq.addEventListener("change", onChange);
+    return () => mq.removeEventListener("change", onChange);
+  }, []);
+
+  return isMobile;
+}
 
 interface ScheduleCalendarProps {
   config: PlannerConfig;
@@ -58,6 +80,19 @@ export const ScheduleCalendar: React.FC<ScheduleCalendarProps> = ({
   onExcludeFilm,
   onOpenInScreeningRoom,
 }) => {
+  const isMobile = useIsMobileViewport();
+  const [mobileView, setMobileView] = useState<"agenda" | "grid">("agenda");
+  const [activeAgendaDay, setActiveAgendaDay] = useState<string>("all");
+
+  useEffect(() => {
+    if (
+      activeAgendaDay !== "all" &&
+      !selectedDayFacets.some((d) => d.date === activeAgendaDay)
+    ) {
+      setActiveAgendaDay("all");
+    }
+  }, [activeAgendaDay, selectedDayFacets]);
+
   // Compute a tight, readable vertical hour span covering active windows and scheduled screenings
   const { startHour, endHour } = useMemo(() => {
     let minM = config.defaultWindow.startMin;
@@ -151,8 +186,150 @@ export const ScheduleCalendar: React.FC<ScheduleCalendarProps> = ({
     );
   }
 
+  const showAgenda = isMobile && mobileView === "agenda";
+  const agendaDays =
+    activeAgendaDay === "all"
+      ? selectedDayFacets
+      : selectedDayFacets.filter((d) => d.date === activeAgendaDay);
+
   return (
     <div className="calendar-area">
+      {isMobile && (
+        <div className="mobile-cal-toolbar">
+          <div className="segmented-mini" role="group" aria-label="Schedule display mode">
+            <button
+              type="button"
+              className={`seg-mini-btn${mobileView === "agenda" ? " active" : ""}`}
+              aria-pressed={mobileView === "agenda"}
+              onClick={() => setMobileView("agenda")}
+            >
+              Agenda
+            </button>
+            <button
+              type="button"
+              className={`seg-mini-btn${mobileView === "grid" ? " active" : ""}`}
+              aria-pressed={mobileView === "grid"}
+              onClick={() => setMobileView("grid")}
+            >
+              Time Grid
+            </button>
+          </div>
+          <span className="mobile-cal-count">
+            {scheduled.length} screening{scheduled.length === 1 ? "" : "s"}
+          </span>
+        </div>
+      )}
+
+      {showAgenda ? (
+        <div className="mobile-agenda-shell">
+          <div className="agenda-day-tabs" role="tablist" aria-label="Filter agenda by day">
+            <button
+              type="button"
+              role="tab"
+              aria-selected={activeAgendaDay === "all"}
+              className={`agenda-day-tab${activeAgendaDay === "all" ? " active" : ""}`}
+              onClick={() => setActiveAgendaDay("all")}
+            >
+              All ({scheduled.length})
+            </button>
+            {selectedDayFacets.map((day) => {
+              const count = (scheduledByDay.get(day.date) ?? []).length;
+              const shortLabel = day.label.replace(/,\s*Jan\s+/, " ");
+              return (
+                <button
+                  key={day.date}
+                  type="button"
+                  role="tab"
+                  aria-selected={activeAgendaDay === day.date}
+                  className={`agenda-day-tab${activeAgendaDay === day.date ? " active" : ""}`}
+                  onClick={() => setActiveAgendaDay(day.date)}
+                >
+                  {day.isMatineeWindow && <span className="day-sun">☀ </span>}
+                  {shortLabel} ({count})
+                </button>
+              );
+            })}
+          </div>
+
+          <div className="agenda-day-groups">
+            {agendaDays.map((day) => {
+              const dayItems = [...(scheduledByDay.get(day.date) ?? [])].sort(
+                (a, b) => a.startMin - b.startMin,
+              );
+              const win = getDayWindow(config, day.date);
+              const hasOverride = Boolean(config.dayOverrides[day.date]);
+              return (
+                <section key={day.date} className="agenda-day-group" aria-label={`${day.label} agenda`}>
+                  <div className="agenda-day-head">
+                    <span className="agenda-day-title">
+                      {day.isMatineeWindow && <span className="day-sun">☀ </span>}
+                      {day.label}
+                    </span>
+                    <button
+                      type="button"
+                      className="cal-day-window-btn"
+                      onClick={() => onEditDay(day.date)}
+                    >
+                      {formatMinutesToTime(win.startMin)}–{formatMinutesToTime(win.endMin)}
+                      {hasOverride ? " · custom" : ""}
+                    </button>
+                  </div>
+
+                  {dayItems.length === 0 ? (
+                    <div className="agenda-day-empty">No screenings scheduled</div>
+                  ) : (
+                    <div className="agenda-cards">
+                      {dayItems.map((item) => {
+                        const isSelected = inspectedFilmId === item.film.id;
+                        return (
+                          <button
+                            key={item.slotId}
+                            type="button"
+                            className={`agenda-card status-${item.status}${
+                              item.pinnedConflict ? " conflict" : ""
+                            }${isSelected ? " selected" : ""}`}
+                            onClick={() =>
+                              onInspectFilm(isSelected ? null : item.film.id)
+                            }
+                          >
+                            <div className="agenda-card-top">
+                              <span className="agenda-card-time">
+                                {STATUS_ICON[item.status]}{" "}
+                                {formatMinutesToTime(item.startMin)} –{" "}
+                                {formatMinutesToTime(item.endMin)}
+                              </span>
+                              <span className="agenda-card-badges">
+                                {item.slot.isMatineePass && (
+                                  <span className="agenda-matinee-tag" title="Matinee Pass">
+                                    ☀
+                                  </span>
+                                )}
+                                {item.pinnedConflict && (
+                                  <span className="cal-conflict-tag" title="Overlaps another pinned screening">
+                                    ⚠
+                                  </span>
+                                )}
+                                {item.isPinned && <span title="Pinned showing">📌</span>}
+                              </span>
+                            </div>
+                            <div className="agenda-card-title">{item.film.name}</div>
+                            <div className="agenda-card-meta">
+                              {item.slot.venue ?? "Boulder"} · {item.film.runtime} min
+                              {item.eligibleSlotCount > 1
+                                ? ` · ${item.eligibleSlotCount} slots`
+                                : ""}
+                            </div>
+                          </button>
+                        );
+                      })}
+                    </div>
+                  )}
+                </section>
+              );
+            })}
+          </div>
+        </div>
+      ) : (
       <div className="calendar-scroll">
         <div
           className="calendar-grid"
@@ -371,6 +548,7 @@ export const ScheduleCalendar: React.FC<ScheduleCalendarProps> = ({
           })}
         </div>
       </div>
+      )}
 
       {/* Slot Inspector Drawer/Bar when a scheduled block is clicked */}
       {inspectedItem && (

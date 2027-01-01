@@ -320,4 +320,91 @@ describe("Sungaze App integration", () => {
     await user.click(screen.getByRole("button", { name: /\+ Restore to Schedule/i }));
     expect(screen.queryByText("Removed")).not.toBeInTheDocument();
   });
+
+  it("supports mobile overflow menu, expandable note drawer, and horizontal swipe film navigation", async () => {
+    const user = userEvent.setup();
+    render(<App initialProgram={mockProgram} />);
+
+    // Open mobile overflow menu, verify aria-expanded, and trigger Blind Roulette which closes the menu
+    const moreBtn = screen.getByRole("button", { name: "More options" });
+    expect(moreBtn).toHaveAttribute("aria-expanded", "false");
+    await user.click(moreBtn);
+    expect(moreBtn).toHaveAttribute("aria-expanded", "true");
+    await user.click(screen.getByRole("button", { name: /Blind Roulette/i }));
+    expect(screen.getByRole("dialog", { name: "Blind Roulette" })).toBeInTheDocument();
+    expect(moreBtn).toHaveAttribute("aria-expanded", "false");
+    await user.click(screen.getByRole("button", { name: "Close Blind Roulette" }));
+
+    // Toggle expandable mobile note drawer, type a note, vote, and verify note preview renders in dossier
+    const noteToggle = screen.getByRole("button", { name: "Add film note" });
+    expect(noteToggle).toHaveAttribute("aria-expanded", "false");
+    await user.click(noteToggle);
+    expect(noteToggle).toHaveAttribute("aria-expanded", "true");
+
+    const noteInput = screen.getByLabelText("Film note");
+    await user.type(noteInput, "Great date night pick");
+    await user.click(screen.getByRole("button", { name: "Done" }));
+    expect(noteToggle).toHaveAttribute("aria-expanded", "false");
+
+    // Swipe left on stage advances from Dennis to Second Feature
+    const stageMain = screen.getByRole("main");
+    fireEvent.touchStart(stageMain, { touches: [{ clientX: 280, clientY: 200 }] });
+    fireEvent.touchEnd(stageMain, { changedTouches: [{ clientX: 160, clientY: 210 }] });
+    expect(screen.getByRole("heading", { name: "Second Feature" })).toBeInTheDocument();
+
+    // Vertical scroll gesture does NOT change film
+    fireEvent.touchStart(stageMain, { touches: [{ clientX: 200, clientY: 320 }] });
+    fireEvent.touchEnd(stageMain, { changedTouches: [{ clientX: 190, clientY: 120 }] });
+    expect(screen.getByRole("heading", { name: "Second Feature" })).toBeInTheDocument();
+
+    // Swipe right returns to Dennis
+    fireEvent.touchStart(stageMain, { touches: [{ clientX: 100, clientY: 200 }] });
+    fireEvent.touchEnd(stageMain, { changedTouches: [{ clientX: 220, clientY: 205 }] });
+    expect(screen.getByRole("heading", { name: "Dennis" })).toBeInTheDocument();
+  });
+
+  it("renders mobile Day Agenda view by default on phone viewports with day filter, Grid toggle, and collapsible controls", async () => {
+    const user = userEvent.setup();
+    const originalMatchMedia = window.matchMedia;
+    window.matchMedia = ((query: string) => ({
+      matches: query.includes("767px"),
+      media: query,
+      onchange: null,
+      addEventListener: () => {},
+      removeEventListener: () => {},
+      addListener: () => {},
+      removeListener: () => {},
+      dispatchEvent: () => false,
+    })) as typeof window.matchMedia;
+
+    try {
+      render(<App initialProgram={mockProgram} />);
+      fireEvent.keyDown(window, { key: "1" });
+      fireEvent.keyDown(window, { key: "2" });
+      fireEvent.keyDown(window, { key: "p" });
+
+      // Collapsible controls bar toggles aria-expanded
+      const filtersToggle = screen.getByRole("button", { name: /Filters & Presets/i });
+      expect(filtersToggle).toHaveAttribute("aria-expanded", "false");
+      await user.click(filtersToggle);
+      expect(filtersToggle).toHaveAttribute("aria-expanded", "true");
+
+      // Mobile defaults to Agenda view showing day filter tabs and scheduled agenda cards
+      expect(screen.getByRole("tablist", { name: "Filter agenda by day" })).toBeInTheDocument();
+      expect(screen.getByRole("button", { name: /Dennis/i })).toBeInTheDocument();
+      expect(screen.getByRole("button", { name: /Second Feature/i })).toBeInTheDocument();
+
+      // Filter agenda to Wed 27 -> only Second Feature remains visible
+      await user.click(screen.getByRole("tab", { name: /Wed 27/i }));
+      expect(screen.queryByRole("button", { name: /Dennis/i })).not.toBeInTheDocument();
+      expect(screen.getByRole("button", { name: /Second Feature/i })).toBeInTheDocument();
+
+      // Switch to Time Grid mode
+      await user.click(screen.getByRole("button", { name: "Time Grid" }));
+      expect(screen.queryByRole("tablist", { name: "Filter agenda by day" })).not.toBeInTheDocument();
+      expect(screen.getByRole("button", { name: /Dennis/i })).toBeInTheDocument();
+    } finally {
+      window.matchMedia = originalMatchMedia;
+    }
+  });
 });
